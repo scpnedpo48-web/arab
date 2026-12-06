@@ -1,4 +1,4 @@
-﻿capital = 49
+﻿capital = 227
 set_research_slots = 3
 set_stability = 0.6
 recruit_character = SDF_mazloum_abdi

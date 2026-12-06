@@ -1,7 +1,7 @@
 state={
 	id=131
 	name="STATE_131"
-	manpower=2990087
+	manpower=3005230
 	state_category=large_city
 	resources={
 		tungsten=1

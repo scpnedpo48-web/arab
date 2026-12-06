@@ -1,15 +1,18 @@
 state={
 	id=141
 	name="STATE_141"
-	manpower=373121
+	manpower=397849
 	state_category=town
-	impassable=yes
+	resources={
+		oil=25
+	}
 	history={
 		owner=ALG
 		add_core_of=ALG
-		victory_points={ 1154 1 }
+		victory_points={ 1153 1 }
 		buildings={
-			infrastructure=1
+			infrastructure=3
+			fuel_silo=1
 		}
 	}
 	provinces={

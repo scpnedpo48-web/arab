@@ -1,16 +1,14 @@
 state={
 	id=183
 	name="STATE_183"
-	manpower=3266693
-	state_category=large_city
+	manpower=515070
+	state_category=town
 	history={
 		owner=TUN
 		add_core_of=TUN
-		victory_points={ 1466 25 }
+		victory_points={ 1466 1 }
 		buildings={
-			infrastructure=4
-			industrial_complex=3
-			air_base=3
+			infrastructure=3
 		}
 	}
 	provinces={

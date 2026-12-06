@@ -1,7 +1,7 @@
 state={
 	id=153
 	name="STATE_153"
-	manpower=4201500
+	manpower=4209523
 	state_category=large_city
 	history={
 		owner=EGY

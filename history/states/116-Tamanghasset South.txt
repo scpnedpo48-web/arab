@@ -1,13 +1,13 @@
 state={
 	id=116
 	name="STATE_116"
-	manpower=514820
+	manpower=461843
 	state_category=town
 	impassable=yes
 	history={
 		owner=ALG
 		add_core_of=ALG
-		victory_points={ 944 1 }
+		victory_points={ 946 1 }
 		buildings={
 			infrastructure=1
 		}

@@ -1,7 +1,7 @@
 state={
 	id=22
 	name="STATE_22"
-	manpower=1188289
+	manpower=1199859
 	state_category=large_town
 	history={
 		owner=MLI

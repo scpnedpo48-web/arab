@@ -1,0 +1,36 @@
+on_actions = {
+		on_startup = {
+			effect = {
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_irq.501 days = 1127 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_irq.501 days = 1127 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_irq.501 days = 1127 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_irq.501 days = 1127 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_irq.501 days = 1127 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_irq.502 days = 1287 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_irq.502 days = 1287 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_irq.502 days = 1287 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_irq.502 days = 1287 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_irq.502 days = 1287 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_irq.503 days = 1306 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_irq.503 days = 1306 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_irq.503 days = 1306 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_irq.503 days = 1306 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_irq.503 days = 1306 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_irq.504 days = 2147 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_irq.504 days = 2147 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_irq.504 days = 2147 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_irq.504 days = 2147 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_irq.504 days = 2147 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_irq.505 days = 2412 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_irq.505 days = 2412 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_irq.505 days = 2412 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_irq.505 days = 2412 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_irq.505 days = 2412 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_irq.506 days = 2565 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_irq.506 days = 2565 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_irq.506 days = 2565 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_irq.506 days = 2565 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_irq.506 days = 2565 } } }
+			}
+		}
+}

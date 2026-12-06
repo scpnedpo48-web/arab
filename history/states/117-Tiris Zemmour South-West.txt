@@ -1,7 +1,7 @@
 state={
 	id=117
 	name="STATE_117"
-	manpower=216484
+	manpower=216158
 	state_category=rural
 	resources={
 		steel=12
@@ -9,7 +9,7 @@ state={
 	history={
 		owner=MAU
 		add_core_of=MAU
-		victory_points={ 961 1 }
+		victory_points={ 958 1 }
 		buildings={
 			infrastructure=2
 		}

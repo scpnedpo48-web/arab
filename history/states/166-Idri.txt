@@ -1,7 +1,7 @@
 state={
 	id=166
 	name="STATE_166"
-	manpower=43867
+	manpower=44649
 	state_category=pastoral
 	impassable=yes
 	history={

@@ -1,7 +1,7 @@
 state={
 	id=152
 	name="STATE_152"
-	manpower=110429
+	manpower=112560
 	state_category=rural
 	history={
 		owner=LBY

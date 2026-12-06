@@ -1,16 +1,18 @@
 state={
 	id=189
 	name="STATE_189"
-	manpower=5559012
+	manpower=8063430
 	state_category=metropolis
 	history={
 		owner=MOR
 		add_core_of=MOR
 		victory_points={ 1512 15 }
+		victory_points={ 1513 25 }
 		victory_points={ 1511 2 }
 		buildings={
 			infrastructure=4
-			industrial_complex=2
+			industrial_complex=5
+			air_base=3
 		}
 	}
 	provinces={

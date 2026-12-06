@@ -1,12 +1,12 @@
 state={
 	id=170
 	name="STATE_170"
-	manpower=971132
+	manpower=992063
 	state_category=large_town
 	history={
 		owner=SUD
 		add_core_of=SUD
-		victory_points={ 1399 1 }
+		victory_points={ 1403 1 }
 		buildings={
 			infrastructure=2
 		}

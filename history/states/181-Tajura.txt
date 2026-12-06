@@ -1,7 +1,7 @@
 state={
 	id=181
 	name="STATE_181"
-	manpower=50701
+	manpower=50653
 	state_category=enclave
 	history={
 		owner=LBY

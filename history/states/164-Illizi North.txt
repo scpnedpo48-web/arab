@@ -1,7 +1,7 @@
 state={
 	id=164
 	name="STATE_164"
-	manpower=403461
+	manpower=422525
 	state_category=town
 	impassable=yes
 	history={

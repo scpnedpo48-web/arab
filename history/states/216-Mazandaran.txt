@@ -1,7 +1,7 @@
 state={
 	id=216
 	name="STATE_216"
-	manpower=3162970
+	manpower=3142717
 	state_category=large_city
 	history={
 		owner=IRN

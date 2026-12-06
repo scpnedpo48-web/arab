@@ -61,36 +61,46 @@ on_actions = {
 			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.512 days = 1931 } } }
 			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.512 days = 1931 } } }
 			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.512 days = 1931 } } }
-			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.513 days = 2213 } } }
-			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.513 days = 2213 } } }
-			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.513 days = 2213 } } }
-			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.513 days = 2213 } } }
-			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.513 days = 2213 } } }
-			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.514 days = 2250 } } }
-			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.514 days = 2250 } } }
-			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.514 days = 2250 } } }
-			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.514 days = 2250 } } }
-			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.514 days = 2250 } } }
-			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.515 days = 2515 } } }
-			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.515 days = 2515 } } }
-			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.515 days = 2515 } } }
-			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.515 days = 2515 } } }
-			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.515 days = 2515 } } }
-			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.516 days = 2529 } } }
-			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.516 days = 2529 } } }
-			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.516 days = 2529 } } }
-			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.516 days = 2529 } } }
-			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.516 days = 2529 } } }
-			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.517 days = 2580 } } }
-			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.517 days = 2580 } } }
-			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.517 days = 2580 } } }
-			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.517 days = 2580 } } }
-			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.517 days = 2580 } } }
-			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.518 days = 3034 } } }
-			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.518 days = 3034 } } }
-			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.518 days = 3034 } } }
-			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.518 days = 3034 } } }
-			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.518 days = 3034 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.513 days = 2093 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.513 days = 2093 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.513 days = 2093 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.513 days = 2093 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.513 days = 2093 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.514 days = 2607 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.514 days = 2607 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.514 days = 2607 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.514 days = 2607 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.514 days = 2607 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.515 days = 2213 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.515 days = 2213 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.515 days = 2213 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.515 days = 2213 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.515 days = 2213 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.516 days = 2250 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.516 days = 2250 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.516 days = 2250 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.516 days = 2250 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.516 days = 2250 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.517 days = 2515 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.517 days = 2515 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.517 days = 2515 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.517 days = 2515 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.517 days = 2515 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.518 days = 2529 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.518 days = 2529 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.518 days = 2529 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.518 days = 2529 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.518 days = 2529 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.519 days = 2580 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.519 days = 2580 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.519 days = 2580 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.519 days = 2580 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.519 days = 2580 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.520 days = 3034 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.520 days = 3034 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.520 days = 3034 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_syr.520 days = 3034 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_syr.520 days = 3034 } } }
 			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_syr.600 days = 1492 } } }
 			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_syr.600 days = 1492 } } }
 			if = { limit = { country_exists = POR } POR = { country_event = { id = as_syr.600 days = 1492 } } }
@@ -106,7 +116,7 @@ on_actions = {
 
 		on_state_control_changed = {
 			effect = {
-				if = { limit = { OR = { tag = SYR tag = FSA tag = AHR tag = JAI tag = JAD tag = NDF tag = SIS tag = SDF tag = HTS tag = SNA } has_war_with = FROM }
+				if = { limit = { OR = { tag = SYR tag = FSA tag = AHR tag = JAI tag = JAD tag = NDF tag = SDF tag = HTS tag = SNA } has_war_with = FROM }
 				if = { limit = { FROM.FROM = { state = 419 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_419 } }
 						set_global_flag = as_scap_SYR_419
@@ -132,567 +142,511 @@ on_actions = {
 						set_global_flag = as_scap_NDF_419
 						every_country = { limit = { is_ai = no } news_event = { id = as_scap.6 } }
 					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_419 } }
-						set_global_flag = as_scap_SIS_419
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.7 } }
-					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_419 } }
 						set_global_flag = as_scap_SDF_419
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.8 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.7 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_419 } }
 						set_global_flag = as_scap_HTS_419
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.9 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.8 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_419 } }
 						set_global_flag = as_scap_SNA_419
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.10 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.9 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 425 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_425 } }
 						set_global_flag = as_scap_SYR_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.11 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.10 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_425 } }
 						set_global_flag = as_scap_FSA_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.12 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.11 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_425 } }
 						set_global_flag = as_scap_AHR_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.13 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.12 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_425 } }
 						set_global_flag = as_scap_JAI_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.14 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.13 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_425 } }
 						set_global_flag = as_scap_JAD_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.15 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.14 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_425 } }
 						set_global_flag = as_scap_NDF_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.16 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_425 } }
-						set_global_flag = as_scap_SIS_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.17 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.15 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_425 } }
 						set_global_flag = as_scap_SDF_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.18 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.16 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_425 } }
 						set_global_flag = as_scap_HTS_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.19 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.17 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_425 } }
 						set_global_flag = as_scap_SNA_425
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.20 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.18 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 423 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_423 } }
 						set_global_flag = as_scap_SYR_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.21 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.19 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_423 } }
 						set_global_flag = as_scap_FSA_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.22 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.20 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_423 } }
 						set_global_flag = as_scap_AHR_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.23 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.21 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_423 } }
 						set_global_flag = as_scap_JAI_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.24 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.22 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_423 } }
 						set_global_flag = as_scap_JAD_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.25 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.23 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_423 } }
 						set_global_flag = as_scap_NDF_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.26 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_423 } }
-						set_global_flag = as_scap_SIS_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.27 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.24 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_423 } }
 						set_global_flag = as_scap_SDF_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.28 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.25 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_423 } }
 						set_global_flag = as_scap_HTS_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.29 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.26 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_423 } }
 						set_global_flag = as_scap_SNA_423
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.30 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.27 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 421 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_421 } }
 						set_global_flag = as_scap_SYR_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.31 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.28 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_421 } }
 						set_global_flag = as_scap_FSA_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.32 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.29 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_421 } }
 						set_global_flag = as_scap_AHR_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.33 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.30 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_421 } }
 						set_global_flag = as_scap_JAI_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.34 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.31 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_421 } }
 						set_global_flag = as_scap_JAD_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.35 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.32 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_421 } }
 						set_global_flag = as_scap_NDF_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.36 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_421 } }
-						set_global_flag = as_scap_SIS_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.37 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.33 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_421 } }
 						set_global_flag = as_scap_SDF_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.38 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.34 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_421 } }
 						set_global_flag = as_scap_HTS_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.39 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.35 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_421 } }
 						set_global_flag = as_scap_SNA_421
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.40 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.36 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 86 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_86 } }
 						set_global_flag = as_scap_SYR_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.41 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.37 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_86 } }
 						set_global_flag = as_scap_FSA_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.42 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.38 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_86 } }
 						set_global_flag = as_scap_AHR_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.43 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.39 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_86 } }
 						set_global_flag = as_scap_JAI_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.44 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.40 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_86 } }
 						set_global_flag = as_scap_JAD_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.45 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.41 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_86 } }
 						set_global_flag = as_scap_NDF_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.46 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_86 } }
-						set_global_flag = as_scap_SIS_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.47 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.42 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_86 } }
 						set_global_flag = as_scap_SDF_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.48 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.43 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_86 } }
 						set_global_flag = as_scap_HTS_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.49 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.44 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_86 } }
 						set_global_flag = as_scap_SNA_86
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.50 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.45 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 9 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_9 } }
 						set_global_flag = as_scap_SYR_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.51 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.46 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_9 } }
 						set_global_flag = as_scap_FSA_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.52 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.47 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_9 } }
 						set_global_flag = as_scap_AHR_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.53 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.48 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_9 } }
 						set_global_flag = as_scap_JAI_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.54 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.49 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_9 } }
 						set_global_flag = as_scap_JAD_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.55 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.50 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_9 } }
 						set_global_flag = as_scap_NDF_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.56 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_9 } }
-						set_global_flag = as_scap_SIS_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.57 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.51 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_9 } }
 						set_global_flag = as_scap_SDF_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.58 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.52 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_9 } }
 						set_global_flag = as_scap_HTS_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.59 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.53 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_9 } }
 						set_global_flag = as_scap_SNA_9
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.60 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.54 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 47 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_47 } }
 						set_global_flag = as_scap_SYR_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.61 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.55 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_47 } }
 						set_global_flag = as_scap_FSA_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.62 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.56 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_47 } }
 						set_global_flag = as_scap_AHR_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.63 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.57 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_47 } }
 						set_global_flag = as_scap_JAI_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.64 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.58 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_47 } }
 						set_global_flag = as_scap_JAD_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.65 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.59 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_47 } }
 						set_global_flag = as_scap_NDF_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.66 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_47 } }
-						set_global_flag = as_scap_SIS_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.67 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.60 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_47 } }
 						set_global_flag = as_scap_SDF_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.68 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.61 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_47 } }
 						set_global_flag = as_scap_HTS_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.69 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.62 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_47 } }
 						set_global_flag = as_scap_SNA_47
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.70 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.63 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 426 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_426 } }
 						set_global_flag = as_scap_SYR_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.71 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.64 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_426 } }
 						set_global_flag = as_scap_FSA_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.72 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.65 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_426 } }
 						set_global_flag = as_scap_AHR_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.73 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.66 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_426 } }
 						set_global_flag = as_scap_JAI_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.74 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.67 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_426 } }
 						set_global_flag = as_scap_JAD_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.75 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.68 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_426 } }
 						set_global_flag = as_scap_NDF_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.76 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_426 } }
-						set_global_flag = as_scap_SIS_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.77 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.69 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_426 } }
 						set_global_flag = as_scap_SDF_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.78 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.70 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_426 } }
 						set_global_flag = as_scap_HTS_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.79 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.71 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_426 } }
 						set_global_flag = as_scap_SNA_426
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.80 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.72 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 424 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_424 } }
 						set_global_flag = as_scap_SYR_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.81 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.73 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_424 } }
 						set_global_flag = as_scap_FSA_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.82 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.74 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_424 } }
 						set_global_flag = as_scap_AHR_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.83 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.75 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_424 } }
 						set_global_flag = as_scap_JAI_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.84 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.76 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_424 } }
 						set_global_flag = as_scap_JAD_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.85 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.77 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_424 } }
 						set_global_flag = as_scap_NDF_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.86 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_424 } }
-						set_global_flag = as_scap_SIS_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.87 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.78 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_424 } }
 						set_global_flag = as_scap_SDF_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.88 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.79 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_424 } }
 						set_global_flag = as_scap_HTS_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.89 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.80 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_424 } }
 						set_global_flag = as_scap_SNA_424
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.90 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.81 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 49 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_49 } }
 						set_global_flag = as_scap_SYR_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.91 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.82 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_49 } }
 						set_global_flag = as_scap_FSA_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.92 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.83 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_49 } }
 						set_global_flag = as_scap_AHR_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.93 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.84 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_49 } }
 						set_global_flag = as_scap_JAI_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.94 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.85 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_49 } }
 						set_global_flag = as_scap_JAD_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.95 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.86 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_49 } }
 						set_global_flag = as_scap_NDF_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.96 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_49 } }
-						set_global_flag = as_scap_SIS_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.97 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.87 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_49 } }
 						set_global_flag = as_scap_SDF_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.98 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.88 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_49 } }
 						set_global_flag = as_scap_HTS_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.99 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.89 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_49 } }
 						set_global_flag = as_scap_SNA_49
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.100 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.90 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 227 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_227 } }
 						set_global_flag = as_scap_SYR_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.101 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.91 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_227 } }
 						set_global_flag = as_scap_FSA_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.102 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.92 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_227 } }
 						set_global_flag = as_scap_AHR_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.103 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.93 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_227 } }
 						set_global_flag = as_scap_JAI_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.104 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.94 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_227 } }
 						set_global_flag = as_scap_JAD_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.105 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.95 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_227 } }
 						set_global_flag = as_scap_NDF_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.106 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_227 } }
-						set_global_flag = as_scap_SIS_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.107 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.96 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_227 } }
 						set_global_flag = as_scap_SDF_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.108 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.97 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_227 } }
 						set_global_flag = as_scap_HTS_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.109 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.98 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_227 } }
 						set_global_flag = as_scap_SNA_227
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.110 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.99 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 422 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_422 } }
 						set_global_flag = as_scap_SYR_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.111 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.100 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_422 } }
 						set_global_flag = as_scap_FSA_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.112 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.101 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_422 } }
 						set_global_flag = as_scap_AHR_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.113 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.102 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_422 } }
 						set_global_flag = as_scap_JAI_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.114 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.103 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_422 } }
 						set_global_flag = as_scap_JAD_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.115 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.104 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_422 } }
 						set_global_flag = as_scap_NDF_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.116 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_422 } }
-						set_global_flag = as_scap_SIS_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.117 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.105 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_422 } }
 						set_global_flag = as_scap_SDF_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.118 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.106 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_422 } }
 						set_global_flag = as_scap_HTS_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.119 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.107 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_422 } }
 						set_global_flag = as_scap_SNA_422
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.120 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.108 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 420 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_420 } }
 						set_global_flag = as_scap_SYR_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.121 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.109 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_420 } }
 						set_global_flag = as_scap_FSA_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.122 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.110 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_420 } }
 						set_global_flag = as_scap_AHR_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.123 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.111 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_420 } }
 						set_global_flag = as_scap_JAI_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.124 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.112 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_420 } }
 						set_global_flag = as_scap_JAD_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.125 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.113 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_420 } }
 						set_global_flag = as_scap_NDF_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.126 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_420 } }
-						set_global_flag = as_scap_SIS_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.127 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.114 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_420 } }
 						set_global_flag = as_scap_SDF_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.128 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.115 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_420 } }
 						set_global_flag = as_scap_HTS_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.129 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.116 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_420 } }
 						set_global_flag = as_scap_SNA_420
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.130 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.117 } }
 					}
 				}
 				if = { limit = { FROM.FROM = { state = 10 } }
 					if = { limit = { tag = SYR NOT = { has_global_flag = as_scap_SYR_10 } }
 						set_global_flag = as_scap_SYR_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.131 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.118 } }
 					}
 					if = { limit = { tag = FSA NOT = { has_global_flag = as_scap_FSA_10 } }
 						set_global_flag = as_scap_FSA_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.132 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.119 } }
 					}
 					if = { limit = { tag = AHR NOT = { has_global_flag = as_scap_AHR_10 } }
 						set_global_flag = as_scap_AHR_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.133 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.120 } }
 					}
 					if = { limit = { tag = JAI NOT = { has_global_flag = as_scap_JAI_10 } }
 						set_global_flag = as_scap_JAI_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.134 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.121 } }
 					}
 					if = { limit = { tag = JAD NOT = { has_global_flag = as_scap_JAD_10 } }
 						set_global_flag = as_scap_JAD_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.135 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.122 } }
 					}
 					if = { limit = { tag = NDF NOT = { has_global_flag = as_scap_NDF_10 } }
 						set_global_flag = as_scap_NDF_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.136 } }
-					}
-					if = { limit = { tag = SIS NOT = { has_global_flag = as_scap_SIS_10 } }
-						set_global_flag = as_scap_SIS_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.137 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.123 } }
 					}
 					if = { limit = { tag = SDF NOT = { has_global_flag = as_scap_SDF_10 } }
 						set_global_flag = as_scap_SDF_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.138 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.124 } }
 					}
 					if = { limit = { tag = HTS NOT = { has_global_flag = as_scap_HTS_10 } }
 						set_global_flag = as_scap_HTS_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.139 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.125 } }
 					}
 					if = { limit = { tag = SNA NOT = { has_global_flag = as_scap_SNA_10 } }
 						set_global_flag = as_scap_SNA_10
-						every_country = { limit = { is_ai = no } news_event = { id = as_scap.140 } }
+						every_country = { limit = { is_ai = no } news_event = { id = as_scap.126 } }
 					}
 				}
 				}

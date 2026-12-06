@@ -1,7 +1,7 @@
 state={
 	id=182
 	name="STATE_182"
-	manpower=2213684
+	manpower=2292801
 	state_category=city
 	history={
 		owner=TUN

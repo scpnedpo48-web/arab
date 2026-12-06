@@ -1,12 +1,12 @@
 state={
 	id=149
 	name="STATE_149"
-	manpower=3919634
+	manpower=3921479
 	state_category=large_city
 	history={
 		owner=EGY
 		add_core_of=EGY
-		victory_points={ 1226 1 }
+		victory_points={ 1227 1 }
 		buildings={
 			infrastructure=4
 			industrial_complex=1

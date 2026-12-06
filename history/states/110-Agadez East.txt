@@ -1,7 +1,7 @@
 state={
 	id=110
 	name="STATE_110"
-	manpower=937439
+	manpower=929615
 	state_category=large_town
 	history={
 		owner=NGR

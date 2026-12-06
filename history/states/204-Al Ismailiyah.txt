@@ -1,7 +1,7 @@
 state={
 	id=204
 	name="STATE_204"
-	manpower=12669298
+	manpower=12611378
 	state_category=megalopolis
 	history={
 		owner=EGY
@@ -9,11 +9,11 @@ state={
 		victory_points={ 1643 6 }
 		victory_points={ 1637 6 }
 		victory_points={ 1633 6 }
-		victory_points={ 1639 6 }
+		victory_points={ 1640 6 }
 		buildings={
 			infrastructure=4
-			industrial_complex=4
-			dockyard=1
+			industrial_complex=3
+			arms_factory=2
 		}
 	}
 	provinces={

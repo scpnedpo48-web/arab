@@ -1,7 +1,7 @@
 state={
 	id=184
 	name="STATE_184"
-	manpower=2681861
+	manpower=2679949
 	state_category=large_city
 	history={
 		owner=ALG

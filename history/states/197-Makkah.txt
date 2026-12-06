@@ -1,14 +1,13 @@
 state={
 	id=197
 	name="STATE_197"
-	manpower=5513709
+	manpower=5553760
 	state_category=metropolis
 	history={
 		owner=SAU
 		add_core_of=SAU
 		victory_points={ 1583 15 }
-		victory_points={ 1589 10 }
-		victory_points={ 1590 6 }
+		victory_points={ 1590 10 }
 		buildings={
 			infrastructure=4
 			industrial_complex=6

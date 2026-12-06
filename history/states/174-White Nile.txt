@@ -1,7 +1,7 @@
 state={
 	id=174
 	name="STATE_174"
-	manpower=1443424
+	manpower=1481210
 	state_category=city
 	resources={
 		rubber=1

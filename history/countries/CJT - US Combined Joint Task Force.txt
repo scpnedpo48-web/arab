@@ -41,10 +41,9 @@ set_popularities = {
 }
 set_convoys = 5
 create_faction = AS_NATO
-add_to_faction = FFL
-add_to_faction = BFC
-add_to_faction = TUR
-add_to_faction = GRE
-add_to_faction = ITA
 add_to_faction = SPR
 add_to_faction = POR
+add_to_faction = GRE
+add_to_faction = ITA
+add_to_faction = TUR
+add_to_faction = MLT

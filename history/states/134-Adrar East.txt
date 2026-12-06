@@ -1,7 +1,7 @@
 state={
 	id=134
 	name="STATE_134"
-	manpower=104556
+	manpower=109154
 	state_category=rural
 	impassable=yes
 	history={

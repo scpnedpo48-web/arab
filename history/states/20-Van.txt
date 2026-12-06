@@ -1,7 +1,7 @@
 state={
 	id=20
 	name="STATE_20"
-	manpower=1269237
+	manpower=1290097
 	state_category=city
 	history={
 		owner=TUR

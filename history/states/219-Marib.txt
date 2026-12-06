@@ -1,7 +1,7 @@
 state={
 	id=219
 	name="STATE_219"
-	manpower=151286
+	manpower=149846
 	state_category=rural
 	resources={
 		oil=6

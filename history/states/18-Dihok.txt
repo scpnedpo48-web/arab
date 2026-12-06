@@ -1,7 +1,7 @@
 state={
 	id=18
 	name="STATE_18"
-	manpower=3061449
+	manpower=3072980
 	state_category=large_city
 	history={
 		owner=KRG
@@ -16,7 +16,7 @@ state={
 		}
 	}
 	provinces={
-		102 103 104 105 106 107 108 109 110 111 112
+		102 103 104 105 106 107 108 109 110 111 112 3083
 	}
 	local_supplies=0.0
 }

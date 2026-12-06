@@ -1,4 +1,4 @@
-﻿capital = 18
+﻿capital = 178
 set_research_slots = 3
 set_stability = 0.5
 recruit_character = KUR_masoud_barzani

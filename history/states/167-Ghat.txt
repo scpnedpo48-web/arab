@@ -1,7 +1,7 @@
 state={
 	id=167
 	name="STATE_167"
-	manpower=78057
+	manpower=78979
 	state_category=pastoral
 	history={
 		owner=LBY

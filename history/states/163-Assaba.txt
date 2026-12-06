@@ -1,7 +1,7 @@
 state={
 	id=163
 	name="STATE_163"
-	manpower=198513
+	manpower=195156
 	state_category=rural
 	history={
 		owner=MAU

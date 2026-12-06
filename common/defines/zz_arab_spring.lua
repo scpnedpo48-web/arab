@@ -8,5 +8,5 @@ if NDefines.NDiplomacy and NDefines.NDiplomacy.TENSION_TIME_SCALE_START_DATE the
 	NDefines.NDiplomacy.TENSION_TIME_SCALE_START_DATE = "2010.12.1.12"
 end
 if NDefines.NGeography then
-	NDefines.NGeography.MEDITERRANEAN_SEA_REGIONS = { 75, 76, 77, 78, 79, 80, 84, 85, 86 }
+	NDefines.NGeography.MEDITERRANEAN_SEA_REGIONS = { 79, 80, 81, 82, 83, 87, 88 }
 end

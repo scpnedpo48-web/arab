@@ -1,7 +1,7 @@
 state={
 	id=126
 	name="STATE_126"
-	manpower=2193886
+	manpower=2198499
 	state_category=city
 	history={
 		owner=EGY
@@ -9,6 +9,7 @@ state={
 		victory_points={ 1047 1 }
 		buildings={
 			infrastructure=4
+			dockyard=1
 		}
 	}
 	provinces={

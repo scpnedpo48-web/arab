@@ -1,12 +1,12 @@
 state={
 	id=175
 	name="STATE_175"
-	manpower=230969
+	manpower=244923
 	state_category=rural
 	history={
 		owner=ALG
 		add_core_of=ALG
-		victory_points={ 1429 1 }
+		victory_points={ 1431 1 }
 		buildings={
 			infrastructure=3
 		}

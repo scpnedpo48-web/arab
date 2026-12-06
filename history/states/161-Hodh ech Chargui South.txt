@@ -1,7 +1,7 @@
 state={
 	id=161
 	name="STATE_161"
-	manpower=420458
+	manpower=423047
 	state_category=town
 	history={
 		owner=MAU

@@ -1,0 +1,185 @@
+add_namespace = as_irq
+
+news_event = {
+	id = as_irq.1
+	title = as_irq.1.t
+	desc = as_irq.1.d
+	picture = GFX_as_irq_1
+	is_triggered_only = yes
+	option = {
+		name = as_irq.1.a
+	}
+}
+
+country_event = {
+	id = as_irq.501
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = SIS }
+			SIS = { load_oob = "SIS_iq" }
+		}
+		if = { limit = { country_exists = SIS 79 = { is_owned_by = IRQ } }
+			SIS = { transfer_state = 79 }
+		}
+		if = { limit = { country_exists = SIS country_exists = IRQ SIS = { NOT = { has_war_with = IRQ } } }
+			SIS = { declare_war_on = { target = IRQ type = annex_everything } }
+		}
+			every_country = { limit = { is_ai = no } news_event = { id = as_irq.1 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_irq.2
+	title = as_irq.2.t
+	desc = as_irq.2.d
+	picture = GFX_as_irq_2
+	is_triggered_only = yes
+	option = {
+		name = as_irq.2.a
+	}
+}
+
+country_event = {
+	id = as_irq.502
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = SIS 85 = { is_owned_by = IRQ } }
+			SIS = { transfer_state = 85 }
+		}
+		if = { limit = { country_exists = SIS 178 = { is_owned_by = IRQ } }
+			SIS = { transfer_state = 178 }
+		}
+		if = { limit = { country_exists = SIS 54 = { is_owned_by = IRQ } }
+			SIS = { transfer_state = 54 }
+		}
+		if = { limit = { country_exists = SIS 447 = { is_owned_by = IRQ } }
+			SIS = { transfer_state = 447 }
+		}
+		if = { limit = { country_exists = SIS }
+			SIS = { load_oob = "SIS_iq2" }
+		}
+			every_country = { limit = { is_ai = no } news_event = { id = as_irq.2 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_irq.3
+	title = as_irq.3.t
+	desc = as_irq.3.d
+	picture = GFX_as_irq_3
+	is_triggered_only = yes
+	option = {
+		name = as_irq.3.a
+	}
+}
+
+country_event = {
+	id = as_irq.503
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_irq.3 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_irq.4
+	title = as_irq.4.t
+	desc = as_irq.4.d
+	picture = GFX_as_irq_4
+	is_triggered_only = yes
+	option = {
+		name = as_irq.4.a
+	}
+}
+
+country_event = {
+	id = as_irq.504
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_irq.4 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_irq.5
+	title = as_irq.5.t
+	desc = as_irq.5.d
+	picture = GFX_as_irq_5
+	is_triggered_only = yes
+	option = {
+		name = as_irq.5.a
+	}
+}
+
+country_event = {
+	id = as_irq.505
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = IRQ 85 = { is_owned_by = SIS } }
+			IRQ = { transfer_state = 85 }
+		}
+			every_country = { limit = { is_ai = no } news_event = { id = as_irq.5 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_irq.6
+	title = as_irq.6.t
+	desc = as_irq.6.d
+	picture = GFX_as_irq_6
+	is_triggered_only = yes
+	option = {
+		name = as_irq.6.a
+	}
+}
+
+country_event = {
+	id = as_irq.506
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = IRQ 79 = { is_owned_by = SIS } }
+			IRQ = { transfer_state = 79 }
+		}
+		if = { limit = { country_exists = IRQ 54 = { is_owned_by = SIS } }
+			IRQ = { transfer_state = 54 }
+		}
+		if = { limit = { country_exists = IRQ 178 = { is_owned_by = SIS } }
+			IRQ = { transfer_state = 178 }
+		}
+		if = { limit = { country_exists = IRQ 447 = { is_owned_by = SIS } }
+			IRQ = { transfer_state = 447 }
+		}
+		if = { limit = { country_exists = IRQ 85 = { is_owned_by = SIS } }
+			IRQ = { transfer_state = 85 }
+		}
+		if = { limit = { country_exists = IRQ country_exists = SIS IRQ = { has_war_with = SIS } }
+			IRQ = { white_peace = SIS }
+		}
+			every_country = { limit = { is_ai = no } news_event = { id = as_irq.6 } }
+		}
+	}
+}
+

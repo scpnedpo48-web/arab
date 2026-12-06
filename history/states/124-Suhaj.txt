@@ -1,7 +1,7 @@
 state={
 	id=124
 	name="STATE_124"
-	manpower=3869077
+	manpower=3680990
 	state_category=large_city
 	resources={
 		steel=3
@@ -10,7 +10,7 @@ state={
 		owner=EGY
 		add_core_of=EGY
 		victory_points={ 1027 6 }
-		victory_points={ 1024 6 }
+		victory_points={ 1025 6 }
 		victory_points={ 1023 4 }
 		buildings={
 			infrastructure=4

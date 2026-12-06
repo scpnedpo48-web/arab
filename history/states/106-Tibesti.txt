@@ -1,7 +1,7 @@
 state={
 	id=106
 	name="STATE_106"
-	manpower=68377
+	manpower=68118
 	state_category=pastoral
 	history={
 		owner=CHA

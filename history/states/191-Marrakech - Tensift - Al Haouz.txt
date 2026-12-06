@@ -1,7 +1,7 @@
 state={
 	id=191
 	name="STATE_191"
-	manpower=2042816
+	manpower=2066818
 	state_category=city
 	history={
 		owner=MOR

@@ -1,7 +1,7 @@
 state={
 	id=194
 	name="STATE_194"
-	manpower=2083233
+	manpower=2087630
 	state_category=city
 	resources={
 		aluminium=3

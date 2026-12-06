@@ -1,13 +1,13 @@
 state={
 	id=192
 	name="STATE_192"
-	manpower=58504
+	manpower=57420
 	state_category=pastoral
 	impassable=yes
 	history={
 		owner=MAU
 		add_core_of=MAU
-		victory_points={ 1526 1 }
+		victory_points={ 1527 1 }
 		buildings={
 			infrastructure=1
 		}
