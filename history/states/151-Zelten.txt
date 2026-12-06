@@ -1,0 +1,24 @@
+state={
+	id=151
+	name="STATE_151"
+	manpower=93375
+	state_category=rural
+	resources={
+		oil=30
+	}
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=HOR
+		add_core_of=FBO
+		victory_points={ 2796 1 }
+		buildings={
+			infrastructure=3
+			fuel_silo=1
+		}
+	}
+	provinces={
+		2755 2756 2757 2777 2778 2779 2795 2796 2797 2818
+	}
+	local_supplies=0.0
+}

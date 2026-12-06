@@ -1,0 +1,18 @@
+state={
+	id=36
+	name="STATE_36"
+	manpower=212530
+	state_category=rural
+	history={
+		owner=MLI
+		add_core_of=MLI
+		victory_points={ 285 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		275 276 277 278 279 280 281 282 283 284 285 286 287
+	}
+	local_supplies=0.0
+}

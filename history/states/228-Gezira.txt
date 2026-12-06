@@ -1,0 +1,18 @@
+state={
+	id=228
+	name="STATE_228"
+	manpower=1759960
+	state_category=city
+	history={
+		owner=SUD
+		add_core_of=SUD
+		victory_points={ 1831 4 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		1828 1829 1830 1831 1832 1833 1834 1835 1836
+	}
+	local_supplies=0.0
+}

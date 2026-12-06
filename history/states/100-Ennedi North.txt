@@ -1,0 +1,19 @@
+state={
+	id=100
+	name="STATE_100"
+	manpower=22929
+	state_category=pastoral
+	impassable=yes
+	history={
+		owner=CHA
+		add_core_of=CHA
+		victory_points={ 787 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		786 787 788 789 790 791
+	}
+	local_supplies=0.0
+}

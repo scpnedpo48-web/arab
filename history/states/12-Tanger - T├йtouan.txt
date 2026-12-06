@@ -1,0 +1,20 @@
+state={
+	id=12
+	name="STATE_12"
+	manpower=3788516
+	state_category=large_city
+	history={
+		owner=MOR
+		add_core_of=MOR
+		victory_points={ 84 6 }
+		victory_points={ 74 4 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		74 75 76 77 78 79 80 81 82 83 84
+	}
+	local_supplies=0.0
+}

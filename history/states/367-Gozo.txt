@@ -1,0 +1,18 @@
+state={
+	id=367
+	name="STATE_367"
+	manpower=39897
+	state_category=small_island
+	history={
+		owner=MLT
+		add_core_of=MLT
+		victory_points={ 1767 1 }
+		buildings={
+			infrastructure=5
+		}
+	}
+	provinces={
+		1767
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=362
+	name="STATE_362"
+	manpower=218733
+	state_category=small_island
+	history={
+		owner=POR
+		add_core_of=POR
+		victory_points={ 327 25 }
+		buildings={
+			infrastructure=5
+			air_base=3
+		}
+	}
+	provinces={
+		326 327
+	}
+	local_supplies=0.0
+}

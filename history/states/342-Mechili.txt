@@ -1,0 +1,20 @@
+state={
+	id=342
+	name="STATE_342"
+	manpower=6719
+	state_category=wasteland
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=HOR
+		add_core_of=ANS
+		victory_points={ 2409 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2405 2409 2506
+	}
+	local_supplies=0.0
+}

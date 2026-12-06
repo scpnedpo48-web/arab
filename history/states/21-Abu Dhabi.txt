@@ -1,0 +1,23 @@
+state={
+	id=21
+	name="STATE_21"
+	manpower=249000
+	state_category=rural
+	resources={
+		oil=40
+	}
+	history={
+		owner=UAE
+		add_core_of=UAE
+		victory_points={ 129 1 }
+		buildings={
+			infrastructure=4
+			air_base=3
+			fuel_silo=1
+		}
+	}
+	provinces={
+		129 130 131 132 133 134
+	}
+	local_supplies=0.0
+}

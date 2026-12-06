@@ -1,0 +1,19 @@
+state={
+	id=139
+	name="STATE_139"
+	manpower=2243068
+	state_category=city
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 1136 6 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		1135 1136 1137 1138 1139
+	}
+	local_supplies=0.0
+}

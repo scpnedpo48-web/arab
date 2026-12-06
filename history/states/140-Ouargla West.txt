@@ -1,0 +1,22 @@
+state={
+	id=140
+	name="STATE_140"
+	manpower=1145422
+	state_category=large_town
+	resources={
+		oil=25
+	}
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 1140 2 }
+		buildings={
+			infrastructure=3
+			fuel_silo=1
+		}
+	}
+	provinces={
+		1140 1141 1142 1143 1144 1145 1146 1147 1148 1149 1150 1151
+	}
+	local_supplies=0.0
+}

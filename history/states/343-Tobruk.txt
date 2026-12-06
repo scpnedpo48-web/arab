@@ -1,0 +1,20 @@
+state={
+	id=343
+	name="STATE_343"
+	manpower=128098
+	state_category=rural
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=NTC
+		add_core_of=HOR
+		victory_points={ 2522 4 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2425 2517 2518 2519 2520 2521 2522 2523 2524 2525
+	}
+	local_supplies=0.0
+}

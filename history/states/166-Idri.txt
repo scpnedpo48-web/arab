@@ -1,0 +1,19 @@
+state={
+	id=166
+	name="STATE_166"
+	manpower=43867
+	state_category=pastoral
+	impassable=yes
+	history={
+		owner=LBY
+		add_core_of=LBY
+		victory_points={ 2804 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		2743 2744 2768 2769 2787 2788 2803 2804
+	}
+	local_supplies=0.0
+}

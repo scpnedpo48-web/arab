@@ -1,0 +1,18 @@
+state={
+	id=363
+	name="STATE_363"
+	manpower=707597
+	state_category=large_town
+	history={
+		owner=GRE
+		add_core_of=GRE
+		victory_points={ 1707 2 }
+		buildings={
+			infrastructure=4
+		}
+	}
+	provinces={
+		1707
+	}
+	local_supplies=0.0
+}

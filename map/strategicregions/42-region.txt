@@ -1,0 +1,166 @@
+
+strategic_region={
+	id = 42
+	name="STRATEGICREGION_42"
+	provinces = {
+		840 841 842 843 844 845 846 847 848 849 850 2867 2868 2869 2870 2871 2874 2875 2876 2886 2887 2888 2889 2897 2898 2899 2900 2901 2902 2903 2904 2905 2914 2915 2916 2917 2918 2928 2929 2930 2931 2943 2948
+	}
+	weather={
+		period={
+			between={ 0.0 30.0 }
+			temperature={ 10.2 27.0 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.1 27.1 }
+			temperature={ 10.6 27.5 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.2 30.2 }
+			temperature={ 13.2 30.1 }
+			no_phenomenon=0.973
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.194
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.3 29.3 }
+			temperature={ 17.2 34.1 }
+			no_phenomenon=0.973
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.194
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.4 30.4 }
+			temperature={ 21.6 38.5 }
+			no_phenomenon=0.973
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.194
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.5 29.5 }
+			temperature={ 25.2 42.0 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.6 30.6 }
+			temperature={ 27.0 43.8 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.7 30.7 }
+			temperature={ 26.5 43.4 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.8 29.8 }
+			temperature={ 23.9 40.8 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.9 30.9 }
+			temperature={ 19.9 36.8 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.10 29.10 }
+			temperature={ 15.5 32.4 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.11 30.11 }
+			temperature={ 12.0 28.8 }
+			no_phenomenon=1.070
+			rain_light=0.024
+			rain_heavy=0.009
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.015
+			sandstorm=0.097
+			min_snow_level=0.000
+		}
+	}
+}

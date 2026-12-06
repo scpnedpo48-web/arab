@@ -1,0 +1,19 @@
+state={
+	id=47
+	name="STATE_47"
+	manpower=789517
+	state_category=large_town
+	history={
+		owner=SYR
+		add_core_of=SYR
+		add_core_of=SIS
+		victory_points={ 3034 2 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		50 369 370 371 372 3028 3034 3035
+	}
+	local_supplies=0.0
+}

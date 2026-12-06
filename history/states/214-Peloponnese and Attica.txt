@@ -1,0 +1,19 @@
+state={
+	id=214
+	name="STATE_214"
+	manpower=6660566
+	state_category=metropolis
+	history={
+		owner=GRE
+		add_core_of=GRE
+		victory_points={ 1708 25 }
+		buildings={
+			infrastructure=5
+			air_base=3
+		}
+	}
+	provinces={
+		1708 1746 1747 1748 1749
+	}
+	local_supplies=0.0
+}

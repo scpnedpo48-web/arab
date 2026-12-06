@@ -1,0 +1,19 @@
+state={
+	id=118
+	name="STATE_118"
+	manpower=102720
+	state_category=rural
+	impassable=yes
+	history={
+		owner=MAU
+		add_core_of=MAU
+		victory_points={ 966 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		965 966 967 968 969 970 971 972 973
+	}
+	local_supplies=0.0
+}

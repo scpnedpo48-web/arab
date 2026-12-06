@@ -1,0 +1,20 @@
+state={
+	id=104
+	name="STATE_104"
+	manpower=168333
+	state_category=rural
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=TEB
+		add_core_of=IPL
+		victory_points={ 2927 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2895 2896 2911 2912 2913 2924 2925 2926 2927 2940 2941 2942
+	}
+	local_supplies=0.0
+}

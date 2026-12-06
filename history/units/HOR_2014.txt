@@ -1,0 +1,78 @@
+division_template = {
+	name = "Revolutionary Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Technical Battalion"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "Libyan National Army HQ Brigade"
+		location = 2384
+		division_template = "Revolutionary Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "106th Brigade"
+		location = 2384
+		division_template = "Technical Battalion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Al Bayda Military Zone"
+		location = 823
+		division_template = "Revolutionary Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Tobruk Military Zone"
+		location = 2522
+		division_template = "Revolutionary Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Saiqa Special Forces"
+		location = 2624
+		division_template = "Technical Battalion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Petroleum Facilities Guard"
+		location = 2662
+		division_template = "Revolutionary Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Subul al-Salam Brigade"
+		location = 2908
+		division_template = "Technical Battalion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+}
+instant_effect = {
+	add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3000 producer = HOR }
+	add_equipment_to_stockpile = { type = support_equipment_1 amount = 300 producer = HOR }
+	add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 500 producer = HOR }
+}

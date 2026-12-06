@@ -1,0 +1,18 @@
+state={
+	id=16
+	name="STATE_16"
+	manpower=272309
+	state_category=town
+	history={
+		owner=ETH
+		add_core_of=ETH
+		victory_points={ 99 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		97 98 99
+	}
+	local_supplies=0.0
+}

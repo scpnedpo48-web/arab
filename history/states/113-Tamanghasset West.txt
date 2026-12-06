@@ -1,0 +1,19 @@
+state={
+	id=113
+	name="STATE_113"
+	manpower=409145
+	state_category=town
+	impassable=yes
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 921 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		915 916 917 918 919 920 921 922 923
+	}
+	local_supplies=0.0
+}

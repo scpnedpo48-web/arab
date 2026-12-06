@@ -1,0 +1,24 @@
+state={
+	id=84
+	name="STATE_84"
+	manpower=3000000
+	state_category=large_city
+	resources={
+		oil=40
+	}
+	history={
+		owner=KUW
+		add_core_of=KUW
+		victory_points={ 665 25 }
+		buildings={
+			infrastructure=5
+			industrial_complex=5
+			air_base=3
+			fuel_silo=1
+		}
+	}
+	provinces={
+		662 663 664 665 666 667 668 669
+	}
+	local_supplies=0.0
+}

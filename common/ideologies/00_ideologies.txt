@@ -1,0 +1,413 @@
+ideologies = {
+	despotism = {
+		types = {
+			absolute_monarchy = {
+				can_be_randomly_selected = yes
+			}
+			autocracy = {
+				can_be_randomly_selected = yes
+			}
+			warlordism = {
+				can_be_randomly_selected = yes
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_DESPOTISM_1"
+			"FACTION_NAME_DESPOTISM_2"
+		}
+		color = { 139 105 62 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = yes
+		}
+		can_host_government_in_exile = no
+		war_impact_on_world_tension = 0.4
+		faction_impact_on_world_tension = 0.3
+		modifiers = {
+			generate_wargoal_tension = 0.5
+			join_faction_tension = 0.2
+			lend_lease_tension = 0.2
+			send_volunteers_tension = 0.2
+			guarantee_tension = 0.3
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = yes
+		ai_neutral = yes
+	}
+	totalitarianism = {
+		types = {
+			totalitarian_regime = {
+				can_be_randomly_selected = yes
+			}
+			theocracy = {
+				can_be_randomly_selected = yes
+			}
+			revolutionary_socialism = {
+				can_be_randomly_selected = yes
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_TOTALITARIANISM_1"
+			"FACTION_NAME_TOTALITARIANISM_2"
+		}
+		color = { 178 24 24 }
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = no
+			can_create_collaboration_government = yes
+		}
+		can_host_government_in_exile = no
+		war_impact_on_world_tension = 0.6
+		faction_impact_on_world_tension = 0.3
+		modifiers = {
+			generate_wargoal_tension = 0.3
+			join_faction_tension = 0.2
+			lend_lease_tension = 0.2
+			send_volunteers_tension = 0.2
+			guarantee_tension = 0.3
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = yes
+		ai_communist = yes
+	}
+	national_socialism = {
+		types = {
+			baathism = {
+				can_be_randomly_selected = yes
+			}
+			nasserism = {
+				can_be_randomly_selected = yes
+			}
+			national_socialism_type = {
+				can_be_randomly_selected = yes
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_NATIONAL_SOCIALISM_1"
+			"FACTION_NAME_NATIONAL_SOCIALISM_2"
+		}
+		color = { 72 72 72 }
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = yes
+		}
+		can_host_government_in_exile = no
+		war_impact_on_world_tension = 0.6
+		faction_impact_on_world_tension = 0.3
+		modifiers = {
+			generate_wargoal_tension = 0.3
+			join_faction_tension = 0.2
+			lend_lease_tension = 0.2
+			send_volunteers_tension = 0.2
+			guarantee_tension = 0.3
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = yes
+		ai_fascist = yes
+	}
+	jihadism = {
+		types = {
+			salafi_jihadism = {
+				can_be_randomly_selected = yes
+			}
+			islamist_insurgency = {
+				can_be_randomly_selected = yes
+			}
+			shia_militancy = {
+				can_be_randomly_selected = yes
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_JIHADISM_1"
+			"FACTION_NAME_JIHADISM_2"
+		}
+		color = { 25 25 25 }
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = no
+			can_create_collaboration_government = yes
+		}
+		can_host_government_in_exile = no
+		war_impact_on_world_tension = 0.6
+		faction_impact_on_world_tension = 0.3
+		modifiers = {
+			generate_wargoal_tension = 0.3
+			join_faction_tension = 0.2
+			lend_lease_tension = 0.2
+			send_volunteers_tension = 0.2
+			guarantee_tension = 0.3
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = yes
+		ai_fascist = yes
+	}
+	stratocracy = {
+		types = {
+			military_junta = {
+				can_be_randomly_selected = yes
+			}
+			special_forces_command = {
+				can_be_randomly_selected = no
+			}
+			expeditionary_command = {
+				can_be_randomly_selected = no
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_STRATOCRACY_1"
+			"FACTION_NAME_STRATOCRACY_2"
+		}
+		color = { 96 118 52 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = yes
+		}
+		can_host_government_in_exile = no
+		war_impact_on_world_tension = 0.4
+		faction_impact_on_world_tension = 0.3
+		modifiers = {
+			generate_wargoal_tension = 0.5
+			join_faction_tension = 0.2
+			lend_lease_tension = 0.2
+			send_volunteers_tension = 0.2
+			guarantee_tension = 0.3
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = yes
+		ai_neutral = yes
+	}
+	social_democracy = {
+		types = {
+			social_democrat = {
+				can_be_randomly_selected = yes
+			}
+			democratic_socialism = {
+				can_be_randomly_selected = yes
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_SOCIAL_DEMOCRACY_1"
+			"FACTION_NAME_SOCIAL_DEMOCRACY_2"
+		}
+		color = { 222 72 88 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = no
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		modifiers = {
+			generate_wargoal_tension = 0.8
+			join_faction_tension = 0.3
+			lend_lease_tension = 0.4
+			send_volunteers_tension = 0.3
+			guarantee_tension = 0.2
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = no
+		ai_democratic = yes
+	}
+	social_liberalism = {
+		types = {
+			social_liberal = {
+				can_be_randomly_selected = yes
+			}
+			progressivism = {
+				can_be_randomly_selected = yes
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_SOCIAL_LIBERALISM_1"
+			"FACTION_NAME_SOCIAL_LIBERALISM_2"
+		}
+		color = { 242 158 48 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = no
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		modifiers = {
+			generate_wargoal_tension = 0.8
+			join_faction_tension = 0.3
+			lend_lease_tension = 0.4
+			send_volunteers_tension = 0.3
+			guarantee_tension = 0.2
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = no
+		ai_democratic = yes
+	}
+	market_liberalism = {
+		types = {
+			classical_liberal = {
+				can_be_randomly_selected = yes
+			}
+			libertarianism = {
+				can_be_randomly_selected = yes
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_MARKET_LIBERALISM_1"
+			"FACTION_NAME_MARKET_LIBERALISM_2"
+		}
+		color = { 240 212 64 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = no
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		modifiers = {
+			generate_wargoal_tension = 0.8
+			join_faction_tension = 0.3
+			lend_lease_tension = 0.4
+			send_volunteers_tension = 0.3
+			guarantee_tension = 0.2
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = no
+		ai_democratic = yes
+	}
+	nationalism = {
+		types = {
+			civic_nationalism = {
+				can_be_randomly_selected = yes
+			}
+			ethnic_nationalism = {
+				can_be_randomly_selected = yes
+			}
+			pmc_nationalism = {
+				can_be_randomly_selected = no
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_NATIONALISM_1"
+			"FACTION_NAME_NATIONALISM_2"
+		}
+		color = { 150 72 34 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = yes
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.4
+		faction_impact_on_world_tension = 0.3
+		modifiers = {
+			generate_wargoal_tension = 0.5
+			join_faction_tension = 0.2
+			lend_lease_tension = 0.2
+			send_volunteers_tension = 0.2
+			guarantee_tension = 0.3
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = yes
+		ai_neutral = yes
+	}
+	conservatism = {
+		types = {
+			liberal_conservatism = {
+				can_be_randomly_selected = yes
+			}
+			islamic_democracy = {
+				can_be_randomly_selected = yes
+			}
+			traditionalism = {
+				can_be_randomly_selected = yes
+			}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_CONSERVATISM_1"
+			"FACTION_NAME_CONSERVATISM_2"
+		}
+		color = { 44 92 182 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = no
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		modifiers = {
+			generate_wargoal_tension = 0.8
+			join_faction_tension = 0.3
+			lend_lease_tension = 0.4
+			send_volunteers_tension = 0.3
+			guarantee_tension = 0.2
+		}
+		faction_modifiers = {
+		}
+		can_be_boosted = yes
+		can_collaborate = no
+		ai_democratic = yes
+	}
+}

@@ -1,0 +1,20 @@
+state={
+	id=321
+	name="STATE_321"
+	manpower=69486
+	state_category=pastoral
+	impassable=yes
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=AWS
+		victory_points={ 2792 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		2792 2814 2815 2835 2836 2837 2854 2855 2872 2873
+	}
+	local_supplies=0.0
+}

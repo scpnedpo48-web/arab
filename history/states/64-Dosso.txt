@@ -1,0 +1,18 @@
+state={
+	id=64
+	name="STATE_64"
+	manpower=350501
+	state_category=town
+	history={
+		owner=NGR
+		add_core_of=NGR
+		victory_points={ 503 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		503 504 505
+	}
+	local_supplies=0.0
+}

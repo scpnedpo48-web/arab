@@ -1,0 +1,19 @@
+state={
+	id=80
+	name="STATE_80"
+	manpower=1808019
+	state_category=city
+	history={
+		owner=IRQ
+		add_core_of=IRQ
+		victory_points={ 641 6 }
+		victory_points={ 639 6 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		636 637 638 639 640 641 642
+	}
+	local_supplies=0.0
+}

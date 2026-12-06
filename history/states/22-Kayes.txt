@@ -1,0 +1,19 @@
+state={
+	id=22
+	name="STATE_22"
+	manpower=1188289
+	state_category=large_town
+	history={
+		owner=MLI
+		add_core_of=MLI
+		victory_points={ 139 1 }
+		buildings={
+			infrastructure=2
+			industrial_complex=1
+		}
+	}
+	provinces={
+		135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+	}
+	local_supplies=0.0
+}

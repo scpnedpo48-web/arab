@@ -1,0 +1,42 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ideology_despotism_group"
+		texturefile = "gfx/interface/ideologies/despotism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_totalitarianism_group"
+		texturefile = "gfx/interface/ideologies/totalitarianism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_national_socialism_group"
+		texturefile = "gfx/interface/ideologies/national_socialism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_jihadism_group"
+		texturefile = "gfx/interface/ideologies/jihadism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_stratocracy_group"
+		texturefile = "gfx/interface/ideologies/stratocracy_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_social_democracy_group"
+		texturefile = "gfx/interface/ideologies/social_democracy_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_social_liberalism_group"
+		texturefile = "gfx/interface/ideologies/social_liberalism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_market_liberalism_group"
+		texturefile = "gfx/interface/ideologies/market_liberalism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_nationalism_group"
+		texturefile = "gfx/interface/ideologies/nationalism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_conservatism_group"
+		texturefile = "gfx/interface/ideologies/conservatism_group.tga"
+	}
+}

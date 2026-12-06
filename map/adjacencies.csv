@@ -1,0 +1,6 @@
+From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
+66;80;sea;2258;-1;-1;-1;-1;;Strait of Gibraltar
+1768;210;sea;2309;-1;-1;-1;-1;;King Fahd Causeway
+1750;1751;sea;2250;-1;-1;-1;-1;;Strait of Messina
+1463;1464;sea;2243;-1;-1;-1;-1;;Kerkennah
+-1;-1;;-1;-1;-1;-1;-1;-1

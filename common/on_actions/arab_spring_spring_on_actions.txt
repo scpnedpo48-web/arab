@@ -1,0 +1,56 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.501 days = 44 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.501 days = 44 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.501 days = 44 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.501 days = 44 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.501 days = 44 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.502 days = 72 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.502 days = 72 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.502 days = 72 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.502 days = 72 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.502 days = 72 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.503 days = 104 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.503 days = 104 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.503 days = 104 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.503 days = 104 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.503 days = 104 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.504 days = 107 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.504 days = 107 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.504 days = 107 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.504 days = 107 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.504 days = 107 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.505 days = 85 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.505 days = 85 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.505 days = 85 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.505 days = 85 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.505 days = 85 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.506 days = 86 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.506 days = 86 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.506 days = 86 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.506 days = 86 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.506 days = 86 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.507 days = 212 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.507 days = 212 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.507 days = 212 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.507 days = 212 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.507 days = 212 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.508 days = 357 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.508 days = 357 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.508 days = 357 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.508 days = 357 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.508 days = 357 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.509 days = 595 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.509 days = 595 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.509 days = 595 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.509 days = 595 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.509 days = 595 } } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_spring.510 days = 326 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_spring.510 days = 326 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_spring.510 days = 326 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_spring.510 days = 326 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_spring.510 days = 326 } } }
+		}
+	}
+}

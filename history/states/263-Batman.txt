@@ -1,0 +1,19 @@
+state={
+	id=263
+	name="STATE_263"
+	manpower=726317
+	state_category=large_town
+	history={
+		owner=TUR
+		add_core_of=TUR
+		add_core_of=KUR
+		victory_points={ 2072 2 }
+		buildings={
+			infrastructure=4
+		}
+	}
+	provinces={
+		2070 2071 2072 2073 2074 2075
+	}
+	local_supplies=0.0
+}

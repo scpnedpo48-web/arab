@@ -1,0 +1,20 @@
+state={
+	id=336
+	name="STATE_336"
+	manpower=25189
+	state_category=pastoral
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=NTC
+		add_core_of=HOR
+		victory_points={ 2711 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2710 2711 2734 2735 2736 2758
+	}
+	local_supplies=0.0
+}

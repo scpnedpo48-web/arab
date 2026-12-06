@@ -1,0 +1,19 @@
+state={
+	id=142
+	name="STATE_142"
+	manpower=111508
+	state_category=rural
+	impassable=yes
+	history={
+		owner=MLI
+		add_core_of=MLI
+		victory_points={ 1165 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		1159 1160 1161 1162 1163 1164 1165 1166 1167 1168
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,21 @@
+state={
+	id=188
+	name="STATE_188"
+	manpower=4845806
+	state_category=large_city
+	history={
+		owner=MOR
+		add_core_of=MOR
+		victory_points={ 1500 25 }
+		victory_points={ 1503 6 }
+		buildings={
+			infrastructure=4
+			industrial_complex=3
+			air_base=3
+		}
+	}
+	provinces={
+		1500 1501 1502 1503 1504 1505
+	}
+	local_supplies=0.0
+}

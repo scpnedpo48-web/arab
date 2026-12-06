@@ -1,0 +1,18 @@
+state={
+	id=159
+	name="STATE_159"
+	manpower=85776
+	state_category=rural
+	history={
+		owner=MAU
+		add_core_of=MAU
+		victory_points={ 1327 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		1325 1326 1327
+	}
+	local_supplies=0.0
+}

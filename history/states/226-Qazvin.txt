@@ -1,0 +1,18 @@
+state={
+	id=226
+	name="STATE_226"
+	manpower=1109100
+	state_category=large_town
+	history={
+		owner=IRN
+		add_core_of=IRN
+		victory_points={ 1815 4 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1811 1812 1813 1814 1815 1816 1817
+	}
+	local_supplies=0.0
+}

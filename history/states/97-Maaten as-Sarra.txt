@@ -1,0 +1,21 @@
+state={
+	id=97
+	name="STATE_97"
+	manpower=97465
+	state_category=rural
+	impassable=yes
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=HOR
+		add_core_of=TEB
+		victory_points={ 2961 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		2957 2958 2959 2960 2961 2963 2964 2965 2966 2967
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=311
+	name="STATE_311"
+	manpower=5951
+	state_category=enclave
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=FLA
+		victory_points={ 87 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		86 87 88 89
+	}
+	local_supplies=0.0
+}

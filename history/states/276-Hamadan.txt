@@ -1,0 +1,21 @@
+state={
+	id=276
+	name="STATE_276"
+	manpower=2145905
+	state_category=city
+	history={
+		owner=IRN
+		add_core_of=IRN
+		victory_points={ 2193 6 }
+		victory_points={ 2190 4 }
+		victory_points={ 2191 2 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		2189 2190 2191 2192 2193 2194 2195
+	}
+	local_supplies=0.0
+}

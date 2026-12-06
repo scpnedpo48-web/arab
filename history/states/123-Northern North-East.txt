@@ -1,0 +1,18 @@
+state={
+	id=123
+	name="STATE_123"
+	manpower=895735
+	state_category=large_town
+	history={
+		owner=SUD
+		add_core_of=SUD
+		victory_points={ 1019 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		1012 1013 1014 1015 1016 1017 1018 1019 1020 1021 1022
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,20 @@
+state={
+	id=168
+	name="STATE_168"
+	manpower=1480388
+	state_category=city
+	history={
+		owner=ERI
+		add_core_of=ERI
+		victory_points={ 1382 25 }
+		buildings={
+			infrastructure=2
+			industrial_complex=1
+			air_base=3
+		}
+	}
+	provinces={
+		1378 1379 1380 1381 1382 1383 1384 1385
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=49
+	name="STATE_49"
+	manpower=1071180
+	state_category=large_town
+	history={
+		owner=SYR
+		add_core_of=SYR
+		add_core_of=SDF
+		victory_points={ 358 2 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		356 358 360 3032 3033 3040
+	}
+	local_supplies=0.0
+}

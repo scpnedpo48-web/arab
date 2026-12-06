@@ -1,0 +1,2265 @@
+add_namespace = as_mil
+
+country_event = {
+	id = as_mil.1
+	title = as_mil.1.t
+	desc = as_mil.1.d
+	picture = GFX_as_mil_1
+	is_triggered_only = yes
+	option = {
+		name = as_mil.1.a
+	}
+}
+
+country_event = {
+	id = as_mil.101
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = IRQ
+				415 = { is_owned_by = BFC }
+			}
+			IRQ = { transfer_state = 415 }
+			415 = { add_manpower = -100 }
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.1 } }
+		if = { limit = { country_exists = IRQ } IRQ = { country_event = as_mil.1 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.2
+	title = as_mil.2.t
+	desc = as_mil.2.d
+	picture = GFX_as_mil_2
+	is_triggered_only = yes
+	option = {
+		name = as_mil.2.a
+	}
+}
+
+country_event = {
+	id = as_mil.102
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = FFL FFL = { has_character = FFL_christophe_de_saint_chamas } }
+			FFL = {
+				promote_character = FFL_christophe_de_saint_chamas
+				if = { limit = { has_character = FFL_alain_bouquin } retire_character = FFL_alain_bouquin }
+			}
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.2 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.3
+	title = as_mil.3.t
+	desc = as_mil.3.d
+	picture = GFX_as_mil_3
+	is_triggered_only = yes
+	option = {
+		name = as_mil.3.a
+	}
+}
+
+country_event = {
+	id = as_mil.103
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = BFC BFC = { has_character = BFC_david_capewell } }
+			BFC = {
+				promote_character = BFC_david_capewell
+				if = { limit = { has_character = BFC_stuart_peach } retire_character = BFC_stuart_peach }
+			}
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.3 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.4
+	title = as_mil.4.t
+	desc = as_mil.4.d
+	picture = GFX_as_mil_4
+	is_triggered_only = yes
+	option = {
+		name = as_mil.4.a
+	}
+}
+
+country_event = {
+	id = as_mil.104
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = IRQ
+				374 = { is_owned_by = CJT }
+			}
+			IRQ = { transfer_state = 374 }
+			374 = { add_manpower = -20000 }
+		}
+		if = {
+			limit = {
+				country_exists = IRQ
+				375 = { is_owned_by = CJT }
+			}
+			IRQ = { transfer_state = 375 }
+			375 = { add_manpower = -8000 }
+		}
+		if = {
+			limit = {
+				country_exists = IRQ
+				376 = { is_owned_by = CJT }
+			}
+			IRQ = { transfer_state = 376 }
+			376 = { add_manpower = -6000 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.4 } }
+		if = { limit = { country_exists = IRQ } IRQ = { country_event = as_mil.4 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.5
+	title = as_mil.5.t
+	desc = as_mil.5.d
+	picture = GFX_as_mil_5
+	is_triggered_only = yes
+	option = {
+		name = as_mil.5.a
+	}
+}
+
+country_event = {
+	id = as_mil.105
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = GRU GRU = { has_character = GRU_igor_sergun } }
+			GRU = {
+				promote_character = GRU_igor_sergun
+				if = { limit = { has_character = GRU_aleksandr_shlyakhturov } retire_character = GRU_aleksandr_shlyakhturov }
+			}
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.5 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.6
+	title = as_mil.6.t
+	desc = as_mil.6.d
+	picture = GFX_as_mil_6
+	is_triggered_only = yes
+	option = {
+		name = as_mil.6.a
+	}
+}
+
+country_event = {
+	id = as_mil.106
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 404 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 404
+			}
+			404 = { add_manpower = 100 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.6 } }
+		if = { limit = { country_exists = TUR } TUR = { country_event = as_mil.6 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.7
+	title = as_mil.7.t
+	desc = as_mil.7.d
+	picture = GFX_as_mil_7
+	is_triggered_only = yes
+	option = {
+		name = as_mil.7.a
+	}
+}
+
+country_event = {
+	id = as_mil.107
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = HAM HAM = { is_in_faction = yes is_faction_leader = no } } HAM = { leave_faction = yes } }
+		if = { limit = { country_exists = HAM } HAM = { country_event = as_mil.7 } }
+		if = { limit = { country_exists = IRN } IRN = { country_event = as_mil.7 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.7 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.8
+	title = as_mil.8.t
+	desc = as_mil.8.d
+	picture = GFX_as_mil_8
+	is_triggered_only = yes
+	option = {
+		name = as_mil.8.a
+	}
+}
+
+country_event = {
+	id = as_mil.108
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = FFL
+				NOT = { 382 = { is_owned_by = FFL } }
+			}
+			FFL = {
+				transfer_state = 382
+				load_oob = "FFL_serval_gao"
+			}
+			382 = { add_manpower = 1000 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.8 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.8 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.9
+	title = as_mil.9.t
+	desc = as_mil.9.d
+	picture = GFX_as_mil_9
+	is_triggered_only = yes
+	option = {
+		name = as_mil.9.a
+	}
+}
+
+country_event = {
+	id = as_mil.109
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = FFL
+				NOT = { 395 = { is_owned_by = FFL } }
+			}
+			FFL = {
+				transfer_state = 395
+				load_oob = "FFL_serval_timbuktu"
+			}
+			395 = { add_manpower = 300 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.9 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.9 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.10
+	title = as_mil.10.t
+	desc = as_mil.10.d
+	picture = GFX_as_mil_10
+	is_triggered_only = yes
+	option = {
+		name = as_mil.10.a
+	}
+}
+
+country_event = {
+	id = as_mil.110
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = FFL
+				NOT = { 383 = { is_owned_by = FFL } }
+			}
+			FFL = {
+				transfer_state = 383
+				load_oob = "FFL_serval_tessalit"
+			}
+			383 = { add_manpower = 400 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.10 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.10 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.11
+	title = as_mil.11.t
+	desc = as_mil.11.d
+	picture = GFX_as_mil_11
+	is_triggered_only = yes
+	option = {
+		name = as_mil.11.a
+	}
+}
+
+country_event = {
+	id = as_mil.111
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 410 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 410
+				load_oob = "CJT_niger_niamey"
+			}
+			410 = { add_manpower = 500 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.11 } }
+		if = { limit = { country_exists = NGR } NGR = { country_event = as_mil.11 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.12
+	title = as_mil.12.t
+	desc = as_mil.12.d
+	picture = GFX_as_mil_12
+	is_triggered_only = yes
+	option = {
+		name = as_mil.12.a
+	}
+}
+
+country_event = {
+	id = as_mil.112
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = CJT CJT = { has_character = CJT_lloyd_austin } }
+			CJT = {
+				promote_character = CJT_lloyd_austin
+				if = { limit = { has_character = CJT_james_mattis } retire_character = CJT_james_mattis }
+			}
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.12 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.13
+	title = as_mil.13.t
+	desc = as_mil.13.d
+	picture = GFX_as_mil_13
+	is_triggered_only = yes
+	option = {
+		name = as_mil.13.a
+	}
+}
+
+country_event = {
+	id = as_mil.113
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 405 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 405
+				load_oob = "CJT_jordan_salti"
+			}
+			405 = { add_manpower = 1500 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.13 } }
+		if = { limit = { country_exists = JOR } JOR = { country_event = as_mil.13 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.14
+	title = as_mil.14.t
+	desc = as_mil.14.d
+	picture = GFX_as_mil_14
+	is_triggered_only = yes
+	option = {
+		name = as_mil.14.a
+	}
+}
+
+country_event = {
+	id = as_mil.114
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = GRU }
+			GRU = {
+				set_cosmetic_tag = GRU_SLAVIC_CORPS
+				if = { limit = { country_exists = RAP } annex_country = { target = RAP transfer_troops = yes } }
+			}
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.14 } }
+		if = { limit = { country_exists = RAP } RAP = { country_event = as_mil.14 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.14 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.15
+	title = as_mil.15.t
+	desc = as_mil.15.d
+	picture = GFX_as_mil_15
+	is_triggered_only = yes
+	option = {
+		name = as_mil.15.a
+	}
+}
+
+country_event = {
+	id = as_mil.115
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = GRU }
+			GRU = {
+				set_cosmetic_tag = GRU_WAGNER
+				if = { limit = { NOT = { has_character = GRU_dmitry_utkin } } recruit_character = GRU_dmitry_utkin }
+				army_experience = 25
+			}
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.15 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.15 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.16
+	title = as_mil.16.t
+	desc = as_mil.16.d
+	picture = GFX_as_mil_16
+	is_triggered_only = yes
+	option = {
+		name = as_mil.16.a
+	}
+}
+
+country_event = {
+	id = as_mil.116
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = FFL FFL = { has_character = FFL_jean_maurin } }
+			FFL = {
+				promote_character = FFL_jean_maurin
+				if = { limit = { has_character = FFL_christophe_de_saint_chamas } retire_character = FFL_christophe_de_saint_chamas }
+			}
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.16 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.17
+	title = as_mil.17.t
+	desc = as_mil.17.d
+	picture = GFX_as_mil_17
+	is_triggered_only = yes
+	option = {
+		name = as_mil.17.a
+	}
+}
+
+country_event = {
+	id = as_mil.117
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = FFL
+				NOT = { 384 = { is_owned_by = FFL } }
+			}
+			FFL = {
+				transfer_state = 384
+				load_oob = "FFL_barkhane_faya"
+			}
+			384 = { add_manpower = 300 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.17 } }
+		if = { limit = { country_exists = CHA } CHA = { country_event = as_mil.17 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.18
+	title = as_mil.18.t
+	desc = as_mil.18.d
+	picture = GFX_as_mil_18
+	is_triggered_only = yes
+	option = {
+		name = as_mil.18.a
+	}
+}
+
+country_event = {
+	id = as_mil.118
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 379 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 379
+				load_oob = "CJT_oir_erbil"
+			}
+			379 = { add_manpower = 1500 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.18 } }
+		if = { limit = { country_exists = IRQ } IRQ = { country_event = as_mil.18 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.19
+	title = as_mil.19.t
+	desc = as_mil.19.d
+	picture = GFX_as_mil_19
+	is_triggered_only = yes
+	option = {
+		name = as_mil.19.a
+	}
+}
+
+country_event = {
+	id = as_mil.119
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { 412 = { is_owned_by = BFC } }
+			412 = { add_manpower = 600 }
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.19 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.20
+	title = as_mil.20.t
+	desc = as_mil.20.d
+	picture = GFX_as_mil_20
+	is_triggered_only = yes
+	option = {
+		name = as_mil.20.a
+	}
+}
+
+country_event = {
+	id = as_mil.120
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = FFL
+				NOT = { 385 = { is_owned_by = FFL } }
+			}
+			FFL = {
+				transfer_state = 385
+				load_oob = "FFL_barkhane_madama"
+			}
+			385 = { add_manpower = 200 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.20 } }
+		if = { limit = { country_exists = NGR } NGR = { country_event = as_mil.20 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.21
+	title = as_mil.21.t
+	desc = as_mil.21.d
+	picture = GFX_as_mil_21
+	is_triggered_only = yes
+	option = {
+		name = as_mil.21.a
+	}
+}
+
+country_event = {
+	id = as_mil.121
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 376 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 376
+				load_oob = "CJT_oir_asad"
+			}
+			376 = { add_manpower = 1500 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.21 } }
+		if = { limit = { country_exists = IRQ } IRQ = { country_event = as_mil.21 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.22
+	title = as_mil.22.t
+	desc = as_mil.22.d
+	picture = GFX_as_mil_22
+	is_triggered_only = yes
+	option = {
+		name = as_mil.22.a
+	}
+}
+
+country_event = {
+	id = as_mil.122
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = BFC BFC = { has_character = BFC_john_lorimer } }
+			BFC = {
+				promote_character = BFC_john_lorimer
+				if = { limit = { has_character = BFC_david_capewell } retire_character = BFC_david_capewell }
+			}
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.22 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.23
+	title = as_mil.23.t
+	desc = as_mil.23.d
+	picture = GFX_as_mil_23
+	is_triggered_only = yes
+	option = {
+		name = as_mil.23.a
+	}
+}
+
+country_event = {
+	id = as_mil.123
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = BFC
+				NOT = { 416 = { is_owned_by = BFC } }
+			}
+			BFC = {
+				transfer_state = 416
+				load_oob = "BFC_taji"
+			}
+			416 = { add_manpower = 400 }
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.23 } }
+		if = { limit = { country_exists = IRQ } IRQ = { country_event = as_mil.23 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.24
+	title = as_mil.24.t
+	desc = as_mil.24.d
+	picture = GFX_as_mil_24
+	is_triggered_only = yes
+	option = {
+		name = as_mil.24.a
+	}
+}
+
+country_event = {
+	id = as_mil.124
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 378 = { is_owned_by = GRU } }
+			}
+			GRU = {
+				transfer_state = 378
+				load_oob = "GRU_wagner_khmeimim"
+			}
+			378 = { add_manpower = 1500 }
+		}
+		if = { limit = { country_exists = SYR country_exists = GRU } SYR = { give_military_access = GRU } }
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.24 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.24 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.25
+	title = as_mil.25.t
+	desc = as_mil.25.d
+	picture = GFX_as_mil_25
+	is_triggered_only = yes
+	option = {
+		name = as_mil.25.a
+	}
+}
+
+country_event = {
+	id = as_mil.125
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 380 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 380
+				load_oob = "CJT_syria_rmeilan"
+			}
+			380 = { add_manpower = 300 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.25 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.25 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.26
+	title = as_mil.26.t
+	desc = as_mil.26.d
+	picture = GFX_as_mil_26
+	is_triggered_only = yes
+	option = {
+		name = as_mil.26.a
+	}
+}
+
+country_event = {
+	id = as_mil.126
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = GRU GRU = { has_character = GRU_igor_korobov } }
+			GRU = {
+				promote_character = GRU_igor_korobov
+				if = { limit = { has_character = GRU_igor_sergun } retire_character = GRU_igor_sergun }
+			}
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.26 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.27
+	title = as_mil.27.t
+	desc = as_mil.27.d
+	picture = GFX_as_mil_27
+	is_triggered_only = yes
+	option = {
+		name = as_mil.27.a
+	}
+}
+
+country_event = {
+	id = as_mil.127
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 381 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 381
+				load_oob = "CJT_syria_tanf"
+			}
+			381 = { add_manpower = 200 }
+		}
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 406 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 406
+				load_oob = "CJT_jordan_tower22"
+			}
+			406 = { add_manpower = 350 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.27 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.27 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.28
+	title = as_mil.28.t
+	desc = as_mil.28.d
+	picture = GFX_as_mil_28
+	is_triggered_only = yes
+	option = {
+		name = as_mil.28.a
+	}
+}
+
+country_event = {
+	id = as_mil.128
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 394 = { is_owned_by = GRU } }
+			}
+			GRU = {
+				transfer_state = 394
+				load_oob = "GRU_wagner_t4"
+			}
+			394 = { add_manpower = 500 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.28 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.28 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.29
+	title = as_mil.29.t
+	desc = as_mil.29.d
+	picture = GFX_as_mil_29
+	is_triggered_only = yes
+	option = {
+		name = as_mil.29.a
+	}
+}
+
+country_event = {
+	id = as_mil.129
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 386 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 386
+				load_oob = "CJT_niger_agadez"
+			}
+			386 = { add_manpower = 800 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.29 } }
+		if = { limit = { country_exists = NGR } NGR = { country_event = as_mil.29 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.30
+	title = as_mil.30.t
+	desc = as_mil.30.d
+	picture = GFX_as_mil_30
+	is_triggered_only = yes
+	option = {
+		name = as_mil.30.a
+	}
+}
+
+country_event = {
+	id = as_mil.130
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 411 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 411
+			}
+			411 = { add_manpower = 70 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.30 } }
+		if = { limit = { country_exists = TUN } TUN = { country_event = as_mil.30 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.31
+	title = as_mil.31.t
+	desc = as_mil.31.d
+	picture = GFX_as_mil_31
+	is_triggered_only = yes
+	option = {
+		name = as_mil.31.a
+	}
+}
+
+country_event = {
+	id = as_mil.131
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 396 = { is_owned_by = GRU } }
+			}
+			GRU = {
+				transfer_state = 396
+				load_oob = "GRU_sidi_barrani"
+			}
+			396 = { add_manpower = 22 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.31 } }
+		if = { limit = { country_exists = EGY } EGY = { country_event = as_mil.31 } }
+		if = { limit = { country_exists = HOR } HOR = { country_event = as_mil.31 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.32
+	title = as_mil.32.t
+	desc = as_mil.32.d
+	picture = GFX_as_mil_32
+	is_triggered_only = yes
+	option = {
+		name = as_mil.32.a
+	}
+}
+
+country_event = {
+	id = as_mil.132
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = BFC BFC = { has_character = BFC_tim_fraser } }
+			BFC = {
+				promote_character = BFC_tim_fraser
+				if = { limit = { has_character = BFC_john_lorimer } retire_character = BFC_john_lorimer }
+			}
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.32 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.33
+	title = as_mil.33.t
+	desc = as_mil.33.d
+	picture = GFX_as_mil_33
+	is_triggered_only = yes
+	option = {
+		name = as_mil.33.a
+	}
+}
+
+country_event = {
+	id = as_mil.133
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = KRG } KRG = { add_stability = 0.05 add_war_support = 0.1 } }
+		if = { limit = { country_exists = IRQ } IRQ = { add_war_support = 0.05 } }
+		if = { limit = { country_exists = KRG } KRG = { country_event = as_mil.33 } }
+		if = { limit = { country_exists = IRQ } IRQ = { country_event = as_mil.33 } }
+		if = { limit = { country_exists = TUR } TUR = { country_event = as_mil.33 } }
+		if = { limit = { country_exists = IRN } IRN = { country_event = as_mil.33 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.34
+	title = as_mil.34.t
+	desc = as_mil.34.d
+	picture = GFX_as_mil_34
+	is_triggered_only = yes
+	option = {
+		name = as_mil.34.a
+	}
+}
+
+country_event = {
+	id = as_mil.134
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = KRG KRG = { has_character = KRG_nechirvan_barzani } }
+			KRG = {
+				promote_character = KRG_nechirvan_barzani
+				if = { limit = { has_character = KRG_masoud_barzani } retire_character = KRG_masoud_barzani }
+			}
+		}
+		if = { limit = { country_exists = KRG } KRG = { country_event = as_mil.34 } }
+		if = { limit = { country_exists = IRQ } IRQ = { country_event = as_mil.34 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.35
+	title = as_mil.35.t
+	desc = as_mil.35.d
+	picture = GFX_as_mil_35
+	is_triggered_only = yes
+	option = {
+		name = as_mil.35.a
+	}
+}
+
+country_event = {
+	id = as_mil.135
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = BFC
+				NOT = { 417 = { is_owned_by = BFC } }
+			}
+			BFC = {
+				transfer_state = 417
+				load_oob = "BFC_jufair"
+			}
+			417 = { add_manpower = 500 }
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.35 } }
+		if = { limit = { country_exists = BAH } BAH = { country_event = as_mil.35 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.36
+	title = as_mil.36.t
+	desc = as_mil.36.d
+	picture = GFX_as_mil_36
+	is_triggered_only = yes
+	option = {
+		name = as_mil.36.a
+	}
+}
+
+country_event = {
+	id = as_mil.136
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = FFL FFL = { has_character = FFL_denis_mistral } }
+			FFL = {
+				promote_character = FFL_denis_mistral
+				if = { limit = { has_character = FFL_jean_maurin } retire_character = FFL_jean_maurin }
+			}
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.36 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.37
+	title = as_mil.37.t
+	desc = as_mil.37.d
+	picture = GFX_as_mil_37
+	is_triggered_only = yes
+	option = {
+		name = as_mil.37.a
+	}
+}
+
+country_event = {
+	id = as_mil.137
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = BFC
+				NOT = { 418 = { is_owned_by = BFC } }
+			}
+			BFC = {
+				transfer_state = 418
+				load_oob = "BFC_bagnold"
+			}
+			418 = { add_manpower = 100 }
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.37 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.37 } }
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.37 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.38
+	title = as_mil.38.t
+	desc = as_mil.38.d
+	picture = GFX_as_mil_38
+	is_triggered_only = yes
+	option = {
+		name = as_mil.38.a
+	}
+}
+
+country_event = {
+	id = as_mil.138
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = GRU GRU = { has_character = GRU_igor_kostyukov } }
+			GRU = {
+				promote_character = GRU_igor_kostyukov
+				if = { limit = { has_character = GRU_igor_korobov } retire_character = GRU_igor_korobov }
+			}
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.38 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.39
+	title = as_mil.39.t
+	desc = as_mil.39.d
+	picture = GFX_as_mil_39
+	is_triggered_only = yes
+	option = {
+		name = as_mil.39.a
+	}
+}
+
+country_event = {
+	id = as_mil.139
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = BFC BFC = { has_character = BFC_ben_key } }
+			BFC = {
+				promote_character = BFC_ben_key
+				if = { limit = { has_character = BFC_tim_fraser } retire_character = BFC_tim_fraser }
+			}
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.39 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.40
+	title = as_mil.40.t
+	desc = as_mil.40.d
+	picture = GFX_as_mil_40
+	is_triggered_only = yes
+	option = {
+		name = as_mil.40.a
+	}
+}
+
+country_event = {
+	id = as_mil.140
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 407 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 407
+				load_oob = "CJT_saudi_sultan"
+			}
+			407 = { add_manpower = 2500 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.40 } }
+		if = { limit = { country_exists = SAU } SAU = { country_event = as_mil.40 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.41
+	title = as_mil.41.t
+	desc = as_mil.41.d
+	picture = GFX_as_mil_41
+	is_triggered_only = yes
+	option = {
+		name = as_mil.41.a
+	}
+}
+
+country_event = {
+	id = as_mil.141
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 408 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 408
+				load_oob = "CJT_syria_oil"
+			}
+			408 = { add_manpower = 300 }
+		}
+		if = {
+			limit = {
+				country_exists = CJT
+				NOT = { 409 = { is_owned_by = CJT } }
+			}
+			CJT = {
+				transfer_state = 409
+			}
+			409 = { add_manpower = 300 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.41 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.41 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.42
+	title = as_mil.42.t
+	desc = as_mil.42.d
+	picture = GFX_as_mil_42
+	is_triggered_only = yes
+	option = {
+		name = as_mil.42.a
+	}
+}
+
+country_event = {
+	id = as_mil.142
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 393 = { is_owned_by = GRU } }
+			}
+			GRU = {
+				transfer_state = 393
+				load_oob = "GRU_qamishli"
+			}
+			393 = { add_manpower = 300 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.42 } }
+		if = { limit = { country_exists = SYR } SYR = { country_event = as_mil.42 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.43
+	title = as_mil.43.t
+	desc = as_mil.43.d
+	picture = GFX_as_mil_43
+	is_triggered_only = yes
+	option = {
+		name = as_mil.43.a
+	}
+}
+
+country_event = {
+	id = as_mil.143
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 387 = { is_owned_by = GRU } }
+				GRU = { has_cosmetic_tag = GRU_WAGNER }
+				387 = { OR = { is_owned_by = HOR is_owned_by = LBY is_owned_by = TEB } }
+			}
+			GRU = {
+				transfer_state = 387
+				load_oob = "GRU_wagner_jufra"
+			}
+			387 = { add_manpower = 1200 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.43 } }
+		if = { limit = { country_exists = LBY } LBY = { country_event = as_mil.43 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.44
+	title = as_mil.44.t
+	desc = as_mil.44.d
+	picture = GFX_as_mil_44
+	is_triggered_only = yes
+	option = {
+		name = as_mil.44.a
+	}
+}
+
+country_event = {
+	id = as_mil.144
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 388 = { is_owned_by = GRU } }
+				GRU = { has_cosmetic_tag = GRU_WAGNER }
+				388 = { OR = { is_owned_by = HOR is_owned_by = LBY is_owned_by = TEB } }
+			}
+			GRU = {
+				transfer_state = 388
+				load_oob = "GRU_wagner_ghardabiya"
+			}
+			388 = { add_manpower = 800 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.44 } }
+		if = { limit = { country_exists = HOR } HOR = { country_event = as_mil.44 } }
+		if = { limit = { country_exists = NTC } NTC = { country_event = as_mil.44 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.45
+	title = as_mil.45.t
+	desc = as_mil.45.d
+	picture = GFX_as_mil_45
+	is_triggered_only = yes
+	option = {
+		name = as_mil.45.a
+	}
+}
+
+country_event = {
+	id = as_mil.145
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 389 = { is_owned_by = GRU } }
+				GRU = { has_cosmetic_tag = GRU_WAGNER }
+				389 = { OR = { is_owned_by = HOR is_owned_by = LBY is_owned_by = TEB } }
+			}
+			GRU = {
+				transfer_state = 389
+				load_oob = "GRU_wagner_brak"
+			}
+			389 = { add_manpower = 300 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.45 } }
+		if = { limit = { country_exists = HOR } HOR = { country_event = as_mil.45 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.46
+	title = as_mil.46.t
+	desc = as_mil.46.d
+	picture = GFX_as_mil_46
+	is_triggered_only = yes
+	option = {
+		name = as_mil.46.a
+	}
+}
+
+country_event = {
+	id = as_mil.146
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = FFL FFL = { has_character = FFL_alain_lardet } }
+			FFL = {
+				promote_character = FFL_alain_lardet
+				if = { limit = { has_character = FFL_denis_mistral } retire_character = FFL_denis_mistral }
+			}
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.46 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.47
+	title = as_mil.47.t
+	desc = as_mil.47.d
+	picture = GFX_as_mil_47
+	is_triggered_only = yes
+	option = {
+		name = as_mil.47.a
+	}
+}
+
+country_event = {
+	id = as_mil.147
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = IRQ
+				416 = { is_owned_by = BFC }
+			}
+			IRQ = { transfer_state = 416 }
+			416 = { add_manpower = -400 }
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.47 } }
+		if = { limit = { country_exists = IRQ } IRQ = { country_event = as_mil.47 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.48
+	title = as_mil.48.t
+	desc = as_mil.48.d
+	picture = GFX_as_mil_48
+	is_triggered_only = yes
+	option = {
+		name = as_mil.48.a
+	}
+}
+
+country_event = {
+	id = as_mil.148
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { 418 = { is_owned_by = BFC } }
+			418 = { add_manpower = 250 }
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.48 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.48 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.49
+	title = as_mil.49.t
+	desc = as_mil.49.d
+	picture = GFX_as_mil_49
+	is_triggered_only = yes
+	option = {
+		name = as_mil.49.a
+	}
+}
+
+country_event = {
+	id = as_mil.149
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = BFC BFC = { has_character = BFC_charles_stickland } }
+			BFC = {
+				promote_character = BFC_charles_stickland
+				if = { limit = { has_character = BFC_ben_key } retire_character = BFC_ben_key }
+			}
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.49 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.50
+	title = as_mil.50.t
+	desc = as_mil.50.d
+	picture = GFX_as_mil_50
+	is_triggered_only = yes
+	option = {
+		name = as_mil.50.a
+	}
+}
+
+country_event = {
+	id = as_mil.150
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = MLI
+				395 = { is_owned_by = FFL }
+			}
+			MLI = { transfer_state = 395 }
+			395 = { add_manpower = -300 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.50 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.50 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.51
+	title = as_mil.51.t
+	desc = as_mil.51.d
+	picture = GFX_as_mil_51
+	is_triggered_only = yes
+	option = {
+		name = as_mil.51.a
+	}
+}
+
+country_event = {
+	id = as_mil.151
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 395 = { is_owned_by = GRU } }
+				GRU = { has_cosmetic_tag = GRU_WAGNER }
+			}
+			GRU = {
+				transfer_state = 395
+				load_oob = "GRU_wagner_timbuktu"
+			}
+			395 = { add_manpower = 300 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.51 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.51 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.52
+	title = as_mil.52.t
+	desc = as_mil.52.d
+	picture = GFX_as_mil_52
+	is_triggered_only = yes
+	option = {
+		name = as_mil.52.a
+	}
+}
+
+country_event = {
+	id = as_mil.152
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = MLI
+				383 = { is_owned_by = FFL }
+			}
+			MLI = { transfer_state = 383 }
+			383 = { add_manpower = -400 }
+		}
+		if = {
+			limit = {
+				country_exists = MLI
+				382 = { is_owned_by = FFL }
+			}
+			MLI = { transfer_state = 382 }
+			382 = { add_manpower = -1000 }
+		}
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 382 = { is_owned_by = GRU } }
+				GRU = { has_cosmetic_tag = GRU_WAGNER }
+			}
+			GRU = {
+				transfer_state = 382
+				load_oob = "GRU_wagner_gao"
+			}
+			382 = { add_manpower = 400 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.52 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.52 } }
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.52 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.53
+	title = as_mil.53.t
+	desc = as_mil.53.d
+	picture = GFX_as_mil_53
+	is_triggered_only = yes
+	option = {
+		name = as_mil.53.a
+	}
+}
+
+country_event = {
+	id = as_mil.153
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = MLI
+				418 = { is_owned_by = BFC }
+			}
+			MLI = { transfer_state = 418 }
+			418 = { add_manpower = -350 }
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.53 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.53 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.54
+	title = as_mil.54.t
+	desc = as_mil.54.d
+	picture = GFX_as_mil_54
+	is_triggered_only = yes
+	option = {
+		name = as_mil.54.a
+	}
+}
+
+country_event = {
+	id = as_mil.154
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = FFL FFL = { has_character = FFL_cyrille_youchtchenko } }
+			FFL = {
+				promote_character = FFL_cyrille_youchtchenko
+				if = { limit = { has_character = FFL_alain_lardet } retire_character = FFL_alain_lardet }
+			}
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.54 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.55
+	title = as_mil.55.t
+	desc = as_mil.55.d
+	picture = GFX_as_mil_55
+	is_triggered_only = yes
+	option = {
+		name = as_mil.55.a
+	}
+}
+
+country_event = {
+	id = as_mil.155
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = GRU GRU = { has_character = GRU_dmitry_utkin } } GRU = { retire_character = GRU_dmitry_utkin add_stability = -0.15 } }
+		if = { limit = { country_exists = GRU GRU = { NOT = { has_character = GRU_andrei_troshev } } } GRU = { recruit_character = GRU_andrei_troshev } }
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.55 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.56
+	title = as_mil.56.t
+	desc = as_mil.56.d
+	picture = GFX_as_mil_56
+	is_triggered_only = yes
+	option = {
+		name = as_mil.56.a
+	}
+}
+
+country_event = {
+	id = as_mil.156
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = GRU }
+			GRU = {
+				set_cosmetic_tag = GRU_AFRICA_CORPS
+				if = { limit = { NOT = { has_character = GRU_yunus_bek_yevkurov } } recruit_character = GRU_yunus_bek_yevkurov }
+			}
+		}
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 390 = { is_owned_by = GRU } }
+				390 = { OR = { is_owned_by = HOR is_owned_by = LBY is_owned_by = TEB } }
+			}
+			GRU = {
+				transfer_state = 390
+				load_oob = "GRU_ac_khadim"
+			}
+			390 = { add_manpower = 300 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.56 } }
+		if = { limit = { country_exists = HOR } HOR = { country_event = as_mil.56 } }
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.56 } }
+		if = { limit = { country_exists = NGR } NGR = { country_event = as_mil.56 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.57
+	title = as_mil.57.t
+	desc = as_mil.57.d
+	picture = GFX_as_mil_57
+	is_triggered_only = yes
+	option = {
+		name = as_mil.57.a
+	}
+}
+
+country_event = {
+	id = as_mil.157
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = NGR
+				385 = { is_owned_by = FFL }
+			}
+			NGR = { transfer_state = 385 }
+			385 = { add_manpower = -200 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.57 } }
+		if = { limit = { country_exists = NGR } NGR = { country_event = as_mil.57 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.58
+	title = as_mil.58.t
+	desc = as_mil.58.d
+	picture = GFX_as_mil_58
+	is_triggered_only = yes
+	option = {
+		name = as_mil.58.a
+	}
+}
+
+country_event = {
+	id = as_mil.158
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		every_country = { limit = { OR = { tag = MLI tag = BFA tag = NGR } is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+		if = { limit = { country_exists = MLI MLI = { is_in_faction = no } }
+			MLI = { create_faction = AS_AES }
+			if = { limit = { country_exists = BFA BFA = { is_in_faction = no } } MLI = { add_to_faction = BFA } }
+			if = { limit = { country_exists = NGR NGR = { is_in_faction = no } } MLI = { add_to_faction = NGR } }
+		}
+		if = { limit = { country_exists = MLI } MLI = { country_event = as_mil.58 } }
+		if = { limit = { country_exists = BFA } BFA = { country_event = as_mil.58 } }
+		if = { limit = { country_exists = NGR } NGR = { country_event = as_mil.58 } }
+		if = { limit = { country_exists = NGA } NGA = { country_event = as_mil.58 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.59
+	title = as_mil.59.t
+	desc = as_mil.59.d
+	picture = GFX_as_mil_59
+	is_triggered_only = yes
+	option = {
+		name = as_mil.59.a
+	}
+}
+
+country_event = {
+	id = as_mil.159
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 392 = { is_owned_by = GRU } }
+				392 = { OR = { is_owned_by = HOR is_owned_by = LBY is_owned_by = TEB } }
+			}
+			GRU = {
+				transfer_state = 392
+				load_oob = "GRU_ac_tobruk"
+			}
+			392 = { add_manpower = 200 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.59 } }
+		if = { limit = { country_exists = HOR } HOR = { country_event = as_mil.59 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.60
+	title = as_mil.60.t
+	desc = as_mil.60.d
+	picture = GFX_as_mil_60
+	is_triggered_only = yes
+	option = {
+		name = as_mil.60.a
+	}
+}
+
+country_event = {
+	id = as_mil.160
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = NGR
+				410 = { is_owned_by = CJT }
+			}
+			NGR = { transfer_state = 410 }
+			410 = { add_manpower = -500 }
+		}
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 410 = { is_owned_by = GRU } }
+			}
+			GRU = {
+				transfer_state = 410
+				load_oob = "GRU_ac_niamey"
+			}
+			410 = { add_manpower = 100 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.60 } }
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.60 } }
+		if = { limit = { country_exists = NGR } NGR = { country_event = as_mil.60 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.61
+	title = as_mil.61.t
+	desc = as_mil.61.d
+	picture = GFX_as_mil_61
+	is_triggered_only = yes
+	option = {
+		name = as_mil.61.a
+	}
+}
+
+country_event = {
+	id = as_mil.161
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = NGR
+				386 = { is_owned_by = CJT }
+			}
+			NGR = { transfer_state = 386 }
+			386 = { add_manpower = -800 }
+		}
+		if = { limit = { country_exists = CJT } CJT = { country_event = as_mil.61 } }
+		if = { limit = { country_exists = NGR } NGR = { country_event = as_mil.61 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.62
+	title = as_mil.62.t
+	desc = as_mil.62.d
+	picture = GFX_as_mil_62
+	is_triggered_only = yes
+	option = {
+		name = as_mil.62.a
+	}
+}
+
+country_event = {
+	id = as_mil.162
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = BFC BFC = { has_character = BFC_nick_perry } }
+			BFC = {
+				promote_character = BFC_nick_perry
+				if = { limit = { has_character = BFC_charles_stickland } retire_character = BFC_charles_stickland }
+			}
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.62 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.63
+	title = as_mil.63.t
+	desc = as_mil.63.d
+	picture = GFX_as_mil_63
+	is_triggered_only = yes
+	option = {
+		name = as_mil.63.a
+	}
+}
+
+country_event = {
+	id = as_mil.163
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = GRU
+				NOT = { 391 = { is_owned_by = GRU } }
+				391 = { OR = { is_owned_by = HOR is_owned_by = LBY is_owned_by = TEB } }
+			}
+			GRU = {
+				transfer_state = 391
+				load_oob = "GRU_ac_sarra"
+			}
+			391 = { add_manpower = 200 }
+		}
+		if = { limit = { country_exists = GRU } GRU = { country_event = as_mil.63 } }
+		if = { limit = { country_exists = HOR } HOR = { country_event = as_mil.63 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.64
+	title = as_mil.64.t
+	desc = as_mil.64.d
+	picture = GFX_as_mil_64
+	is_triggered_only = yes
+	option = {
+		name = as_mil.64.a
+	}
+}
+
+country_event = {
+	id = as_mil.164
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CHA
+				384 = { is_owned_by = FFL }
+			}
+			CHA = { transfer_state = 384 }
+			384 = { add_manpower = -300 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.64 } }
+		if = { limit = { country_exists = CHA } CHA = { country_event = as_mil.64 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.65
+	title = as_mil.65.t
+	desc = as_mil.65.d
+	picture = GFX_as_mil_65
+	is_triggered_only = yes
+	option = {
+		name = as_mil.65.a
+	}
+}
+
+country_event = {
+	id = as_mil.165
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = {
+				country_exists = CHA
+				377 = { is_owned_by = FFL }
+			}
+			CHA = { transfer_state = 377 }
+			377 = { add_manpower = -300 }
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.65 } }
+		if = { limit = { country_exists = CHA } CHA = { country_event = as_mil.65 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.66
+	title = as_mil.66.t
+	desc = as_mil.66.d
+	picture = GFX_as_mil_66
+	is_triggered_only = yes
+	option = {
+		name = as_mil.66.a
+	}
+}
+
+country_event = {
+	id = as_mil.166
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = FFL FFL = { has_character = FFL_christophe_de_la_chapelle } }
+			FFL = {
+				promote_character = FFL_christophe_de_la_chapelle
+				if = { limit = { has_character = FFL_cyrille_youchtchenko } retire_character = FFL_cyrille_youchtchenko }
+			}
+		}
+		if = { limit = { country_exists = FFL } FFL = { country_event = as_mil.66 } }
+		}
+	}
+}
+
+country_event = {
+	id = as_mil.67
+	title = as_mil.67.t
+	desc = as_mil.67.d
+	picture = GFX_as_mil_67
+	is_triggered_only = yes
+	option = {
+		name = as_mil.67.a
+	}
+}
+
+country_event = {
+	id = as_mil.167
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = {
+			limit = { country_exists = BFC BFC = { has_character = BFC_allan_marshall } }
+			BFC = {
+				promote_character = BFC_allan_marshall
+				if = { limit = { has_character = BFC_nick_perry } retire_character = BFC_nick_perry }
+			}
+		}
+		if = { limit = { country_exists = BFC } BFC = { country_event = as_mil.67 } }
+		}
+	}
+}

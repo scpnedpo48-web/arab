@@ -1,0 +1,20 @@
+state={
+	id=88
+	name="STATE_88"
+	manpower=375246
+	state_category=town
+	history={
+		owner=OMA
+		add_core_of=OMA
+		victory_points={ 703 25 }
+		buildings={
+			infrastructure=3
+			industrial_complex=1
+			air_base=3
+		}
+	}
+	provinces={
+		699 700 701 702 703
+	}
+	local_supplies=0.0
+}

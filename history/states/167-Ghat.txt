@@ -1,0 +1,19 @@
+state={
+	id=167
+	name="STATE_167"
+	manpower=78057
+	state_category=pastoral
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=TUA
+		victory_points={ 2893 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2786 2802 2823 2824 2845 2846 2863 2864 2882 2883 2893 2894
+	}
+	local_supplies=0.0
+}

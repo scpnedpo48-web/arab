@@ -1,0 +1,19 @@
+state={
+	id=340
+	name="STATE_340"
+	manpower=11106
+	state_category=wasteland
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=AMZ
+		victory_points={ 2446 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2441 2442 2443 2444 2445 2446 2447
+	}
+	local_supplies=0.0
+}

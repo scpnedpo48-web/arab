@@ -1,0 +1,18 @@
+state={
+	id=33
+	name="STATE_33"
+	manpower=328960
+	state_category=town
+	history={
+		owner=MLI
+		add_core_of=MLI
+		victory_points={ 248 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		245 246 247 248 249 250 251 252 253 254 255 256
+	}
+	local_supplies=0.0
+}

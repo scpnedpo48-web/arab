@@ -1,0 +1,25 @@
+state={
+	id=178
+	name="STATE_178"
+	manpower=2246418
+	state_category=city
+	resources={
+		oil=25
+	}
+	history={
+		owner=IRQ
+		add_core_of=IRQ
+		add_core_of=KUR
+		victory_points={ 1439 6 }
+		victory_points={ 1436 2 }
+		buildings={
+			infrastructure=3
+			arms_factory=1
+			fuel_silo=1
+		}
+	}
+	provinces={
+		1435 1436 1437 1438 1439 1440 1441 1442 1443 1444 1445
+	}
+	local_supplies=0.0
+}

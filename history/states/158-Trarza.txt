@@ -1,0 +1,18 @@
+state={
+	id=158
+	name="STATE_158"
+	manpower=429242
+	state_category=town
+	history={
+		owner=MAU
+		add_core_of=MAU
+		victory_points={ 1320 4 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		1318 1319 1320 1321 1322 1323 1324
+	}
+	local_supplies=0.0
+}

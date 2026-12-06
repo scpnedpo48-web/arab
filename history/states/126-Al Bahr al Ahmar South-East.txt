@@ -1,0 +1,18 @@
+state={
+	id=126
+	name="STATE_126"
+	manpower=2193886
+	state_category=city
+	history={
+		owner=EGY
+		add_core_of=EGY
+		victory_points={ 1047 1 }
+		buildings={
+			infrastructure=4
+		}
+	}
+	provinces={
+		1046 1047 1048 1049 1050 1051 1052 1053 1054
+	}
+	local_supplies=0.0
+}

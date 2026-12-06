@@ -1,0 +1,22 @@
+state={
+	id=50
+	name="STATE_50"
+	manpower=2951973
+	state_category=large_city
+	history={
+		owner=TUR
+		add_core_of=TUR
+		victory_points={ 399 10 }
+		victory_points={ 395 4 }
+		victory_points={ 392 4 }
+		victory_points={ 390 2 }
+		buildings={
+			infrastructure=5
+			industrial_complex=2
+		}
+	}
+	provinces={
+		390 391 392 393 394 395 396 397 398 399
+	}
+	local_supplies=0.0
+}

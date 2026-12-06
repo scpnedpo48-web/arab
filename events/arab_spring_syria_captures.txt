@@ -1,0 +1,1542 @@
+add_namespace = as_scap
+
+news_event = {
+	id = as_scap.1
+	title = as_scap.1.t
+	desc = as_scap.1.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.1.a
+	}
+}
+
+news_event = {
+	id = as_scap.2
+	title = as_scap.2.t
+	desc = as_scap.2.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.2.a
+	}
+}
+
+news_event = {
+	id = as_scap.3
+	title = as_scap.3.t
+	desc = as_scap.3.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.3.a
+	}
+}
+
+news_event = {
+	id = as_scap.4
+	title = as_scap.4.t
+	desc = as_scap.4.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.4.a
+	}
+}
+
+news_event = {
+	id = as_scap.5
+	title = as_scap.5.t
+	desc = as_scap.5.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.5.a
+	}
+}
+
+news_event = {
+	id = as_scap.6
+	title = as_scap.6.t
+	desc = as_scap.6.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.6.a
+	}
+}
+
+news_event = {
+	id = as_scap.7
+	title = as_scap.7.t
+	desc = as_scap.7.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.7.a
+	}
+}
+
+news_event = {
+	id = as_scap.8
+	title = as_scap.8.t
+	desc = as_scap.8.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.8.a
+	}
+}
+
+news_event = {
+	id = as_scap.9
+	title = as_scap.9.t
+	desc = as_scap.9.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.9.a
+	}
+}
+
+news_event = {
+	id = as_scap.10
+	title = as_scap.10.t
+	desc = as_scap.10.d
+	picture = GFX_as_capS_1
+	is_triggered_only = yes
+	option = {
+		name = as_scap.10.a
+	}
+}
+
+news_event = {
+	id = as_scap.11
+	title = as_scap.11.t
+	desc = as_scap.11.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.11.a
+	}
+}
+
+news_event = {
+	id = as_scap.12
+	title = as_scap.12.t
+	desc = as_scap.12.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.12.a
+	}
+}
+
+news_event = {
+	id = as_scap.13
+	title = as_scap.13.t
+	desc = as_scap.13.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.13.a
+	}
+}
+
+news_event = {
+	id = as_scap.14
+	title = as_scap.14.t
+	desc = as_scap.14.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.14.a
+	}
+}
+
+news_event = {
+	id = as_scap.15
+	title = as_scap.15.t
+	desc = as_scap.15.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.15.a
+	}
+}
+
+news_event = {
+	id = as_scap.16
+	title = as_scap.16.t
+	desc = as_scap.16.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.16.a
+	}
+}
+
+news_event = {
+	id = as_scap.17
+	title = as_scap.17.t
+	desc = as_scap.17.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.17.a
+	}
+}
+
+news_event = {
+	id = as_scap.18
+	title = as_scap.18.t
+	desc = as_scap.18.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.18.a
+	}
+}
+
+news_event = {
+	id = as_scap.19
+	title = as_scap.19.t
+	desc = as_scap.19.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.19.a
+	}
+}
+
+news_event = {
+	id = as_scap.20
+	title = as_scap.20.t
+	desc = as_scap.20.d
+	picture = GFX_as_capS_2
+	is_triggered_only = yes
+	option = {
+		name = as_scap.20.a
+	}
+}
+
+news_event = {
+	id = as_scap.21
+	title = as_scap.21.t
+	desc = as_scap.21.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.21.a
+	}
+}
+
+news_event = {
+	id = as_scap.22
+	title = as_scap.22.t
+	desc = as_scap.22.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.22.a
+	}
+}
+
+news_event = {
+	id = as_scap.23
+	title = as_scap.23.t
+	desc = as_scap.23.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.23.a
+	}
+}
+
+news_event = {
+	id = as_scap.24
+	title = as_scap.24.t
+	desc = as_scap.24.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.24.a
+	}
+}
+
+news_event = {
+	id = as_scap.25
+	title = as_scap.25.t
+	desc = as_scap.25.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.25.a
+	}
+}
+
+news_event = {
+	id = as_scap.26
+	title = as_scap.26.t
+	desc = as_scap.26.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.26.a
+	}
+}
+
+news_event = {
+	id = as_scap.27
+	title = as_scap.27.t
+	desc = as_scap.27.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.27.a
+	}
+}
+
+news_event = {
+	id = as_scap.28
+	title = as_scap.28.t
+	desc = as_scap.28.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.28.a
+	}
+}
+
+news_event = {
+	id = as_scap.29
+	title = as_scap.29.t
+	desc = as_scap.29.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.29.a
+	}
+}
+
+news_event = {
+	id = as_scap.30
+	title = as_scap.30.t
+	desc = as_scap.30.d
+	picture = GFX_as_cap_131
+	is_triggered_only = yes
+	option = {
+		name = as_scap.30.a
+	}
+}
+
+news_event = {
+	id = as_scap.31
+	title = as_scap.31.t
+	desc = as_scap.31.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.31.a
+	}
+}
+
+news_event = {
+	id = as_scap.32
+	title = as_scap.32.t
+	desc = as_scap.32.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.32.a
+	}
+}
+
+news_event = {
+	id = as_scap.33
+	title = as_scap.33.t
+	desc = as_scap.33.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.33.a
+	}
+}
+
+news_event = {
+	id = as_scap.34
+	title = as_scap.34.t
+	desc = as_scap.34.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.34.a
+	}
+}
+
+news_event = {
+	id = as_scap.35
+	title = as_scap.35.t
+	desc = as_scap.35.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.35.a
+	}
+}
+
+news_event = {
+	id = as_scap.36
+	title = as_scap.36.t
+	desc = as_scap.36.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.36.a
+	}
+}
+
+news_event = {
+	id = as_scap.37
+	title = as_scap.37.t
+	desc = as_scap.37.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.37.a
+	}
+}
+
+news_event = {
+	id = as_scap.38
+	title = as_scap.38.t
+	desc = as_scap.38.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.38.a
+	}
+}
+
+news_event = {
+	id = as_scap.39
+	title = as_scap.39.t
+	desc = as_scap.39.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.39.a
+	}
+}
+
+news_event = {
+	id = as_scap.40
+	title = as_scap.40.t
+	desc = as_scap.40.d
+	picture = GFX_as_capS_4
+	is_triggered_only = yes
+	option = {
+		name = as_scap.40.a
+	}
+}
+
+news_event = {
+	id = as_scap.41
+	title = as_scap.41.t
+	desc = as_scap.41.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.41.a
+	}
+}
+
+news_event = {
+	id = as_scap.42
+	title = as_scap.42.t
+	desc = as_scap.42.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.42.a
+	}
+}
+
+news_event = {
+	id = as_scap.43
+	title = as_scap.43.t
+	desc = as_scap.43.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.43.a
+	}
+}
+
+news_event = {
+	id = as_scap.44
+	title = as_scap.44.t
+	desc = as_scap.44.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.44.a
+	}
+}
+
+news_event = {
+	id = as_scap.45
+	title = as_scap.45.t
+	desc = as_scap.45.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.45.a
+	}
+}
+
+news_event = {
+	id = as_scap.46
+	title = as_scap.46.t
+	desc = as_scap.46.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.46.a
+	}
+}
+
+news_event = {
+	id = as_scap.47
+	title = as_scap.47.t
+	desc = as_scap.47.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.47.a
+	}
+}
+
+news_event = {
+	id = as_scap.48
+	title = as_scap.48.t
+	desc = as_scap.48.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.48.a
+	}
+}
+
+news_event = {
+	id = as_scap.49
+	title = as_scap.49.t
+	desc = as_scap.49.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.49.a
+	}
+}
+
+news_event = {
+	id = as_scap.50
+	title = as_scap.50.t
+	desc = as_scap.50.d
+	picture = GFX_as_capS_5
+	is_triggered_only = yes
+	option = {
+		name = as_scap.50.a
+	}
+}
+
+news_event = {
+	id = as_scap.51
+	title = as_scap.51.t
+	desc = as_scap.51.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.51.a
+	}
+}
+
+news_event = {
+	id = as_scap.52
+	title = as_scap.52.t
+	desc = as_scap.52.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.52.a
+	}
+}
+
+news_event = {
+	id = as_scap.53
+	title = as_scap.53.t
+	desc = as_scap.53.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.53.a
+	}
+}
+
+news_event = {
+	id = as_scap.54
+	title = as_scap.54.t
+	desc = as_scap.54.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.54.a
+	}
+}
+
+news_event = {
+	id = as_scap.55
+	title = as_scap.55.t
+	desc = as_scap.55.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.55.a
+	}
+}
+
+news_event = {
+	id = as_scap.56
+	title = as_scap.56.t
+	desc = as_scap.56.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.56.a
+	}
+}
+
+news_event = {
+	id = as_scap.57
+	title = as_scap.57.t
+	desc = as_scap.57.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.57.a
+	}
+}
+
+news_event = {
+	id = as_scap.58
+	title = as_scap.58.t
+	desc = as_scap.58.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.58.a
+	}
+}
+
+news_event = {
+	id = as_scap.59
+	title = as_scap.59.t
+	desc = as_scap.59.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.59.a
+	}
+}
+
+news_event = {
+	id = as_scap.60
+	title = as_scap.60.t
+	desc = as_scap.60.d
+	picture = GFX_as_capS_6
+	is_triggered_only = yes
+	option = {
+		name = as_scap.60.a
+	}
+}
+
+news_event = {
+	id = as_scap.61
+	title = as_scap.61.t
+	desc = as_scap.61.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.61.a
+	}
+}
+
+news_event = {
+	id = as_scap.62
+	title = as_scap.62.t
+	desc = as_scap.62.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.62.a
+	}
+}
+
+news_event = {
+	id = as_scap.63
+	title = as_scap.63.t
+	desc = as_scap.63.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.63.a
+	}
+}
+
+news_event = {
+	id = as_scap.64
+	title = as_scap.64.t
+	desc = as_scap.64.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.64.a
+	}
+}
+
+news_event = {
+	id = as_scap.65
+	title = as_scap.65.t
+	desc = as_scap.65.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.65.a
+	}
+}
+
+news_event = {
+	id = as_scap.66
+	title = as_scap.66.t
+	desc = as_scap.66.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.66.a
+	}
+}
+
+news_event = {
+	id = as_scap.67
+	title = as_scap.67.t
+	desc = as_scap.67.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.67.a
+	}
+}
+
+news_event = {
+	id = as_scap.68
+	title = as_scap.68.t
+	desc = as_scap.68.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.68.a
+	}
+}
+
+news_event = {
+	id = as_scap.69
+	title = as_scap.69.t
+	desc = as_scap.69.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.69.a
+	}
+}
+
+news_event = {
+	id = as_scap.70
+	title = as_scap.70.t
+	desc = as_scap.70.d
+	picture = GFX_as_cap_41
+	is_triggered_only = yes
+	option = {
+		name = as_scap.70.a
+	}
+}
+
+news_event = {
+	id = as_scap.71
+	title = as_scap.71.t
+	desc = as_scap.71.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.71.a
+	}
+}
+
+news_event = {
+	id = as_scap.72
+	title = as_scap.72.t
+	desc = as_scap.72.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.72.a
+	}
+}
+
+news_event = {
+	id = as_scap.73
+	title = as_scap.73.t
+	desc = as_scap.73.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.73.a
+	}
+}
+
+news_event = {
+	id = as_scap.74
+	title = as_scap.74.t
+	desc = as_scap.74.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.74.a
+	}
+}
+
+news_event = {
+	id = as_scap.75
+	title = as_scap.75.t
+	desc = as_scap.75.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.75.a
+	}
+}
+
+news_event = {
+	id = as_scap.76
+	title = as_scap.76.t
+	desc = as_scap.76.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.76.a
+	}
+}
+
+news_event = {
+	id = as_scap.77
+	title = as_scap.77.t
+	desc = as_scap.77.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.77.a
+	}
+}
+
+news_event = {
+	id = as_scap.78
+	title = as_scap.78.t
+	desc = as_scap.78.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.78.a
+	}
+}
+
+news_event = {
+	id = as_scap.79
+	title = as_scap.79.t
+	desc = as_scap.79.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.79.a
+	}
+}
+
+news_event = {
+	id = as_scap.80
+	title = as_scap.80.t
+	desc = as_scap.80.d
+	picture = GFX_as_capS_8
+	is_triggered_only = yes
+	option = {
+		name = as_scap.80.a
+	}
+}
+
+news_event = {
+	id = as_scap.81
+	title = as_scap.81.t
+	desc = as_scap.81.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.81.a
+	}
+}
+
+news_event = {
+	id = as_scap.82
+	title = as_scap.82.t
+	desc = as_scap.82.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.82.a
+	}
+}
+
+news_event = {
+	id = as_scap.83
+	title = as_scap.83.t
+	desc = as_scap.83.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.83.a
+	}
+}
+
+news_event = {
+	id = as_scap.84
+	title = as_scap.84.t
+	desc = as_scap.84.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.84.a
+	}
+}
+
+news_event = {
+	id = as_scap.85
+	title = as_scap.85.t
+	desc = as_scap.85.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.85.a
+	}
+}
+
+news_event = {
+	id = as_scap.86
+	title = as_scap.86.t
+	desc = as_scap.86.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.86.a
+	}
+}
+
+news_event = {
+	id = as_scap.87
+	title = as_scap.87.t
+	desc = as_scap.87.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.87.a
+	}
+}
+
+news_event = {
+	id = as_scap.88
+	title = as_scap.88.t
+	desc = as_scap.88.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.88.a
+	}
+}
+
+news_event = {
+	id = as_scap.89
+	title = as_scap.89.t
+	desc = as_scap.89.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.89.a
+	}
+}
+
+news_event = {
+	id = as_scap.90
+	title = as_scap.90.t
+	desc = as_scap.90.d
+	picture = GFX_as_capS_9
+	is_triggered_only = yes
+	option = {
+		name = as_scap.90.a
+	}
+}
+
+news_event = {
+	id = as_scap.91
+	title = as_scap.91.t
+	desc = as_scap.91.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.91.a
+	}
+}
+
+news_event = {
+	id = as_scap.92
+	title = as_scap.92.t
+	desc = as_scap.92.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.92.a
+	}
+}
+
+news_event = {
+	id = as_scap.93
+	title = as_scap.93.t
+	desc = as_scap.93.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.93.a
+	}
+}
+
+news_event = {
+	id = as_scap.94
+	title = as_scap.94.t
+	desc = as_scap.94.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.94.a
+	}
+}
+
+news_event = {
+	id = as_scap.95
+	title = as_scap.95.t
+	desc = as_scap.95.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.95.a
+	}
+}
+
+news_event = {
+	id = as_scap.96
+	title = as_scap.96.t
+	desc = as_scap.96.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.96.a
+	}
+}
+
+news_event = {
+	id = as_scap.97
+	title = as_scap.97.t
+	desc = as_scap.97.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.97.a
+	}
+}
+
+news_event = {
+	id = as_scap.98
+	title = as_scap.98.t
+	desc = as_scap.98.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.98.a
+	}
+}
+
+news_event = {
+	id = as_scap.99
+	title = as_scap.99.t
+	desc = as_scap.99.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.99.a
+	}
+}
+
+news_event = {
+	id = as_scap.100
+	title = as_scap.100.t
+	desc = as_scap.100.d
+	picture = GFX_as_capS_10
+	is_triggered_only = yes
+	option = {
+		name = as_scap.100.a
+	}
+}
+
+news_event = {
+	id = as_scap.101
+	title = as_scap.101.t
+	desc = as_scap.101.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.101.a
+	}
+}
+
+news_event = {
+	id = as_scap.102
+	title = as_scap.102.t
+	desc = as_scap.102.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.102.a
+	}
+}
+
+news_event = {
+	id = as_scap.103
+	title = as_scap.103.t
+	desc = as_scap.103.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.103.a
+	}
+}
+
+news_event = {
+	id = as_scap.104
+	title = as_scap.104.t
+	desc = as_scap.104.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.104.a
+	}
+}
+
+news_event = {
+	id = as_scap.105
+	title = as_scap.105.t
+	desc = as_scap.105.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.105.a
+	}
+}
+
+news_event = {
+	id = as_scap.106
+	title = as_scap.106.t
+	desc = as_scap.106.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.106.a
+	}
+}
+
+news_event = {
+	id = as_scap.107
+	title = as_scap.107.t
+	desc = as_scap.107.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.107.a
+	}
+}
+
+news_event = {
+	id = as_scap.108
+	title = as_scap.108.t
+	desc = as_scap.108.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.108.a
+	}
+}
+
+news_event = {
+	id = as_scap.109
+	title = as_scap.109.t
+	desc = as_scap.109.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.109.a
+	}
+}
+
+news_event = {
+	id = as_scap.110
+	title = as_scap.110.t
+	desc = as_scap.110.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.110.a
+	}
+}
+
+news_event = {
+	id = as_scap.111
+	title = as_scap.111.t
+	desc = as_scap.111.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.111.a
+	}
+}
+
+news_event = {
+	id = as_scap.112
+	title = as_scap.112.t
+	desc = as_scap.112.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.112.a
+	}
+}
+
+news_event = {
+	id = as_scap.113
+	title = as_scap.113.t
+	desc = as_scap.113.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.113.a
+	}
+}
+
+news_event = {
+	id = as_scap.114
+	title = as_scap.114.t
+	desc = as_scap.114.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.114.a
+	}
+}
+
+news_event = {
+	id = as_scap.115
+	title = as_scap.115.t
+	desc = as_scap.115.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.115.a
+	}
+}
+
+news_event = {
+	id = as_scap.116
+	title = as_scap.116.t
+	desc = as_scap.116.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.116.a
+	}
+}
+
+news_event = {
+	id = as_scap.117
+	title = as_scap.117.t
+	desc = as_scap.117.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.117.a
+	}
+}
+
+news_event = {
+	id = as_scap.118
+	title = as_scap.118.t
+	desc = as_scap.118.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.118.a
+	}
+}
+
+news_event = {
+	id = as_scap.119
+	title = as_scap.119.t
+	desc = as_scap.119.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.119.a
+	}
+}
+
+news_event = {
+	id = as_scap.120
+	title = as_scap.120.t
+	desc = as_scap.120.d
+	picture = GFX_as_capS_11
+	is_triggered_only = yes
+	option = {
+		name = as_scap.120.a
+	}
+}
+
+news_event = {
+	id = as_scap.121
+	title = as_scap.121.t
+	desc = as_scap.121.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.121.a
+	}
+}
+
+news_event = {
+	id = as_scap.122
+	title = as_scap.122.t
+	desc = as_scap.122.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.122.a
+	}
+}
+
+news_event = {
+	id = as_scap.123
+	title = as_scap.123.t
+	desc = as_scap.123.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.123.a
+	}
+}
+
+news_event = {
+	id = as_scap.124
+	title = as_scap.124.t
+	desc = as_scap.124.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.124.a
+	}
+}
+
+news_event = {
+	id = as_scap.125
+	title = as_scap.125.t
+	desc = as_scap.125.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.125.a
+	}
+}
+
+news_event = {
+	id = as_scap.126
+	title = as_scap.126.t
+	desc = as_scap.126.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.126.a
+	}
+}
+
+news_event = {
+	id = as_scap.127
+	title = as_scap.127.t
+	desc = as_scap.127.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.127.a
+	}
+}
+
+news_event = {
+	id = as_scap.128
+	title = as_scap.128.t
+	desc = as_scap.128.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.128.a
+	}
+}
+
+news_event = {
+	id = as_scap.129
+	title = as_scap.129.t
+	desc = as_scap.129.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.129.a
+	}
+}
+
+news_event = {
+	id = as_scap.130
+	title = as_scap.130.t
+	desc = as_scap.130.d
+	picture = GFX_as_capS_13
+	is_triggered_only = yes
+	option = {
+		name = as_scap.130.a
+	}
+}
+
+news_event = {
+	id = as_scap.131
+	title = as_scap.131.t
+	desc = as_scap.131.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.131.a
+	}
+}
+
+news_event = {
+	id = as_scap.132
+	title = as_scap.132.t
+	desc = as_scap.132.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.132.a
+	}
+}
+
+news_event = {
+	id = as_scap.133
+	title = as_scap.133.t
+	desc = as_scap.133.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.133.a
+	}
+}
+
+news_event = {
+	id = as_scap.134
+	title = as_scap.134.t
+	desc = as_scap.134.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.134.a
+	}
+}
+
+news_event = {
+	id = as_scap.135
+	title = as_scap.135.t
+	desc = as_scap.135.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.135.a
+	}
+}
+
+news_event = {
+	id = as_scap.136
+	title = as_scap.136.t
+	desc = as_scap.136.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.136.a
+	}
+}
+
+news_event = {
+	id = as_scap.137
+	title = as_scap.137.t
+	desc = as_scap.137.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.137.a
+	}
+}
+
+news_event = {
+	id = as_scap.138
+	title = as_scap.138.t
+	desc = as_scap.138.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.138.a
+	}
+}
+
+news_event = {
+	id = as_scap.139
+	title = as_scap.139.t
+	desc = as_scap.139.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.139.a
+	}
+}
+
+news_event = {
+	id = as_scap.140
+	title = as_scap.140.t
+	desc = as_scap.140.d
+	picture = GFX_as_capS_14
+	is_triggered_only = yes
+	option = {
+		name = as_scap.140.a
+	}
+}
+

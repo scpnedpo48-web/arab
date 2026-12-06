@@ -1,0 +1,19 @@
+state={
+	id=190
+	name="STATE_190"
+	manpower=1257214
+	state_category=city
+	history={
+		owner=MOR
+		add_core_of=MOR
+		victory_points={ 1514 4 }
+		victory_points={ 1518 2 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1514 1515 1516 1517 1518
+	}
+	local_supplies=0.0
+}

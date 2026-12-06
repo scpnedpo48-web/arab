@@ -1,0 +1,72 @@
+areas = {
+	suez = {
+		strategic_regions = {
+			1
+		}
+	}
+	north_africa = {
+		strategic_regions = {
+			2 6 7 8 16 20 22 24 39 40 42 43 44 45 48 50 51 52 54 55 56 57 58 59 60 64 68 70 71
+		}
+	}
+	outside = {
+		strategic_regions = {
+			3 4 13 49
+		}
+	}
+	middle_east = {
+		strategic_regions = {
+			5 33
+		}
+	}
+	anatolia = {
+		strategic_regions = {
+			10 25 65 73
+		}
+	}
+	horn_of_africa = {
+		strategic_regions = {
+			9 27
+		}
+	}
+	persia = {
+		strategic_regions = {
+			11 18 26 66 69
+		}
+	}
+	arabia = {
+		strategic_regions = {
+			12 14 15 34 35 36 37 38 61 62 63 67
+		}
+	}
+	sahel = {
+		strategic_regions = {
+			17 19 21 23 28 29 30 31 32 41 46 47 53 72
+		}
+	}
+	atlantic = {
+		strategic_regions = {
+			74 81 82 83
+		}
+	}
+	mediterranean = {
+		strategic_regions = {
+			75 76 77 78 79 80 84 85 86
+		}
+	}
+	persian_gulf = {
+		strategic_regions = {
+			87
+		}
+	}
+	red_sea = {
+		strategic_regions = {
+			88 89 90
+		}
+	}
+	indian_ocean = {
+		strategic_regions = {
+			91
+		}
+	}
+}

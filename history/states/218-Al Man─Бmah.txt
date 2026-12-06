@@ -1,0 +1,23 @@
+state={
+	id=218
+	name="STATE_218"
+	manpower=1170376
+	state_category=large_town
+	resources={
+		aluminium=5
+	}
+	history={
+		owner=BAH
+		add_core_of=BAH
+		victory_points={ 1768 25 }
+		buildings={
+			infrastructure=4
+			industrial_complex=2
+			air_base=3
+		}
+	}
+	provinces={
+		1768 1769
+	}
+	local_supplies=0.0
+}

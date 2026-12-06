@@ -1,0 +1,18 @@
+state={
+	id=115
+	name="STATE_115"
+	manpower=1314748
+	state_category=city
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 937 4 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		933 934 935 936 937 938 939 940 941 942
+	}
+	local_supplies=0.0
+}

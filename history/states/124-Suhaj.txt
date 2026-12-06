@@ -1,0 +1,24 @@
+state={
+	id=124
+	name="STATE_124"
+	manpower=3869077
+	state_category=large_city
+	resources={
+		steel=3
+	}
+	history={
+		owner=EGY
+		add_core_of=EGY
+		victory_points={ 1027 6 }
+		victory_points={ 1024 6 }
+		victory_points={ 1023 4 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		1023 1024 1025 1026 1027 1028 1029
+	}
+	local_supplies=0.0
+}

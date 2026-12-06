@@ -1,0 +1,27 @@
+state={
+	id=58
+	name="STATE_58"
+	manpower=3599345
+	state_category=large_city
+	resources={
+		oil=50
+	}
+	history={
+		owner=IRN
+		add_core_of=IRN
+		victory_points={ 461 6 }
+		victory_points={ 454 4 }
+		victory_points={ 452 4 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+			arms_factory=1
+			dockyard=1
+			fuel_silo=1
+		}
+	}
+	provinces={
+		450 451 452 453 454 455 456 457 458 459 460 461 462 463 464 465 466 467
+	}
+	local_supplies=0.0
+}

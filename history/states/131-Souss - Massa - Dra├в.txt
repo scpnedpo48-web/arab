@@ -1,0 +1,22 @@
+state={
+	id=131
+	name="STATE_131"
+	manpower=2990087
+	state_category=large_city
+	resources={
+		tungsten=1
+	}
+	history={
+		owner=MOR
+		add_core_of=MOR
+		victory_points={ 1095 6 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		1091 1092 1093 1094 1095 1096 1097 1098 1099 1100 1101
+	}
+	local_supplies=0.0
+}

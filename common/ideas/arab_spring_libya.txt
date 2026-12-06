@@ -1,0 +1,68 @@
+ideas = {
+	country = {
+		AS_nato_no_fly_zone = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.25
+				army_defence_factor = -0.15
+				army_org_factor = -0.1
+			}
+		}
+		AS_nato_support = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.15
+				army_morale_factor = 0.1
+			}
+		}
+		AS_us_strikes = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = -0.3
+				army_org_factor = -0.15
+			}
+		}
+		AS_wagner_support = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.15
+				army_org_factor = 0.1
+			}
+		}
+		AS_turkish_drones = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.2
+				army_attack_factor = 0.1
+			}
+		}
+		AS_egyptian_support = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+		AS_frozen = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = -0.15
+			}
+		}
+		AS_arms_embargo = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = -0.2
+			}
+		}
+	}
+}

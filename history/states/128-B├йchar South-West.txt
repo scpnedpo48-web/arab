@@ -1,0 +1,19 @@
+state={
+	id=128
+	name="STATE_128"
+	manpower=208967
+	state_category=rural
+	impassable=yes
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 1071 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		1067 1068 1069 1070 1071
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,23 @@
+state={
+	id=397
+	name="STATE_397"
+	manpower=700
+	state_category=small_island
+	history={
+		owner=CJT
+		add_core_of=GRE
+		victory_points={ 2997 3 }
+		buildings={
+			infrastructure=4
+			air_base=2
+			2997={
+				naval_base=3
+			}
+			anti_air_building=2
+		}
+	}
+	provinces={
+		2997
+	}
+	local_supplies=0.0
+}

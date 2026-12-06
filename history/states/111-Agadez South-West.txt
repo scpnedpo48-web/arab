@@ -1,0 +1,18 @@
+state={
+	id=111
+	name="STATE_111"
+	manpower=921253
+	state_category=large_town
+	history={
+		owner=NGR
+		add_core_of=NGR
+		victory_points={ 897 2 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		897 898 899 900 901 902 903 904
+	}
+	local_supplies=0.0
+}

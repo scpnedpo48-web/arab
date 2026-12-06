@@ -1,0 +1,18 @@
+state={
+	id=238
+	name="STATE_238"
+	manpower=1115402
+	state_category=large_town
+	history={
+		owner=MOR
+		add_core_of=MOR
+		victory_points={ 1933 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1931 1932 1933
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=15
+	name="STATE_15"
+	manpower=840694
+	state_category=large_town
+	history={
+		owner=TUN
+		add_core_of=TUN
+		victory_points={ 94 4 }
+		victory_points={ 95 2 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		94 95 96
+	}
+	local_supplies=0.0
+}

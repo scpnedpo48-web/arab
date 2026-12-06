@@ -1,0 +1,22 @@
+state={
+	id=213
+	name="STATE_213"
+	manpower=4300000
+	state_category=large_city
+	history={
+		owner=LEB
+		add_core_of=LEB
+		victory_points={ 1703 25 }
+		victory_points={ 1702 6 }
+		victory_points={ 1701 2 }
+		buildings={
+			infrastructure=4
+			industrial_complex=2
+			air_base=3
+		}
+	}
+	provinces={
+		1701 1702 1703 1704 1705 1706
+	}
+	local_supplies=0.0
+}

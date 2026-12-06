@@ -1,0 +1,19 @@
+state={
+	id=43
+	name="STATE_43"
+	manpower=270000
+	state_category=enclave
+	history={
+		owner=AZE
+		add_core_of=AZE
+		victory_points={ 346 1 }
+		buildings={
+			infrastructure=3
+			air_base=3
+		}
+	}
+	provinces={
+		346
+	}
+	local_supplies=0.0
+}

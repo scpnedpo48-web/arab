@@ -1,0 +1,20 @@
+state={
+	id=374
+	name="STATE_374"
+	manpower=20000
+	state_category=enclave
+	history={
+		owner=CJT
+		add_core_of=IRQ
+		victory_points={ 2974 3 }
+		buildings={
+			infrastructure=4
+			air_base=3
+			anti_air_building=2
+		}
+	}
+	provinces={
+		2974
+	}
+	local_supplies=0.0
+}

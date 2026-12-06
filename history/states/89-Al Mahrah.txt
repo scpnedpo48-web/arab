@@ -1,0 +1,18 @@
+state={
+	id=89
+	name="STATE_89"
+	manpower=979203
+	state_category=large_town
+	history={
+		owner=YEM
+		add_core_of=YEM
+		victory_points={ 707 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		704 705 706 707 708 709
+	}
+	local_supplies=0.0
+}

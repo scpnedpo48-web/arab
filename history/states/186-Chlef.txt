@@ -1,0 +1,21 @@
+state={
+	id=186
+	name="STATE_186"
+	manpower=3533562
+	state_category=large_city
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 1488 6 }
+		victory_points={ 1483 4 }
+		victory_points={ 1482 2 }
+		buildings={
+			infrastructure=4
+			industrial_complex=2
+		}
+	}
+	provinces={
+		1482 1483 1484 1485 1486 1487 1488 1489 1490 1491 1492
+	}
+	local_supplies=0.0
+}

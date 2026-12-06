@@ -1,0 +1,19 @@
+state={
+	id=86
+	name="STATE_86"
+	manpower=1204378
+	state_category=city
+	history={
+		owner=SYR
+		add_core_of=SYR
+		add_core_of=NDF
+		victory_points={ 1822 4 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		43 383 1818 1822 1823 1826 1827
+	}
+	local_supplies=0.0
+}

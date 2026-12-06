@@ -1,0 +1,2991 @@
+add_namespace = as_lby
+
+news_event = {
+	id = as_lby.1
+	title = as_lby.1.t
+	desc = as_lby.1.d
+	picture = GFX_as_lby_1
+	is_triggered_only = yes
+	option = {
+		name = as_lby.1.a
+	}
+}
+
+country_event = {
+	id = as_lby.501
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.1 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.2
+	title = as_lby.2.t
+	desc = as_lby.2.d
+	picture = GFX_as_lby_2
+	is_triggered_only = yes
+	option = {
+		name = as_lby.2.a
+	}
+}
+
+country_event = {
+	id = as_lby.502
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY }
+		if = { limit = { country_exists = LBY }
+			LBY = { add_stability = -0.05 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.2 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.3
+	title = as_lby.3.t
+	desc = as_lby.3.d
+	picture = GFX_as_lby_3
+	is_triggered_only = yes
+	option = {
+		name = as_lby.3.a
+	}
+}
+
+country_event = {
+	id = as_lby.503
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY NOT = { country_exists = NTC } }
+		if = { limit = { NOT = { country_exists = NTC } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 98 state = 148 state = 152 state = 206 state = 207 state = 292 state = 293 state = 302 state = 305 state = 310 state = 312 state = 315 state = 317 state = 319 state = 320 state = 322 state = 323 state = 325 state = 326 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 343 state = 345 state = 346 state = 349 state = 351 state = 355 state = 358 } } }
+				LBY = { release = NTC }
+				every_state = { limit = { is_owned_by = NTC NOT = { state = 98 state = 148 state = 152 state = 206 state = 207 state = 292 state = 293 state = 302 state = 305 state = 310 state = 312 state = 315 state = 317 state = 319 state = 320 state = 322 state = 323 state = 325 state = 326 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 343 state = 345 state = 346 state = 349 state = 351 state = 355 state = 358 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = NTC }
+			every_state = { limit = { OR = { state = 98 state = 148 state = 152 state = 206 state = 207 state = 292 state = 293 state = 302 state = 305 state = 310 state = 312 state = 315 state = 317 state = 319 state = 320 state = 322 state = 323 state = 325 state = 326 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 343 state = 345 state = 346 state = 349 state = 351 state = 355 state = 358 } OR = { is_owned_by = LBY } } NTC = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = { set_cosmetic_tag = NTC_NLA }
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = { load_oob = "NTC_2011" }
+		}
+		if = { limit = { NOT = { country_exists = FMB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 300 state = 344 } } }
+				LBY = { release = FMB }
+				every_state = { limit = { is_owned_by = FMB NOT = { state = 300 state = 344 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = FMB }
+			every_state = { limit = { OR = { state = 300 state = 344 } OR = { is_owned_by = LBY } } FMB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = FMB }
+			FMB = { load_oob = "FMB_2011" }
+		}
+		if = { limit = { NOT = { country_exists = RSB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 306 state = 314 } } }
+				LBY = { release = RSB }
+				every_state = { limit = { is_owned_by = RSB NOT = { state = 306 state = 314 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = RSB }
+			every_state = { limit = { OR = { state = 306 state = 314 } OR = { is_owned_by = LBY } } RSB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = RSB }
+			RSB = { load_oob = "RSB_2011" }
+		}
+		if = { limit = { NOT = { country_exists = FLA } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 311 state = 350 } } }
+				LBY = { release = FLA }
+				every_state = { limit = { is_owned_by = FLA NOT = { state = 311 state = 350 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = FLA }
+			every_state = { limit = { OR = { state = 311 state = 350 } OR = { is_owned_by = LBY } } FLA = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = FLA }
+			FLA = { load_oob = "FLA_2011" }
+		}
+		if = { limit = { NOT = { country_exists = OMB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 327 state = 332 } } }
+				LBY = { release = OMB }
+				every_state = { limit = { is_owned_by = OMB NOT = { state = 327 state = 332 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = OMB }
+			every_state = { limit = { OR = { state = 327 state = 332 } OR = { is_owned_by = LBY } } OMB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = OMB }
+			OMB = { load_oob = "OMB_2011" }
+		}
+		if = { limit = { NOT = { country_exists = LIF } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 291 state = 299 } } }
+				LBY = { release = LIF }
+				every_state = { limit = { is_owned_by = LIF NOT = { state = 291 state = 299 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = LIF }
+			every_state = { limit = { OR = { state = 291 state = 299 } OR = { is_owned_by = LBY } } LIF = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = LIF }
+			LIF = { load_oob = "LIF_2011" }
+		}
+		if = { limit = { NOT = { country_exists = NFS } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 283 state = 353 } } }
+				LBY = { release = NFS }
+				every_state = { limit = { is_owned_by = NFS NOT = { state = 283 state = 353 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = NFS }
+			every_state = { limit = { OR = { state = 283 state = 353 } OR = { is_owned_by = LBY } } NFS = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = NFS }
+			NFS = { load_oob = "NFS_2011" }
+		}
+		if = { limit = { NOT = { country_exists = ANS } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 329 state = 342 } } }
+				LBY = { release = ANS }
+				every_state = { limit = { is_owned_by = ANS NOT = { state = 329 state = 342 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = ANS }
+			every_state = { limit = { OR = { state = 329 state = 342 } OR = { is_owned_by = LBY } } ANS = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = ANS }
+			ANS = { load_oob = "ANS_2011" }
+		}
+		if = { limit = { NOT = { country_exists = LSH } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 282 state = 357 } } }
+				LBY = { release = LSH }
+				every_state = { limit = { is_owned_by = LSH NOT = { state = 282 state = 357 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = LSH }
+			every_state = { limit = { OR = { state = 282 state = 357 } OR = { is_owned_by = LBY } } LSH = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = LSH }
+			LSH = { load_oob = "LSH_2011" }
+		}
+		if = { limit = { NOT = { country_exists = TEB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 95 state = 96 state = 97 } } }
+				LBY = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 95 state = 96 state = 97 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = TEB }
+			every_state = { limit = { OR = { state = 95 state = 96 state = 97 } OR = { is_owned_by = LBY } } TEB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = TEB }
+			TEB = { load_oob = "TEB_2011" }
+		}
+		if = { limit = { NOT = { country_exists = MIS } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 288 } } }
+				LBY = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = MIS }
+			every_state = { limit = { OR = { state = 288 } OR = { is_owned_by = LBY } } MIS = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = MIS }
+			MIS = { load_oob = "MIS_2011" }
+		}
+		if = { limit = { NOT = { country_exists = ZIN } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 313 } } }
+				LBY = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = ZIN }
+			every_state = { limit = { OR = { state = 313 } OR = { is_owned_by = LBY } } ZIN = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = ZIN }
+			ZIN = { load_oob = "ZIN_2011" }
+		}
+		if = { limit = { NOT = { country_exists = AMZ } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 335 state = 338 state = 340 } } }
+				LBY = { release = AMZ }
+				every_state = { limit = { is_owned_by = AMZ NOT = { state = 335 state = 338 state = 340 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = AMZ }
+			every_state = { limit = { OR = { state = 335 state = 338 state = 340 } OR = { is_owned_by = LBY } } AMZ = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = AMZ }
+			AMZ = { load_oob = "AMZ_2011" }
+		}
+		if = { limit = { NOT = { country_exists = AWS } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 321 } } }
+				LBY = { release = AWS }
+				every_state = { limit = { is_owned_by = AWS NOT = { state = 321 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = AWS }
+			every_state = { limit = { OR = { state = 321 } OR = { is_owned_by = LBY } } AWS = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = AWS }
+			AWS = { load_oob = "AWS_2011" }
+		}
+		if = { limit = { NOT = { country_exists = LIM } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 181 } } }
+				LBY = { release = LIM }
+				every_state = { limit = { is_owned_by = LIM NOT = { state = 181 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = LIM }
+			every_state = { limit = { OR = { state = 181 } OR = { is_owned_by = LBY } } LIM = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = LIM }
+			LIM = { load_oob = "LIM_2011" }
+		}
+		if = { limit = { NOT = { country_exists = IPL } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 104 state = 296 } } }
+				LBY = { release = IPL }
+				every_state = { limit = { is_owned_by = IPL NOT = { state = 104 state = 296 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = IPL }
+			every_state = { limit = { OR = { state = 104 state = 296 } OR = { is_owned_by = LBY } } IPL = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = IPL }
+			IPL = { load_oob = "IPL_2011" }
+		}
+		if = { limit = { NOT = { country_exists = QDF } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 304 state = 352 } } }
+				LBY = { release = QDF }
+				every_state = { limit = { is_owned_by = QDF NOT = { state = 304 state = 352 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = QDF }
+			every_state = { limit = { OR = { state = 304 state = 352 } OR = { is_owned_by = LBY } } QDF = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = QDF }
+			QDF = { load_oob = "QDF_2011" }
+		}
+		if = { limit = { NOT = { country_exists = WRF } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 287 state = 303 } } }
+				LBY = { release = WRF }
+				every_state = { limit = { is_owned_by = WRF NOT = { state = 287 state = 303 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = WRF }
+			every_state = { limit = { OR = { state = 287 state = 303 } OR = { is_owned_by = LBY } } WRF = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = WRF }
+			WRF = { load_oob = "WRF_2011" }
+		}
+		if = { limit = { NOT = { country_exists = MGH } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 354 } } }
+				LBY = { release = MGH }
+				every_state = { limit = { is_owned_by = MGH NOT = { state = 354 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = MGH }
+			every_state = { limit = { OR = { state = 354 } OR = { is_owned_by = LBY } } MGH = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = MGH }
+			MGH = { load_oob = "MGH_2011" }
+		}
+		if = { limit = { NOT = { country_exists = PGD } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 297 state = 309 } } }
+				LBY = { release = PGD }
+				every_state = { limit = { is_owned_by = PGD NOT = { state = 297 state = 309 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = PGD }
+			every_state = { limit = { OR = { state = 297 state = 309 } OR = { is_owned_by = LBY } } PGD = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = PGD }
+			PGD = { load_oob = "PGD_2011" }
+		}
+		if = { limit = { NOT = { country_exists = TUA } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 167 state = 268 } } }
+				LBY = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = TUA }
+			every_state = { limit = { OR = { state = 167 state = 268 } OR = { is_owned_by = LBY } } TUA = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = TUA }
+			TUA = { load_oob = "TUA_2011" }
+		}
+		if = { limit = { NOT = { country_exists = KHB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 318 } } }
+				LBY = { release = KHB }
+				every_state = { limit = { is_owned_by = KHB NOT = { state = 318 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = KHB }
+			every_state = { limit = { OR = { state = 318 } OR = { is_owned_by = LBY } } KHB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = KHB }
+			KHB = { load_oob = "KHB_2011" }
+		}
+		if = { limit = { NOT = { country_exists = MTB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 347 } } }
+				LBY = { release = MTB }
+				every_state = { limit = { is_owned_by = MTB NOT = { state = 347 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = MTB }
+			every_state = { limit = { OR = { state = 347 } OR = { is_owned_by = LBY } } MTB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = MTB }
+			MTB = { load_oob = "MTB_2011" }
+		}
+		if = { limit = { NOT = { country_exists = SDB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 286 } } }
+				LBY = { release = SDB }
+				every_state = { limit = { is_owned_by = SDB NOT = { state = 286 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = SDB }
+			every_state = { limit = { OR = { state = 286 } OR = { is_owned_by = LBY } } SDB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = SDB }
+			SDB = { load_oob = "SDB_2011" }
+		}
+		if = { limit = { NOT = { country_exists = FBO } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 151 state = 316 } } }
+				LBY = { release = FBO }
+				every_state = { limit = { is_owned_by = FBO NOT = { state = 151 state = 316 } } LBY = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = FBO }
+			every_state = { limit = { OR = { state = 151 state = 316 } OR = { is_owned_by = LBY } } FBO = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = FBO }
+			FBO = { load_oob = "FBO_2011" }
+		}
+		if = { limit = { country_exists = NTC NTC = { is_in_faction = no } }
+			NTC = { create_faction = AS_FACTION_ANTI }
+		}
+		if = { limit = { country_exists = NTC country_exists = MIS MIS = { is_in_faction = no } }
+			NTC = { add_to_faction = MIS }
+		}
+		if = { limit = { country_exists = NTC country_exists = AWS AWS = { is_in_faction = no } }
+			NTC = { add_to_faction = AWS }
+		}
+		if = { limit = { country_exists = NTC country_exists = LIM LIM = { is_in_faction = no } }
+			NTC = { add_to_faction = LIM }
+		}
+		if = { limit = { country_exists = LBY LBY = { is_in_faction = no } }
+			LBY = { create_faction = AS_FACTION_PRO }
+		}
+		if = { limit = { country_exists = LBY country_exists = IPL IPL = { is_in_faction = no } }
+			LBY = { add_to_faction = IPL }
+		}
+		if = { limit = { country_exists = LBY country_exists = QDF QDF = { is_in_faction = no } }
+			LBY = { add_to_faction = QDF }
+		}
+		if = { limit = { country_exists = LBY country_exists = WRF WRF = { is_in_faction = no } }
+			LBY = { add_to_faction = WRF }
+		}
+		if = { limit = { country_exists = LBY country_exists = MGH MGH = { is_in_faction = no } }
+			LBY = { add_to_faction = MGH }
+		}
+		if = { limit = { country_exists = LBY country_exists = PGD PGD = { is_in_faction = no } }
+			LBY = { add_to_faction = PGD }
+		}
+		if = { limit = { country_exists = LBY country_exists = TUA TUA = { is_in_faction = no } }
+			LBY = { add_to_faction = TUA }
+		}
+		if = { limit = { country_exists = NTC country_exists = LBY NTC = { NOT = { has_war_with = LBY } } }
+			NTC = { declare_war_on = { target = LBY type = annex_everything } }
+		}
+		if = { limit = { country_exists = MIS country_exists = LBY MIS = { NOT = { has_war_with = LBY } } }
+			MIS = { declare_war_on = { target = LBY type = annex_everything } }
+		}
+		if = { limit = { country_exists = AWS country_exists = LBY AWS = { NOT = { has_war_with = LBY } } }
+			AWS = { declare_war_on = { target = LBY type = annex_everything } }
+		}
+		if = { limit = { country_exists = LIM country_exists = LBY LIM = { NOT = { has_war_with = LBY } } }
+			LIM = { declare_war_on = { target = LBY type = annex_everything } }
+		}
+		if = { limit = { country_exists = NTC country_exists = IPL NTC = { NOT = { has_war_with = IPL } } }
+			NTC = { declare_war_on = { target = IPL type = annex_everything } }
+		}
+		if = { limit = { country_exists = NTC country_exists = QDF NTC = { NOT = { has_war_with = QDF } } }
+			NTC = { declare_war_on = { target = QDF type = annex_everything } }
+		}
+		if = { limit = { country_exists = NTC country_exists = WRF NTC = { NOT = { has_war_with = WRF } } }
+			NTC = { declare_war_on = { target = WRF type = annex_everything } }
+		}
+		if = { limit = { country_exists = NTC country_exists = MGH NTC = { NOT = { has_war_with = MGH } } }
+			NTC = { declare_war_on = { target = MGH type = annex_everything } }
+		}
+		if = { limit = { country_exists = NTC country_exists = PGD NTC = { NOT = { has_war_with = PGD } } }
+			NTC = { declare_war_on = { target = PGD type = annex_everything } }
+		}
+		if = { limit = { country_exists = NTC country_exists = TUA NTC = { NOT = { has_war_with = TUA } } }
+			NTC = { declare_war_on = { target = TUA type = annex_everything } }
+		}
+		if = { limit = { country_exists = KHB country_exists = NTC KHB = { NOT = { has_war_with = NTC } } }
+			KHB = { declare_war_on = { target = NTC type = annex_everything } }
+		}
+		if = { limit = { country_exists = KHB country_exists = ANS KHB = { NOT = { has_war_with = ANS } } }
+			KHB = { declare_war_on = { target = ANS type = annex_everything } }
+		}
+		if = { limit = { country_exists = FBO country_exists = NTC FBO = { NOT = { has_war_with = NTC } } }
+			FBO = { declare_war_on = { target = NTC type = annex_everything } }
+		}
+		if = { limit = { country_exists = FBO country_exists = ANS FBO = { NOT = { has_war_with = ANS } } }
+			FBO = { declare_war_on = { target = ANS type = annex_everything } }
+		}
+		if = { limit = { country_exists = SDB country_exists = NTC SDB = { NOT = { has_war_with = NTC } } }
+			SDB = { declare_war_on = { target = NTC type = annex_everything } }
+		}
+		if = { limit = { country_exists = SDB country_exists = ANS SDB = { NOT = { has_war_with = ANS } } }
+			SDB = { declare_war_on = { target = ANS type = annex_everything } }
+		}
+		if = { limit = { country_exists = MTB country_exists = NTC MTB = { NOT = { has_war_with = NTC } } }
+			MTB = { declare_war_on = { target = NTC type = annex_everything } }
+		}
+		if = { limit = { country_exists = MTB country_exists = ANS MTB = { NOT = { has_war_with = ANS } } }
+			MTB = { declare_war_on = { target = ANS type = annex_everything } }
+		}
+		if = { limit = { country_exists = ANS country_exists = LBY ANS = { NOT = { has_war_with = LBY } } }
+			ANS = { declare_war_on = { target = LBY type = annex_everything } }
+		}
+			set_global_flag = as_lby_war_started
+		if = { limit = { country_exists = LBY }
+			LBY = { add_stability = -0.15 }
+		}
+		if = { limit = { country_exists = LBY LBY = { NOT = { has_idea = AS_arms_embargo } } }
+			LBY = { add_ideas = AS_arms_embargo }
+		}
+		if = { limit = { country_exists = NTC NTC = { NOT = { has_idea = AS_arms_embargo } } }
+			NTC = { add_ideas = AS_arms_embargo }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.3 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.4
+	title = as_lby.4.t
+	desc = as_lby.4.d
+	picture = GFX_as_lby_4
+	is_triggered_only = yes
+	option = {
+		name = as_lby.4.a
+	}
+}
+
+country_event = {
+	id = as_lby.504
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC }
+			NTC = { add_political_power = 100 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.4 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.5
+	title = as_lby.5.t
+	desc = as_lby.5.d
+	picture = GFX_as_lby_5
+	is_triggered_only = yes
+	option = {
+		name = as_lby.5.a
+	}
+}
+
+country_event = {
+	id = as_lby.505
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC }
+			NTC = { army_experience = 10 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.5 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.6
+	title = as_lby.6.t
+	desc = as_lby.6.d
+	picture = GFX_as_lby_6
+	is_triggered_only = yes
+	option = {
+		name = as_lby.6.a
+	}
+}
+
+country_event = {
+	id = as_lby.506
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = FLA }
+		if = { limit = { country_exists = FLA }
+			FLA = { air_experience = 25 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.6 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.7
+	title = as_lby.7.t
+	desc = as_lby.7.d
+	picture = GFX_as_lby_7
+	is_triggered_only = yes
+	option = {
+		name = as_lby.7.a
+	}
+}
+
+country_event = {
+	id = as_lby.507
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = OMB }
+		if = { limit = { country_exists = OMB OMB = { has_character = OMB_abduljawad_al_bedin } }
+			OMB = {
+				promote_character = OMB_abduljawad_al_bedin
+			}
+		}
+		if = { limit = { country_exists = OMB }
+			OMB = { add_stability = -0.05 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.7 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.8
+	title = as_lby.8.t
+	desc = as_lby.8.d
+	picture = GFX_as_lby_8
+	is_triggered_only = yes
+	option = {
+		name = as_lby.8.a
+	}
+}
+
+country_event = {
+	id = as_lby.508
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = MIS country_exists = LBY }
+		if = { limit = { country_exists = MIS }
+			MIS = { add_war_support = 0.1 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.8 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.9
+	title = as_lby.9.t
+	desc = as_lby.9.d
+	picture = GFX_as_lby_9
+	is_triggered_only = yes
+	option = {
+		name = as_lby.9.a
+	}
+}
+
+country_event = {
+	id = as_lby.509
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = AWS }
+		if = { limit = { country_exists = AWS }
+			AWS = { add_stability = 0.05 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.9 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.10
+	title = as_lby.10.t
+	desc = as_lby.10.d
+	picture = GFX_as_lby_10
+	is_triggered_only = yes
+	option = {
+		name = as_lby.10.a
+	}
+}
+
+country_event = {
+	id = as_lby.510
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY country_exists = NTC LBY = { has_war_with = NTC } }
+		if = { limit = { country_exists = LBY }
+			LBY = { add_stability = -0.1 }
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = { add_war_support = 0.1 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.10 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.11
+	title = as_lby.11.t
+	desc = as_lby.11.d
+	picture = GFX_as_lby_11
+	is_triggered_only = yes
+	option = {
+		name = as_lby.11.a
+	}
+}
+
+country_event = {
+	id = as_lby.511
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY country_exists = NTC 324 = { is_owned_by = LBY } }
+		if = { limit = { country_exists = LBY }
+			LBY = { load_oob = "LBY_khamis" }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.11 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.12
+	title = as_lby.12.t
+	desc = as_lby.12.d
+	picture = GFX_as_lby_12
+	is_triggered_only = yes
+	option = {
+		name = as_lby.12.a
+	}
+}
+
+country_event = {
+	id = as_lby.512
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY country_exists = NTC LBY = { has_war_with = NTC } }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.12 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.13
+	title = as_lby.13.t
+	desc = as_lby.13.d
+	picture = GFX_as_lby_13
+	is_triggered_only = yes
+	option = {
+		name = as_lby.13.a
+	}
+}
+
+country_event = {
+	id = as_lby.513
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY country_exists = NTC LBY = { has_war_with = NTC } }
+		if = { limit = { country_exists = LBY LBY = { NOT = { has_idea = AS_nato_no_fly_zone } } }
+			LBY = { add_ideas = AS_nato_no_fly_zone }
+		}
+		if = { limit = { country_exists = NTC NTC = { NOT = { has_idea = AS_nato_support } } }
+			NTC = { add_ideas = AS_nato_support }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.13 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.14
+	title = as_lby.14.t
+	desc = as_lby.14.d
+	picture = GFX_as_lby_14
+	is_triggered_only = yes
+	option = {
+		name = as_lby.14.a
+	}
+}
+
+country_event = {
+	id = as_lby.514
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY country_exists = NTC LBY = { has_war_with = NTC } }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.14 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.15
+	title = as_lby.15.t
+	desc = as_lby.15.d
+	picture = GFX_as_lby_15
+	is_triggered_only = yes
+	option = {
+		name = as_lby.15.a
+	}
+}
+
+country_event = {
+	id = as_lby.515
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY }
+		if = { limit = { country_exists = LBY }
+			LBY = { add_stability = -0.05 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.15 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.16
+	title = as_lby.16.t
+	desc = as_lby.16.d
+	picture = GFX_as_lby_16
+	is_triggered_only = yes
+	option = {
+		name = as_lby.16.a
+	}
+}
+
+country_event = {
+	id = as_lby.516
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC }
+			NTC = { add_stability = -0.1 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.16 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.17
+	title = as_lby.17.t
+	desc = as_lby.17.d
+	picture = GFX_as_lby_17
+	is_triggered_only = yes
+	option = {
+		name = as_lby.17.a
+	}
+}
+
+country_event = {
+	id = as_lby.517
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = LBY country_exists = NTC LBY = { has_war_with = NTC } }
+		if = { limit = { country_exists = NTC }
+			NTC = { load_oob = "NTC_mermaid" }
+		}
+		if = { limit = { country_exists = ZIN }
+			ZIN = { load_oob = "ZIN_mermaid" }
+		}
+		if = { limit = { country_exists = MIS }
+			MIS = { load_oob = "MIS_mermaid" }
+		}
+		if = { limit = { country_exists = AMZ }
+			AMZ = { load_oob = "AMZ_mermaid" }
+		}
+		if = { limit = { country_exists = LBY }
+			LBY = { add_stability = -0.15 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.17 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.18
+	title = as_lby.18.t
+	desc = as_lby.18.d
+	picture = GFX_as_lby_18
+	is_triggered_only = yes
+	option = {
+		name = as_lby.18.a
+	}
+}
+
+country_event = {
+	id = as_lby.518
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC NOT = { has_global_flag = as_lby_gaddafi_fell } OR = { NOT = { country_exists = LBY } 324 = { is_controlled_by = NTC } } }
+		set_global_flag = as_lby_gaddafi_fell
+		if = { limit = { country_exists = NTC country_exists = LBY }
+			NTC = { annex_country = { target = LBY transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = FMB }
+			NTC = { annex_country = { target = FMB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = RSB }
+			NTC = { annex_country = { target = RSB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = FLA }
+			NTC = { annex_country = { target = FLA transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = OMB }
+			NTC = { annex_country = { target = OMB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = LIF }
+			NTC = { annex_country = { target = LIF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = NFS }
+			NTC = { annex_country = { target = NFS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = ANS }
+			NTC = { annex_country = { target = ANS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = LSH }
+			NTC = { annex_country = { target = LSH transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = TEB }
+			NTC = { annex_country = { target = TEB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = MIS }
+			NTC = { annex_country = { target = MIS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = ZIN }
+			NTC = { annex_country = { target = ZIN transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = AMZ }
+			NTC = { annex_country = { target = AMZ transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = AWS }
+			NTC = { annex_country = { target = AWS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = LIM }
+			NTC = { annex_country = { target = LIM transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = IPL }
+			NTC = { annex_country = { target = IPL transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = QDF }
+			NTC = { annex_country = { target = QDF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = WRF }
+			NTC = { annex_country = { target = WRF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = MGH }
+			NTC = { annex_country = { target = MGH transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = PGD }
+			NTC = { annex_country = { target = PGD transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = TUA }
+			NTC = { annex_country = { target = TUA transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = KHB }
+			NTC = { annex_country = { target = KHB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = MTB }
+			NTC = { annex_country = { target = MTB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = SDB }
+			NTC = { annex_country = { target = SDB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = FBO }
+			NTC = { annex_country = { target = FBO transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = {
+				if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+			}
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = { set_cosmetic_tag = NTC_LIBYA }
+		}
+		NTC = {
+			every_state = { limit = { is_core_of = LBY } add_core_of = NTC }
+		}
+		if = { limit = { country_exists = NTC NTC = { has_idea = AS_nato_support } }
+			NTC = { remove_ideas = AS_nato_support }
+		}
+		if = { limit = { country_exists = NTC NTC = { has_idea = AS_arms_embargo } }
+			NTC = { remove_ideas = AS_arms_embargo }
+		}
+		if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_lby.519 days = 3 } } }
+		if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_lby.519 days = 3 } } }
+		if = { limit = { country_exists = POR } POR = { country_event = { id = as_lby.519 days = 3 } } }
+		if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_lby.519 days = 3 } } }
+		if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_lby.519 days = 3 } } }
+		if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_lby.520 days = 30 } } }
+		if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_lby.520 days = 30 } } }
+		if = { limit = { country_exists = POR } POR = { country_event = { id = as_lby.520 days = 30 } } }
+		if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_lby.520 days = 30 } } }
+		if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_lby.520 days = 30 } } }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.18 } }
+		}
+		if = { limit = { NOT = { has_global_flag = as_lby_gaddafi_fell } country_exists = LBY country_exists = NTC LBY = { has_war_with = NTC } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_lby.518 days = 30 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_lby.518 days = 30 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_lby.518 days = 30 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_lby.518 days = 30 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_lby.518 days = 30 } } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.19
+	title = as_lby.19.t
+	desc = as_lby.19.d
+	picture = GFX_as_lby_19
+	is_triggered_only = yes
+	option = {
+		name = as_lby.19.a
+	}
+}
+
+country_event = {
+	id = as_lby.519
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC }
+			NTC = { add_stability = 0.1 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.19 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.20
+	title = as_lby.20.t
+	desc = as_lby.20.d
+	picture = GFX_as_lby_20
+	is_triggered_only = yes
+	option = {
+		name = as_lby.20.a
+	}
+}
+
+country_event = {
+	id = as_lby.520
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.20 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.21
+	title = as_lby.21.t
+	desc = as_lby.21.d
+	picture = GFX_as_lby_21
+	is_triggered_only = yes
+	option = {
+		name = as_lby.21.a
+	}
+}
+
+country_event = {
+	id = as_lby.521
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC has_global_flag = as_lby_gaddafi_fell }
+		if = { limit = { country_exists = NTC }
+			NTC = { add_popularity = { ideology = social_liberalism popularity = 0.05 } }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.21 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.22
+	title = as_lby.22.t
+	desc = as_lby.22.d
+	picture = GFX_as_lby_22
+	is_triggered_only = yes
+	option = {
+		name = as_lby.22.a
+	}
+}
+
+country_event = {
+	id = as_lby.522
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC has_global_flag = as_lby_gaddafi_fell }
+		if = { limit = { country_exists = NTC }
+			NTC = { set_cosmetic_tag = NTC_GNC }
+		}
+		if = { limit = { country_exists = NTC NTC = { has_character = NTC_mohammed_magariaf } }
+			NTC = {
+				promote_character = NTC_mohammed_magariaf
+			}
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.22 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.23
+	title = as_lby.23.t
+	desc = as_lby.23.d
+	picture = GFX_as_lby_23
+	is_triggered_only = yes
+	option = {
+		name = as_lby.23.a
+	}
+}
+
+country_event = {
+	id = as_lby.523
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC }
+			NTC = { add_stability = -0.05 }
+		}
+		if = { limit = { country_exists = CJT }
+			CJT = { add_war_support = 0.05 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.23 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.24
+	title = as_lby.24.t
+	desc = as_lby.24.d
+	picture = GFX_as_lby_24
+	is_triggered_only = yes
+	option = {
+		name = as_lby.24.a
+	}
+}
+
+country_event = {
+	id = as_lby.524
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC has_global_flag = as_lby_gaddafi_fell }
+		if = { limit = { country_exists = NTC NTC = { has_character = NTC_nouri_abusahmain } }
+			NTC = {
+				promote_character = NTC_nouri_abusahmain
+			}
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = {
+				set_politics = { ruling_party = conservatism elections_allowed = no }
+				set_popularities = { conservatism = 40 social_liberalism = 25 nationalism = 15 jihadism = 10 social_democracy = 10 }
+			}
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.24 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.25
+	title = as_lby.25.t
+	desc = as_lby.25.d
+	picture = GFX_as_lby_25
+	is_triggered_only = yes
+	option = {
+		name = as_lby.25.a
+	}
+}
+
+country_event = {
+	id = as_lby.525
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC }
+			NTC = { add_stability = -0.1 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.25 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.26
+	title = as_lby.26.t
+	desc = as_lby.26.d
+	picture = GFX_as_lby_26
+	is_triggered_only = yes
+	option = {
+		name = as_lby.26.a
+	}
+}
+
+country_event = {
+	id = as_lby.526
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.26 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.27
+	title = as_lby.27.t
+	desc = as_lby.27.d
+	picture = GFX_as_lby_27
+	is_triggered_only = yes
+	option = {
+		name = as_lby.27.a
+	}
+}
+
+country_event = {
+	id = as_lby.527
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC has_global_flag = as_lby_gaddafi_fell NOT = { country_exists = HOR } }
+		if = { limit = { NOT = { country_exists = HOR } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				LBY = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } LBY = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = NTC any_state = { is_owned_by = NTC OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				NTC = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } NTC = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = MIS any_state = { is_owned_by = MIS OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				MIS = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } MIS = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = HOR any_state = { is_owned_by = HOR OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				HOR = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } HOR = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ZIN any_state = { is_owned_by = ZIN OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				ZIN = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } ZIN = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TUA any_state = { is_owned_by = TUA OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				TUA = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } TUA = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TEB any_state = { is_owned_by = TEB OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				TEB = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } TEB = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ISL any_state = { is_owned_by = ISL OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				ISL = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } ISL = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = SCB any_state = { is_owned_by = SCB OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } }
+				SCB = { release = HOR }
+				every_state = { limit = { is_owned_by = HOR NOT = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } } SCB = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = HOR }
+			every_state = { limit = { OR = { state = 95 state = 96 state = 97 state = 98 state = 103 state = 148 state = 151 state = 152 state = 206 state = 207 state = 266 state = 282 state = 286 state = 292 state = 293 state = 302 state = 310 state = 312 state = 315 state = 316 state = 317 state = 319 state = 320 state = 322 state = 323 state = 326 state = 329 state = 330 state = 331 state = 333 state = 334 state = 336 state = 337 state = 339 state = 341 state = 342 state = 343 state = 345 state = 346 state = 347 state = 349 state = 351 state = 355 state = 357 state = 358 } OR = { is_owned_by = LBY is_owned_by = NTC is_owned_by = MIS is_owned_by = HOR is_owned_by = ZIN is_owned_by = TUA is_owned_by = TEB is_owned_by = ISL is_owned_by = SCB } } HOR = { transfer_state = PREV } }
+		}
+		if = { limit = { NOT = { country_exists = SCB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 305 state = 325 } } }
+				LBY = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } LBY = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = NTC any_state = { is_owned_by = NTC OR = { state = 305 state = 325 } } }
+				NTC = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } NTC = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = MIS any_state = { is_owned_by = MIS OR = { state = 305 state = 325 } } }
+				MIS = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } MIS = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = HOR any_state = { is_owned_by = HOR OR = { state = 305 state = 325 } } }
+				HOR = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } HOR = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ZIN any_state = { is_owned_by = ZIN OR = { state = 305 state = 325 } } }
+				ZIN = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } ZIN = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TUA any_state = { is_owned_by = TUA OR = { state = 305 state = 325 } } }
+				TUA = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } TUA = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TEB any_state = { is_owned_by = TEB OR = { state = 305 state = 325 } } }
+				TEB = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } TEB = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ISL any_state = { is_owned_by = ISL OR = { state = 305 state = 325 } } }
+				ISL = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } ISL = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = SCB any_state = { is_owned_by = SCB OR = { state = 305 state = 325 } } }
+				SCB = { release = SCB }
+				every_state = { limit = { is_owned_by = SCB NOT = { state = 305 state = 325 } } SCB = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = SCB }
+			every_state = { limit = { OR = { state = 305 state = 325 } OR = { is_owned_by = LBY is_owned_by = NTC is_owned_by = MIS is_owned_by = HOR is_owned_by = ZIN is_owned_by = TUA is_owned_by = TEB is_owned_by = ISL is_owned_by = SCB } } SCB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = HOR }
+			HOR = { load_oob = "HOR_2014" }
+		}
+		if = { limit = { country_exists = SCB }
+			SCB = { load_oob = "SCB_2014" }
+		}
+		if = { limit = { country_exists = HOR country_exists = SCB HOR = { NOT = { has_war_with = SCB } } }
+			HOR = { declare_war_on = { target = SCB type = annex_everything } }
+		}
+		if = { limit = { country_exists = HOR HOR = { NOT = { has_idea = AS_arms_embargo } } }
+			HOR = { add_ideas = AS_arms_embargo }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.27 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.28
+	title = as_lby.28.t
+	desc = as_lby.28.d
+	picture = GFX_as_lby_28
+	is_triggered_only = yes
+	option = {
+		name = as_lby.28.a
+	}
+}
+
+country_event = {
+	id = as_lby.528
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.28 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.29
+	title = as_lby.29.t
+	desc = as_lby.29.d
+	picture = GFX_as_lby_29
+	is_triggered_only = yes
+	option = {
+		name = as_lby.29.a
+	}
+}
+
+country_event = {
+	id = as_lby.529
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC has_global_flag = as_lby_gaddafi_fell NOT = { country_exists = MIS } }
+		if = { limit = { NOT = { country_exists = MIS } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 288 state = 289 state = 295 } } }
+				LBY = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } LBY = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = NTC any_state = { is_owned_by = NTC OR = { state = 288 state = 289 state = 295 } } }
+				NTC = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } NTC = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = MIS any_state = { is_owned_by = MIS OR = { state = 288 state = 289 state = 295 } } }
+				MIS = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } MIS = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = HOR any_state = { is_owned_by = HOR OR = { state = 288 state = 289 state = 295 } } }
+				HOR = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } HOR = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ZIN any_state = { is_owned_by = ZIN OR = { state = 288 state = 289 state = 295 } } }
+				ZIN = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } ZIN = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TUA any_state = { is_owned_by = TUA OR = { state = 288 state = 289 state = 295 } } }
+				TUA = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } TUA = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TEB any_state = { is_owned_by = TEB OR = { state = 288 state = 289 state = 295 } } }
+				TEB = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } TEB = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ISL any_state = { is_owned_by = ISL OR = { state = 288 state = 289 state = 295 } } }
+				ISL = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } ISL = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = SCB any_state = { is_owned_by = SCB OR = { state = 288 state = 289 state = 295 } } }
+				SCB = { release = MIS }
+				every_state = { limit = { is_owned_by = MIS NOT = { state = 288 state = 289 state = 295 } } SCB = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = MIS }
+			every_state = { limit = { OR = { state = 288 state = 289 state = 295 } OR = { is_owned_by = LBY is_owned_by = NTC is_owned_by = MIS is_owned_by = HOR is_owned_by = ZIN is_owned_by = TUA is_owned_by = TEB is_owned_by = ISL is_owned_by = SCB } } MIS = { transfer_state = PREV } }
+		}
+		if = { limit = { NOT = { country_exists = ZIN } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 313 } } }
+				LBY = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } LBY = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = NTC any_state = { is_owned_by = NTC OR = { state = 313 } } }
+				NTC = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } NTC = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = MIS any_state = { is_owned_by = MIS OR = { state = 313 } } }
+				MIS = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } MIS = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = HOR any_state = { is_owned_by = HOR OR = { state = 313 } } }
+				HOR = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } HOR = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ZIN any_state = { is_owned_by = ZIN OR = { state = 313 } } }
+				ZIN = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } ZIN = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TUA any_state = { is_owned_by = TUA OR = { state = 313 } } }
+				TUA = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } TUA = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TEB any_state = { is_owned_by = TEB OR = { state = 313 } } }
+				TEB = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } TEB = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ISL any_state = { is_owned_by = ISL OR = { state = 313 } } }
+				ISL = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } ISL = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = SCB any_state = { is_owned_by = SCB OR = { state = 313 } } }
+				SCB = { release = ZIN }
+				every_state = { limit = { is_owned_by = ZIN NOT = { state = 313 } } SCB = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = ZIN }
+			every_state = { limit = { OR = { state = 313 } OR = { is_owned_by = LBY is_owned_by = NTC is_owned_by = MIS is_owned_by = HOR is_owned_by = ZIN is_owned_by = TUA is_owned_by = TEB is_owned_by = ISL is_owned_by = SCB } } ZIN = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = MIS }
+			MIS = { load_oob = "MIS_2014" }
+		}
+		if = { limit = { country_exists = ZIN }
+			ZIN = { load_oob = "ZIN_2014" }
+		}
+		if = { limit = { country_exists = NTC 324 = { is_owned_by = NTC } }
+			NTC = { load_oob = "NTC_dawn" }
+		}
+		if = { limit = { country_exists = NTC NTC = { is_in_faction = no } }
+			NTC = { create_faction = AS_FACTION_DAWN }
+		}
+		if = { limit = { country_exists = NTC country_exists = MIS MIS = { is_in_faction = no } }
+			NTC = { add_to_faction = MIS }
+		}
+		if = { limit = { country_exists = HOR HOR = { is_in_faction = no } }
+			HOR = { create_faction = AS_FACTION_DIGNITY }
+		}
+		if = { limit = { country_exists = HOR country_exists = ZIN ZIN = { is_in_faction = no } }
+			HOR = { add_to_faction = ZIN }
+		}
+		if = { limit = { country_exists = MIS country_exists = ZIN MIS = { NOT = { has_war_with = ZIN } } }
+			MIS = { declare_war_on = { target = ZIN type = annex_everything } }
+		}
+		if = { limit = { country_exists = NTC country_exists = HOR NTC = { NOT = { has_war_with = HOR } } }
+			NTC = { declare_war_on = { target = HOR type = annex_everything } }
+		}
+		if = { limit = { country_exists = NTC country_exists = ZIN NTC = { NOT = { has_war_with = ZIN } } }
+			NTC = { declare_war_on = { target = ZIN type = annex_everything } }
+		}
+		if = { limit = { country_exists = SCB country_exists = NTC }
+			NTC = { give_military_access = SCB }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.29 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.30
+	title = as_lby.30.t
+	desc = as_lby.30.d
+	picture = GFX_as_lby_30
+	is_triggered_only = yes
+	option = {
+		name = as_lby.30.a
+	}
+}
+
+country_event = {
+	id = as_lby.530
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC has_global_flag = as_lby_gaddafi_fell NOT = { country_exists = TUA } }
+		if = { limit = { NOT = { country_exists = TUA } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 167 state = 268 } } }
+				LBY = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } LBY = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = NTC any_state = { is_owned_by = NTC OR = { state = 167 state = 268 } } }
+				NTC = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } NTC = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = MIS any_state = { is_owned_by = MIS OR = { state = 167 state = 268 } } }
+				MIS = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } MIS = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = HOR any_state = { is_owned_by = HOR OR = { state = 167 state = 268 } } }
+				HOR = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } HOR = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ZIN any_state = { is_owned_by = ZIN OR = { state = 167 state = 268 } } }
+				ZIN = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } ZIN = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TUA any_state = { is_owned_by = TUA OR = { state = 167 state = 268 } } }
+				TUA = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } TUA = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TEB any_state = { is_owned_by = TEB OR = { state = 167 state = 268 } } }
+				TEB = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } TEB = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ISL any_state = { is_owned_by = ISL OR = { state = 167 state = 268 } } }
+				ISL = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } ISL = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = SCB any_state = { is_owned_by = SCB OR = { state = 167 state = 268 } } }
+				SCB = { release = TUA }
+				every_state = { limit = { is_owned_by = TUA NOT = { state = 167 state = 268 } } SCB = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = TUA }
+			every_state = { limit = { OR = { state = 167 state = 268 } OR = { is_owned_by = LBY is_owned_by = NTC is_owned_by = MIS is_owned_by = HOR is_owned_by = ZIN is_owned_by = TUA is_owned_by = TEB is_owned_by = ISL is_owned_by = SCB } } TUA = { transfer_state = PREV } }
+		}
+		if = { limit = { NOT = { country_exists = TEB } }
+			if = { limit = { country_exists = LBY any_state = { is_owned_by = LBY OR = { state = 104 state = 105 state = 296 } } }
+				LBY = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } LBY = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = NTC any_state = { is_owned_by = NTC OR = { state = 104 state = 105 state = 296 } } }
+				NTC = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } NTC = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = MIS any_state = { is_owned_by = MIS OR = { state = 104 state = 105 state = 296 } } }
+				MIS = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } MIS = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = HOR any_state = { is_owned_by = HOR OR = { state = 104 state = 105 state = 296 } } }
+				HOR = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } HOR = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ZIN any_state = { is_owned_by = ZIN OR = { state = 104 state = 105 state = 296 } } }
+				ZIN = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } ZIN = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TUA any_state = { is_owned_by = TUA OR = { state = 104 state = 105 state = 296 } } }
+				TUA = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } TUA = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = TEB any_state = { is_owned_by = TEB OR = { state = 104 state = 105 state = 296 } } }
+				TEB = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } TEB = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = ISL any_state = { is_owned_by = ISL OR = { state = 104 state = 105 state = 296 } } }
+				ISL = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } ISL = { transfer_state = PREV } }
+			}
+			else_if = { limit = { country_exists = SCB any_state = { is_owned_by = SCB OR = { state = 104 state = 105 state = 296 } } }
+				SCB = { release = TEB }
+				every_state = { limit = { is_owned_by = TEB NOT = { state = 104 state = 105 state = 296 } } SCB = { transfer_state = PREV } }
+			}
+		}
+		if = { limit = { country_exists = TEB }
+			every_state = { limit = { OR = { state = 104 state = 105 state = 296 } OR = { is_owned_by = LBY is_owned_by = NTC is_owned_by = MIS is_owned_by = HOR is_owned_by = ZIN is_owned_by = TUA is_owned_by = TEB is_owned_by = ISL is_owned_by = SCB } } TEB = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = TUA }
+			TUA = { load_oob = "TUA_2014" }
+		}
+		if = { limit = { country_exists = TEB }
+			TEB = { load_oob = "TEB_2014" }
+		}
+		if = { limit = { country_exists = NTC country_exists = TUA NTC = { is_faction_leader = yes } }
+			NTC = { add_to_faction = TUA }
+		}
+		if = { limit = { country_exists = HOR country_exists = TEB HOR = { is_faction_leader = yes } }
+			HOR = { add_to_faction = TEB }
+		}
+		if = { limit = { country_exists = TUA country_exists = TEB TUA = { NOT = { has_war_with = TEB } } }
+			TUA = { declare_war_on = { target = TEB type = annex_everything } }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.30 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.31
+	title = as_lby.31.t
+	desc = as_lby.31.d
+	picture = GFX_as_lby_31
+	is_triggered_only = yes
+	option = {
+		name = as_lby.31.a
+	}
+}
+
+country_event = {
+	id = as_lby.531
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = EGY OR = { country_exists = SCB country_exists = ISL } }
+		if = { limit = { country_exists = EGY }
+			EGY = { add_war_support = 0.1 }
+		}
+		if = { limit = { country_exists = HOR HOR = { NOT = { has_idea = AS_egyptian_support } } }
+			HOR = { add_ideas = AS_egyptian_support }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.31 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.32
+	title = as_lby.32.t
+	desc = as_lby.32.d
+	picture = GFX_as_lby_32
+	is_triggered_only = yes
+	option = {
+		name = as_lby.32.a
+	}
+}
+
+country_event = {
+	id = as_lby.532
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { has_global_flag = as_lby_gaddafi_fell NOT = { country_exists = ISL } }
+		if = { limit = { NOT = { country_exists = ISL } }
+			if = { limit = { country_exists = LBY LBY = { any_owned_state = { is_core_of = ISL } } }
+				LBY = { release = ISL }
+			}
+			else_if = { limit = { country_exists = NTC NTC = { any_owned_state = { is_core_of = ISL } } }
+				NTC = { release = ISL }
+			}
+			else_if = { limit = { country_exists = MIS MIS = { any_owned_state = { is_core_of = ISL } } }
+				MIS = { release = ISL }
+			}
+			else_if = { limit = { country_exists = HOR HOR = { any_owned_state = { is_core_of = ISL } } }
+				HOR = { release = ISL }
+			}
+			else_if = { limit = { country_exists = ZIN ZIN = { any_owned_state = { is_core_of = ISL } } }
+				ZIN = { release = ISL }
+			}
+			else_if = { limit = { country_exists = TUA TUA = { any_owned_state = { is_core_of = ISL } } }
+				TUA = { release = ISL }
+			}
+			else_if = { limit = { country_exists = TEB TEB = { any_owned_state = { is_core_of = ISL } } }
+				TEB = { release = ISL }
+			}
+			else_if = { limit = { country_exists = ISL ISL = { any_owned_state = { is_core_of = ISL } } }
+				ISL = { release = ISL }
+			}
+			else_if = { limit = { country_exists = SCB SCB = { any_owned_state = { is_core_of = ISL } } }
+				SCB = { release = ISL }
+			}
+		}
+		if = { limit = { country_exists = ISL }
+			every_state = { limit = { is_core_of = ISL OR = { is_owned_by = LBY is_owned_by = NTC is_owned_by = MIS is_owned_by = HOR is_owned_by = ZIN is_owned_by = TUA is_owned_by = TEB is_owned_by = ISL is_owned_by = SCB } } ISL = { transfer_state = PREV } }
+		}
+		if = { limit = { country_exists = ISL }
+			ISL = { load_oob = "ISL_2015" }
+		}
+		if = { limit = { country_exists = ISL country_exists = NTC ISL = { NOT = { has_war_with = NTC } } }
+			ISL = { declare_war_on = { target = NTC type = annex_everything } }
+		}
+		if = { limit = { country_exists = ISL country_exists = MIS ISL = { NOT = { has_war_with = MIS } } }
+			ISL = { declare_war_on = { target = MIS type = annex_everything } }
+		}
+		if = { limit = { country_exists = ISL country_exists = HOR ISL = { NOT = { has_war_with = HOR } } }
+			ISL = { declare_war_on = { target = HOR type = annex_everything } }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.32 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.33
+	title = as_lby.33.t
+	desc = as_lby.33.d
+	picture = GFX_as_lby_33
+	is_triggered_only = yes
+	option = {
+		name = as_lby.33.a
+	}
+}
+
+country_event = {
+	id = as_lby.533
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = TUA country_exists = TEB }
+		if = { limit = { country_exists = TUA country_exists = TEB TUA = { has_war_with = TEB } }
+			TUA = { white_peace = TEB }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.33 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.34
+	title = as_lby.34.t
+	desc = as_lby.34.d
+	picture = GFX_as_lby_34
+	is_triggered_only = yes
+	option = {
+		name = as_lby.34.a
+	}
+}
+
+country_event = {
+	id = as_lby.534
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.34 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.35
+	title = as_lby.35.t
+	desc = as_lby.35.d
+	picture = GFX_as_lby_35
+	is_triggered_only = yes
+	option = {
+		name = as_lby.35.a
+	}
+}
+
+country_event = {
+	id = as_lby.535
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC has_global_flag = as_lby_gaddafi_fell }
+		if = { limit = { country_exists = NTC }
+			NTC = { set_cosmetic_tag = NTC_GNA }
+		}
+		if = { limit = { country_exists = NTC NTC = { has_character = NTC_fayez_al_sarraj } }
+			NTC = {
+				promote_character = NTC_fayez_al_sarraj
+			}
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = {
+				set_politics = { ruling_party = conservatism elections_allowed = no }
+				set_popularities = { conservatism = 40 social_liberalism = 25 nationalism = 15 jihadism = 10 social_democracy = 10 }
+			}
+		}
+		if = { limit = { country_exists = NTC country_exists = HOR NTC = { has_war_with = HOR } }
+			NTC = { white_peace = HOR }
+		}
+		if = { limit = { country_exists = NTC country_exists = ZIN NTC = { has_war_with = ZIN } }
+			NTC = { white_peace = ZIN }
+		}
+		if = { limit = { country_exists = NTC country_exists = TEB NTC = { has_war_with = TEB } }
+			NTC = { white_peace = TEB }
+		}
+		if = { limit = { country_exists = MIS country_exists = HOR MIS = { has_war_with = HOR } }
+			MIS = { white_peace = HOR }
+		}
+		if = { limit = { country_exists = MIS country_exists = ZIN MIS = { has_war_with = ZIN } }
+			MIS = { white_peace = ZIN }
+		}
+		if = { limit = { country_exists = MIS country_exists = TEB MIS = { has_war_with = TEB } }
+			MIS = { white_peace = TEB }
+		}
+		if = { limit = { country_exists = TUA country_exists = HOR TUA = { has_war_with = HOR } }
+			TUA = { white_peace = HOR }
+		}
+		if = { limit = { country_exists = TUA country_exists = ZIN TUA = { has_war_with = ZIN } }
+			TUA = { white_peace = ZIN }
+		}
+		if = { limit = { country_exists = TUA country_exists = TEB TUA = { has_war_with = TEB } }
+			TUA = { white_peace = TEB }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.35 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.36
+	title = as_lby.36.t
+	desc = as_lby.36.d
+	picture = GFX_as_lby_36
+	is_triggered_only = yes
+	option = {
+		name = as_lby.36.a
+	}
+}
+
+country_event = {
+	id = as_lby.536
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = ISL }
+		if = { limit = { country_exists = MIS }
+			MIS = { army_experience = 15 }
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = { army_experience = 10 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.36 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.37
+	title = as_lby.37.t
+	desc = as_lby.37.d
+	picture = GFX_as_lby_37
+	is_triggered_only = yes
+	option = {
+		name = as_lby.37.a
+	}
+}
+
+country_event = {
+	id = as_lby.537
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = ISL }
+		if = { limit = { country_exists = ISL ISL = { NOT = { has_idea = AS_us_strikes } } }
+			ISL = { add_ideas = AS_us_strikes }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.37 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.38
+	title = as_lby.38.t
+	desc = as_lby.38.d
+	picture = GFX_as_lby_38
+	is_triggered_only = yes
+	option = {
+		name = as_lby.38.a
+	}
+}
+
+country_event = {
+	id = as_lby.538
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = HOR 318 = { is_controlled_by = HOR } }
+		if = { limit = { country_exists = HOR }
+			HOR = { add_political_power = 75 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.38 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.39
+	title = as_lby.39.t
+	desc = as_lby.39.d
+	picture = GFX_as_lby_39
+	is_triggered_only = yes
+	option = {
+		name = as_lby.39.a
+	}
+}
+
+country_event = {
+	id = as_lby.539
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { 304 = { OR = { is_controlled_by = NTC is_controlled_by = MIS } } }
+		if = { limit = { country_exists = ISL ISL = { has_idea = AS_us_strikes } }
+			ISL = { remove_ideas = AS_us_strikes }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.39 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.40
+	title = as_lby.40.t
+	desc = as_lby.40.d
+	picture = GFX_as_lby_40
+	is_triggered_only = yes
+	option = {
+		name = as_lby.40.a
+	}
+}
+
+country_event = {
+	id = as_lby.540
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC country_exists = ZIN }
+		if = { limit = { country_exists = ZIN country_exists = NTC ZIN = { has_war_with = NTC } }
+			ZIN = { white_peace = NTC }
+		}
+		if = { limit = { country_exists = ZIN country_exists = MIS ZIN = { has_war_with = MIS } }
+			ZIN = { white_peace = MIS }
+		}
+		if = { limit = { country_exists = ZIN country_exists = HOR }
+			HOR = { remove_from_faction = ZIN }
+		}
+		if = { limit = { country_exists = NTC country_exists = ZIN }
+			NTC = { annex_country = { target = ZIN transfer_troops = yes } }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.40 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.41
+	title = as_lby.41.t
+	desc = as_lby.41.d
+	picture = GFX_as_lby_41
+	is_triggered_only = yes
+	option = {
+		name = as_lby.41.a
+	}
+}
+
+country_event = {
+	id = as_lby.541
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = HOR 305 = { is_controlled_by = HOR } }
+		if = { limit = { country_exists = HOR }
+			HOR = { add_stability = 0.1 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.41 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.42
+	title = as_lby.42.t
+	desc = as_lby.42.d
+	picture = GFX_as_lby_42
+	is_triggered_only = yes
+	option = {
+		name = as_lby.42.a
+	}
+}
+
+country_event = {
+	id = as_lby.542
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = HOR 325 = { is_controlled_by = HOR } }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.42 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.43
+	title = as_lby.43.t
+	desc = as_lby.43.d
+	picture = GFX_as_lby_43
+	is_triggered_only = yes
+	option = {
+		name = as_lby.43.a
+	}
+}
+
+country_event = {
+	id = as_lby.543
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = HOR }
+		if = { limit = { country_exists = HOR country_exists = TEB }
+			HOR = { annex_country = { target = TEB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = TUA }
+			NTC = { annex_country = { target = TUA transfer_troops = yes } }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.43 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.44
+	title = as_lby.44.t
+	desc = as_lby.44.d
+	picture = GFX_as_lby_44
+	is_triggered_only = yes
+	option = {
+		name = as_lby.44.a
+	}
+}
+
+country_event = {
+	id = as_lby.544
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = HOR country_exists = NTC }
+		if = { limit = { country_exists = HOR country_exists = NTC HOR = { NOT = { has_war_with = NTC } } }
+			HOR = { declare_war_on = { target = NTC type = annex_everything } }
+		}
+		if = { limit = { country_exists = HOR }
+			HOR = { army_experience = 20 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.44 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.45
+	title = as_lby.45.t
+	desc = as_lby.45.d
+	picture = GFX_as_lby_45
+	is_triggered_only = yes
+	option = {
+		name = as_lby.45.a
+	}
+}
+
+country_event = {
+	id = as_lby.545
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = HOR country_exists = NTC HOR = { has_war_with = NTC } }
+		if = { limit = { country_exists = HOR }
+			HOR = { load_oob = "HOR_wagner" }
+		}
+		if = { limit = { country_exists = HOR HOR = { NOT = { has_idea = AS_wagner_support } } }
+			HOR = { add_ideas = AS_wagner_support }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.45 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.46
+	title = as_lby.46.t
+	desc = as_lby.46.d
+	picture = GFX_as_lby_46
+	is_triggered_only = yes
+	option = {
+		name = as_lby.46.a
+	}
+}
+
+country_event = {
+	id = as_lby.546
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC NTC = { has_war = yes } }
+		if = { limit = { country_exists = NTC NTC = { NOT = { has_idea = AS_turkish_drones } } }
+			NTC = { add_ideas = AS_turkish_drones }
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = { load_oob = "NTC_turkey" }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.46 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.47
+	title = as_lby.47.t
+	desc = as_lby.47.d
+	picture = GFX_as_lby_47
+	is_triggered_only = yes
+	option = {
+		name = as_lby.47.a
+	}
+}
+
+country_event = {
+	id = as_lby.547
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.47 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.48
+	title = as_lby.48.t
+	desc = as_lby.48.d
+	picture = GFX_as_lby_48
+	is_triggered_only = yes
+	option = {
+		name = as_lby.48.a
+	}
+}
+
+country_event = {
+	id = as_lby.548
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC country_exists = HOR NTC = { has_war_with = HOR } }
+			NTC = { white_peace = HOR }
+		}
+		if = { limit = { country_exists = NTC country_exists = ZIN NTC = { has_war_with = ZIN } }
+			NTC = { white_peace = ZIN }
+		}
+		if = { limit = { country_exists = NTC country_exists = TEB NTC = { has_war_with = TEB } }
+			NTC = { white_peace = TEB }
+		}
+		if = { limit = { country_exists = MIS country_exists = HOR MIS = { has_war_with = HOR } }
+			MIS = { white_peace = HOR }
+		}
+		if = { limit = { country_exists = MIS country_exists = ZIN MIS = { has_war_with = ZIN } }
+			MIS = { white_peace = ZIN }
+		}
+		if = { limit = { country_exists = MIS country_exists = TEB MIS = { has_war_with = TEB } }
+			MIS = { white_peace = TEB }
+		}
+		if = { limit = { country_exists = TUA country_exists = HOR TUA = { has_war_with = HOR } }
+			TUA = { white_peace = HOR }
+		}
+		if = { limit = { country_exists = TUA country_exists = ZIN TUA = { has_war_with = ZIN } }
+			TUA = { white_peace = ZIN }
+		}
+		if = { limit = { country_exists = TUA country_exists = TEB TUA = { has_war_with = TEB } }
+			TUA = { white_peace = TEB }
+		}
+		if = { limit = { country_exists = NTC country_exists = HOR NTC = { has_war_with = HOR } }
+			NTC = { white_peace = HOR }
+		}
+		if = { limit = { country_exists = HOR HOR = { has_idea = AS_wagner_support } }
+			HOR = { remove_ideas = AS_wagner_support }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.48 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.49
+	title = as_lby.49.t
+	desc = as_lby.49.d
+	picture = GFX_as_lby_49
+	is_triggered_only = yes
+	option = {
+		name = as_lby.49.a
+	}
+}
+
+country_event = {
+	id = as_lby.549
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC }
+			NTC = { set_cosmetic_tag = NTC_GNU }
+		}
+		if = { limit = { country_exists = NTC NTC = { has_character = NTC_abdul_hamid_dbeibah } }
+			NTC = {
+				promote_character = NTC_abdul_hamid_dbeibah
+			}
+		}
+		if = { limit = { country_exists = NTC country_exists = MIS }
+			NTC = { annex_country = { target = MIS transfer_troops = yes } }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.49 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.50
+	title = as_lby.50.t
+	desc = as_lby.50.d
+	picture = GFX_as_lby_50
+	is_triggered_only = yes
+	option = {
+		name = as_lby.50.a
+	}
+}
+
+country_event = {
+	id = as_lby.550
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { country_exists = NTC }
+		if = { limit = { country_exists = NTC }
+			NTC = { add_stability = -0.05 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.50 } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.51
+	title = as_lby.51.t
+	desc = as_lby.51.d
+	picture = GFX_as_lby_51
+	is_triggered_only = yes
+	option = {
+		name = as_lby.51.a
+	}
+}
+
+country_event = {
+	id = as_lby.551
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { 325 = { is_owned_by = HOR } }
+			HOR = { add_stability = -0.1 }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.51 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.52
+	title = as_lby.52.t
+	desc = as_lby.52.d
+	picture = GFX_as_lby_52
+	is_triggered_only = yes
+	option = {
+		name = as_lby.52.a
+	}
+}
+
+country_event = {
+	id = as_lby.552
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.52 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.53
+	title = as_lby.53.t
+	desc = as_lby.53.d
+	picture = GFX_as_lby_53
+	is_triggered_only = yes
+	option = {
+		name = as_lby.53.a
+	}
+}
+
+country_event = {
+	id = as_lby.553
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.53 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.54
+	title = as_lby.54.t
+	desc = as_lby.54.d
+	picture = GFX_as_lby_54
+	is_triggered_only = yes
+	option = {
+		name = as_lby.54.a
+	}
+}
+
+country_event = {
+	id = as_lby.554
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.54 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.55
+	title = as_lby.55.t
+	desc = as_lby.55.d
+	picture = GFX_as_lby_55
+	is_triggered_only = yes
+	option = {
+		name = as_lby.55.a
+	}
+}
+
+country_event = {
+	id = as_lby.555
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.55 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.56
+	title = as_lby.56.t
+	desc = as_lby.56.d
+	picture = GFX_as_lby_56
+	is_triggered_only = yes
+	option = {
+		name = as_lby.56.a
+	}
+}
+
+country_event = {
+	id = as_lby.556
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { has_global_flag = as_lby_war_started NOT = { has_global_flag = as_lby_war_over } NOT = { country_exists = NTC } NOT = { country_exists = LBY } OR = { country_exists = ANS country_exists = LIF country_exists = LIM } }
+			set_global_flag = as_lby_war_over
+		if = { limit = { country_exists = ANS }
+			ANS = { add_stability = 0.1 }
+		}
+		if = { limit = { country_exists = LIF }
+			LIF = { add_stability = 0.1 }
+		}
+		if = { limit = { country_exists = LIM }
+			LIM = { add_stability = 0.1 }
+		}
+			every_country = { limit = { is_ai = no } news_event = { id = as_lby.52 } }
+		}
+		if = { limit = { has_global_flag = as_lby_war_started NOT = { has_global_flag = as_lby_war_over } country_exists = LBY NOT = { country_exists = NTC } }
+			set_global_flag = as_lby_war_over
+		if = { limit = { country_exists = LBY country_exists = FMB }
+			LBY = { annex_country = { target = FMB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = RSB }
+			LBY = { annex_country = { target = RSB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = FLA }
+			LBY = { annex_country = { target = FLA transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = OMB }
+			LBY = { annex_country = { target = OMB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = LIF }
+			LBY = { annex_country = { target = LIF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = NFS }
+			LBY = { annex_country = { target = NFS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = ANS }
+			LBY = { annex_country = { target = ANS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = LSH }
+			LBY = { annex_country = { target = LSH transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = TEB }
+			LBY = { annex_country = { target = TEB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = MIS }
+			LBY = { annex_country = { target = MIS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = ZIN }
+			LBY = { annex_country = { target = ZIN transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = AMZ }
+			LBY = { annex_country = { target = AMZ transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = AWS }
+			LBY = { annex_country = { target = AWS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = LIM }
+			LBY = { annex_country = { target = LIM transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = IPL }
+			LBY = { annex_country = { target = IPL transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = QDF }
+			LBY = { annex_country = { target = QDF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = WRF }
+			LBY = { annex_country = { target = WRF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = MGH }
+			LBY = { annex_country = { target = MGH transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = PGD }
+			LBY = { annex_country = { target = PGD transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = TUA }
+			LBY = { annex_country = { target = TUA transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = KHB }
+			LBY = { annex_country = { target = KHB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = MTB }
+			LBY = { annex_country = { target = MTB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = SDB }
+			LBY = { annex_country = { target = SDB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY country_exists = FBO }
+			LBY = { annex_country = { target = FBO transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = LBY }
+			LBY = {
+				if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+			}
+		}
+			every_country = { limit = { is_ai = no } news_event = { id = as_lby.53 } }
+		}
+		if = { limit = { has_global_flag = as_lby_war_started NOT = { has_global_flag = as_lby_war_over } country_exists = NTC NOT = { country_exists = LBY } }
+			set_global_flag = as_lby_war_over
+		if = { limit = { country_exists = NTC country_exists = FMB }
+			NTC = { annex_country = { target = FMB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = RSB }
+			NTC = { annex_country = { target = RSB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = FLA }
+			NTC = { annex_country = { target = FLA transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = OMB }
+			NTC = { annex_country = { target = OMB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = LIF }
+			NTC = { annex_country = { target = LIF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = NFS }
+			NTC = { annex_country = { target = NFS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = ANS }
+			NTC = { annex_country = { target = ANS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = LSH }
+			NTC = { annex_country = { target = LSH transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = TEB }
+			NTC = { annex_country = { target = TEB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = MIS }
+			NTC = { annex_country = { target = MIS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = ZIN }
+			NTC = { annex_country = { target = ZIN transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = AMZ }
+			NTC = { annex_country = { target = AMZ transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = AWS }
+			NTC = { annex_country = { target = AWS transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = LIM }
+			NTC = { annex_country = { target = LIM transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = IPL }
+			NTC = { annex_country = { target = IPL transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = QDF }
+			NTC = { annex_country = { target = QDF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = WRF }
+			NTC = { annex_country = { target = WRF transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = MGH }
+			NTC = { annex_country = { target = MGH transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = PGD }
+			NTC = { annex_country = { target = PGD transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = TUA }
+			NTC = { annex_country = { target = TUA transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = KHB }
+			NTC = { annex_country = { target = KHB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = MTB }
+			NTC = { annex_country = { target = MTB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = SDB }
+			NTC = { annex_country = { target = SDB transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC country_exists = FBO }
+			NTC = { annex_country = { target = FBO transfer_troops = yes } }
+		}
+		if = { limit = { country_exists = NTC }
+			NTC = {
+				if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+			}
+		}
+			every_country = { limit = { is_ai = no } news_event = { id = as_lby.54 } }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.56 } }
+		if = { limit = { has_global_flag = as_lby_war_started NOT = { has_global_flag = as_lby_war_over } OR = { country_exists = NTC country_exists = LBY } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_lby.556 days = 30 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_lby.556 days = 30 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_lby.556 days = 30 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_lby.556 days = 30 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_lby.556 days = 30 } } }
+		}
+		}
+	}
+}
+
+news_event = {
+	id = as_lby.57
+	title = as_lby.57.t
+	desc = as_lby.57.d
+	picture = GFX_as_lby_57
+	is_triggered_only = yes
+	option = {
+		name = as_lby.57.a
+	}
+}
+
+country_event = {
+	id = as_lby.557
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+		if = { limit = { has_global_flag = as_lby_war_started NOT = { has_global_flag = as_lby_war_over } country_exists = NTC country_exists = LBY LBY = { has_war_with = NTC } 324 = { is_owned_by = LBY } 305 = { is_owned_by = NTC } }
+			set_global_flag = as_lby_war_over
+		if = { limit = { country_exists = NTC country_exists = LBY NTC = { has_war_with = LBY } }
+			NTC = { white_peace = LBY }
+		}
+		if = { limit = { country_exists = NTC country_exists = IPL NTC = { has_war_with = IPL } }
+			NTC = { white_peace = IPL }
+		}
+		if = { limit = { country_exists = NTC country_exists = QDF NTC = { has_war_with = QDF } }
+			NTC = { white_peace = QDF }
+		}
+		if = { limit = { country_exists = NTC country_exists = WRF NTC = { has_war_with = WRF } }
+			NTC = { white_peace = WRF }
+		}
+		if = { limit = { country_exists = NTC country_exists = MGH NTC = { has_war_with = MGH } }
+			NTC = { white_peace = MGH }
+		}
+		if = { limit = { country_exists = NTC country_exists = PGD NTC = { has_war_with = PGD } }
+			NTC = { white_peace = PGD }
+		}
+		if = { limit = { country_exists = NTC country_exists = TUA NTC = { has_war_with = TUA } }
+			NTC = { white_peace = TUA }
+		}
+		if = { limit = { country_exists = MIS country_exists = LBY MIS = { has_war_with = LBY } }
+			MIS = { white_peace = LBY }
+		}
+		if = { limit = { country_exists = MIS country_exists = IPL MIS = { has_war_with = IPL } }
+			MIS = { white_peace = IPL }
+		}
+		if = { limit = { country_exists = MIS country_exists = QDF MIS = { has_war_with = QDF } }
+			MIS = { white_peace = QDF }
+		}
+		if = { limit = { country_exists = MIS country_exists = WRF MIS = { has_war_with = WRF } }
+			MIS = { white_peace = WRF }
+		}
+		if = { limit = { country_exists = MIS country_exists = MGH MIS = { has_war_with = MGH } }
+			MIS = { white_peace = MGH }
+		}
+		if = { limit = { country_exists = MIS country_exists = PGD MIS = { has_war_with = PGD } }
+			MIS = { white_peace = PGD }
+		}
+		if = { limit = { country_exists = MIS country_exists = TUA MIS = { has_war_with = TUA } }
+			MIS = { white_peace = TUA }
+		}
+		if = { limit = { country_exists = AWS country_exists = LBY AWS = { has_war_with = LBY } }
+			AWS = { white_peace = LBY }
+		}
+		if = { limit = { country_exists = AWS country_exists = IPL AWS = { has_war_with = IPL } }
+			AWS = { white_peace = IPL }
+		}
+		if = { limit = { country_exists = AWS country_exists = QDF AWS = { has_war_with = QDF } }
+			AWS = { white_peace = QDF }
+		}
+		if = { limit = { country_exists = AWS country_exists = WRF AWS = { has_war_with = WRF } }
+			AWS = { white_peace = WRF }
+		}
+		if = { limit = { country_exists = AWS country_exists = MGH AWS = { has_war_with = MGH } }
+			AWS = { white_peace = MGH }
+		}
+		if = { limit = { country_exists = AWS country_exists = PGD AWS = { has_war_with = PGD } }
+			AWS = { white_peace = PGD }
+		}
+		if = { limit = { country_exists = AWS country_exists = TUA AWS = { has_war_with = TUA } }
+			AWS = { white_peace = TUA }
+		}
+		if = { limit = { country_exists = LIM country_exists = LBY LIM = { has_war_with = LBY } }
+			LIM = { white_peace = LBY }
+		}
+		if = { limit = { country_exists = LIM country_exists = IPL LIM = { has_war_with = IPL } }
+			LIM = { white_peace = IPL }
+		}
+		if = { limit = { country_exists = LIM country_exists = QDF LIM = { has_war_with = QDF } }
+			LIM = { white_peace = QDF }
+		}
+		if = { limit = { country_exists = LIM country_exists = WRF LIM = { has_war_with = WRF } }
+			LIM = { white_peace = WRF }
+		}
+		if = { limit = { country_exists = LIM country_exists = MGH LIM = { has_war_with = MGH } }
+			LIM = { white_peace = MGH }
+		}
+		if = { limit = { country_exists = LIM country_exists = PGD LIM = { has_war_with = PGD } }
+			LIM = { white_peace = PGD }
+		}
+		if = { limit = { country_exists = LIM country_exists = TUA LIM = { has_war_with = TUA } }
+			LIM = { white_peace = TUA }
+		}
+		if = { limit = { country_exists = ANS country_exists = LBY ANS = { has_war_with = LBY } }
+			ANS = { white_peace = LBY }
+		}
+		if = { limit = { country_exists = ANS country_exists = IPL ANS = { has_war_with = IPL } }
+			ANS = { white_peace = IPL }
+		}
+		if = { limit = { country_exists = ANS country_exists = QDF ANS = { has_war_with = QDF } }
+			ANS = { white_peace = QDF }
+		}
+		if = { limit = { country_exists = ANS country_exists = WRF ANS = { has_war_with = WRF } }
+			ANS = { white_peace = WRF }
+		}
+		if = { limit = { country_exists = ANS country_exists = MGH ANS = { has_war_with = MGH } }
+			ANS = { white_peace = MGH }
+		}
+		if = { limit = { country_exists = ANS country_exists = PGD ANS = { has_war_with = PGD } }
+			ANS = { white_peace = PGD }
+		}
+		if = { limit = { country_exists = ANS country_exists = TUA ANS = { has_war_with = TUA } }
+			ANS = { white_peace = TUA }
+		}
+		if = { limit = { country_exists = KHB country_exists = NTC KHB = { has_war_with = NTC } }
+			KHB = { white_peace = NTC }
+		}
+		if = { limit = { country_exists = KHB country_exists = ANS KHB = { has_war_with = ANS } }
+			KHB = { white_peace = ANS }
+		}
+		if = { limit = { country_exists = FBO country_exists = NTC FBO = { has_war_with = NTC } }
+			FBO = { white_peace = NTC }
+		}
+		if = { limit = { country_exists = FBO country_exists = ANS FBO = { has_war_with = ANS } }
+			FBO = { white_peace = ANS }
+		}
+		if = { limit = { country_exists = SDB country_exists = NTC SDB = { has_war_with = NTC } }
+			SDB = { white_peace = NTC }
+		}
+		if = { limit = { country_exists = SDB country_exists = ANS SDB = { has_war_with = ANS } }
+			SDB = { white_peace = ANS }
+		}
+		if = { limit = { country_exists = MTB country_exists = NTC MTB = { has_war_with = NTC } }
+			MTB = { white_peace = NTC }
+		}
+		if = { limit = { country_exists = MTB country_exists = ANS MTB = { has_war_with = ANS } }
+			MTB = { white_peace = ANS }
+		}
+		if = { limit = { country_exists = TEB 95 = { NOT = { is_owned_by = TEB } } }
+			TEB = { transfer_state = 95 }
+		}
+		if = { limit = { country_exists = TEB 96 = { NOT = { is_owned_by = TEB } } }
+			TEB = { transfer_state = 96 }
+		}
+		if = { limit = { country_exists = TEB 97 = { NOT = { is_owned_by = TEB } } }
+			TEB = { transfer_state = 97 }
+		}
+		if = { limit = { country_exists = IPL 104 = { NOT = { is_owned_by = IPL } } }
+			IPL = { transfer_state = 104 }
+		}
+		if = { limit = { country_exists = FBO 151 = { NOT = { is_owned_by = FBO } } }
+			FBO = { transfer_state = 151 }
+		}
+		if = { limit = { country_exists = TUA 167 = { NOT = { is_owned_by = TUA } } }
+			TUA = { transfer_state = 167 }
+		}
+		if = { limit = { country_exists = LIM 181 = { NOT = { is_owned_by = LIM } } }
+			LIM = { transfer_state = 181 }
+		}
+		if = { limit = { country_exists = TUA 268 = { NOT = { is_owned_by = TUA } } }
+			TUA = { transfer_state = 268 }
+		}
+		if = { limit = { country_exists = LSH 282 = { NOT = { is_owned_by = LSH } } }
+			LSH = { transfer_state = 282 }
+		}
+		if = { limit = { country_exists = NFS 283 = { NOT = { is_owned_by = NFS } } }
+			NFS = { transfer_state = 283 }
+		}
+		if = { limit = { country_exists = SDB 286 = { NOT = { is_owned_by = SDB } } }
+			SDB = { transfer_state = 286 }
+		}
+		if = { limit = { country_exists = WRF 287 = { NOT = { is_owned_by = WRF } } }
+			WRF = { transfer_state = 287 }
+		}
+		if = { limit = { country_exists = MIS 288 = { NOT = { is_owned_by = MIS } } }
+			MIS = { transfer_state = 288 }
+		}
+		if = { limit = { country_exists = LIF 291 = { NOT = { is_owned_by = LIF } } }
+			LIF = { transfer_state = 291 }
+		}
+		if = { limit = { country_exists = IPL 296 = { NOT = { is_owned_by = IPL } } }
+			IPL = { transfer_state = 296 }
+		}
+		if = { limit = { country_exists = PGD 297 = { NOT = { is_owned_by = PGD } } }
+			PGD = { transfer_state = 297 }
+		}
+		if = { limit = { country_exists = LIF 299 = { NOT = { is_owned_by = LIF } } }
+			LIF = { transfer_state = 299 }
+		}
+		if = { limit = { country_exists = FMB 300 = { NOT = { is_owned_by = FMB } } }
+			FMB = { transfer_state = 300 }
+		}
+		if = { limit = { country_exists = WRF 303 = { NOT = { is_owned_by = WRF } } }
+			WRF = { transfer_state = 303 }
+		}
+		if = { limit = { country_exists = QDF 304 = { NOT = { is_owned_by = QDF } } }
+			QDF = { transfer_state = 304 }
+		}
+		if = { limit = { country_exists = RSB 306 = { NOT = { is_owned_by = RSB } } }
+			RSB = { transfer_state = 306 }
+		}
+		if = { limit = { country_exists = PGD 309 = { NOT = { is_owned_by = PGD } } }
+			PGD = { transfer_state = 309 }
+		}
+		if = { limit = { country_exists = FLA 311 = { NOT = { is_owned_by = FLA } } }
+			FLA = { transfer_state = 311 }
+		}
+		if = { limit = { country_exists = ZIN 313 = { NOT = { is_owned_by = ZIN } } }
+			ZIN = { transfer_state = 313 }
+		}
+		if = { limit = { country_exists = RSB 314 = { NOT = { is_owned_by = RSB } } }
+			RSB = { transfer_state = 314 }
+		}
+		if = { limit = { country_exists = FBO 316 = { NOT = { is_owned_by = FBO } } }
+			FBO = { transfer_state = 316 }
+		}
+		if = { limit = { country_exists = KHB 318 = { NOT = { is_owned_by = KHB } } }
+			KHB = { transfer_state = 318 }
+		}
+		if = { limit = { country_exists = AWS 321 = { NOT = { is_owned_by = AWS } } }
+			AWS = { transfer_state = 321 }
+		}
+		if = { limit = { country_exists = OMB 327 = { NOT = { is_owned_by = OMB } } }
+			OMB = { transfer_state = 327 }
+		}
+		if = { limit = { country_exists = ANS 329 = { NOT = { is_owned_by = ANS } } }
+			ANS = { transfer_state = 329 }
+		}
+		if = { limit = { country_exists = OMB 332 = { NOT = { is_owned_by = OMB } } }
+			OMB = { transfer_state = 332 }
+		}
+		if = { limit = { country_exists = AMZ 335 = { NOT = { is_owned_by = AMZ } } }
+			AMZ = { transfer_state = 335 }
+		}
+		if = { limit = { country_exists = AMZ 338 = { NOT = { is_owned_by = AMZ } } }
+			AMZ = { transfer_state = 338 }
+		}
+		if = { limit = { country_exists = AMZ 340 = { NOT = { is_owned_by = AMZ } } }
+			AMZ = { transfer_state = 340 }
+		}
+		if = { limit = { country_exists = ANS 342 = { NOT = { is_owned_by = ANS } } }
+			ANS = { transfer_state = 342 }
+		}
+		if = { limit = { country_exists = FMB 344 = { NOT = { is_owned_by = FMB } } }
+			FMB = { transfer_state = 344 }
+		}
+		if = { limit = { country_exists = MTB 347 = { NOT = { is_owned_by = MTB } } }
+			MTB = { transfer_state = 347 }
+		}
+		if = { limit = { country_exists = FLA 350 = { NOT = { is_owned_by = FLA } } }
+			FLA = { transfer_state = 350 }
+		}
+		if = { limit = { country_exists = QDF 352 = { NOT = { is_owned_by = QDF } } }
+			QDF = { transfer_state = 352 }
+		}
+		if = { limit = { country_exists = NFS 353 = { NOT = { is_owned_by = NFS } } }
+			NFS = { transfer_state = 353 }
+		}
+		if = { limit = { country_exists = MGH 354 = { NOT = { is_owned_by = MGH } } }
+			MGH = { transfer_state = 354 }
+		}
+		if = { limit = { country_exists = LSH 357 = { NOT = { is_owned_by = LSH } } }
+			LSH = { transfer_state = 357 }
+		}
+		if = { limit = { country_exists = NTC NTC = { NOT = { has_idea = AS_frozen } } }
+			NTC = { add_ideas = AS_frozen }
+		}
+		if = { limit = { country_exists = LBY LBY = { NOT = { has_idea = AS_frozen } } }
+			LBY = { add_ideas = AS_frozen }
+		}
+		if = { limit = { country_exists = MIS MIS = { NOT = { has_idea = AS_frozen } } }
+			MIS = { add_ideas = AS_frozen }
+		}
+		if = { limit = { country_exists = AWS AWS = { NOT = { has_idea = AS_frozen } } }
+			AWS = { add_ideas = AS_frozen }
+		}
+		if = { limit = { country_exists = LIM LIM = { NOT = { has_idea = AS_frozen } } }
+			LIM = { add_ideas = AS_frozen }
+		}
+		if = { limit = { country_exists = ANS ANS = { NOT = { has_idea = AS_frozen } } }
+			ANS = { add_ideas = AS_frozen }
+		}
+			every_country = { limit = { is_ai = no } news_event = { id = as_lby.55 } }
+		}
+		every_country = { limit = { is_ai = no } news_event = { id = as_lby.57 } }
+		if = { limit = { has_global_flag = as_lby_war_started NOT = { has_global_flag = as_lby_war_over } country_exists = NTC country_exists = LBY LBY = { has_war_with = NTC } }
+			if = { limit = { country_exists = SPR } SPR = { country_event = { id = as_lby.557 days = 30 } } }
+			if = { limit = { country_exists = ITA } ITA = { country_event = { id = as_lby.557 days = 30 } } }
+			if = { limit = { country_exists = POR } POR = { country_event = { id = as_lby.557 days = 30 } } }
+			if = { limit = { country_exists = GRE } GRE = { country_event = { id = as_lby.557 days = 30 } } }
+			if = { limit = { country_exists = MLT } MLT = { country_event = { id = as_lby.557 days = 30 } } }
+		}
+		}
+	}
+}

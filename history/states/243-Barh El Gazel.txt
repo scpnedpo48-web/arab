@@ -1,0 +1,18 @@
+state={
+	id=243
+	name="STATE_243"
+	manpower=49522
+	state_category=pastoral
+	history={
+		owner=CHA
+		add_core_of=CHA
+		victory_points={ 1961 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		1956 1957 1958 1959 1960 1961 1962
+	}
+	local_supplies=0.0
+}

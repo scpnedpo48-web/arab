@@ -1,0 +1,19 @@
+state={
+	id=318
+	name="STATE_318"
+	manpower=36889
+	state_category=pastoral
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=KHB
+		victory_points={ 2662 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2616 2617 2618 2619 2656 2657 2658 2659 2660 2662 2696 2697
+	}
+	local_supplies=0.0
+}

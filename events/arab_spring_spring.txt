@@ -1,0 +1,231 @@
+add_namespace = as_spring
+
+news_event = {
+	id = as_spring.1
+	title = as_spring.1.t
+	desc = as_spring.1.d
+	picture = GFX_as_spring_1
+	is_triggered_only = yes
+	option = {
+		name = as_spring.1.a
+	}
+}
+
+country_event = {
+	id = as_spring.501
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.1 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.2
+	title = as_spring.2.t
+	desc = as_spring.2.d
+	picture = GFX_as_spring_2
+	is_triggered_only = yes
+	option = {
+		name = as_spring.2.a
+	}
+}
+
+country_event = {
+	id = as_spring.502
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.2 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.3
+	title = as_spring.3.t
+	desc = as_spring.3.d
+	picture = GFX_as_spring_3
+	is_triggered_only = yes
+	option = {
+		name = as_spring.3.a
+	}
+}
+
+country_event = {
+	id = as_spring.503
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.3 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.4
+	title = as_spring.4.t
+	desc = as_spring.4.d
+	picture = GFX_as_spring_4
+	is_triggered_only = yes
+	option = {
+		name = as_spring.4.a
+	}
+}
+
+country_event = {
+	id = as_spring.504
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.4 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.5
+	title = as_spring.5.t
+	desc = as_spring.5.d
+	picture = GFX_as_spring_5
+	is_triggered_only = yes
+	option = {
+		name = as_spring.5.a
+	}
+}
+
+country_event = {
+	id = as_spring.505
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.5 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.6
+	title = as_spring.6.t
+	desc = as_spring.6.d
+	picture = GFX_as_spring_6
+	is_triggered_only = yes
+	option = {
+		name = as_spring.6.a
+	}
+}
+
+country_event = {
+	id = as_spring.506
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.6 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.7
+	title = as_spring.7.t
+	desc = as_spring.7.d
+	picture = GFX_as_spring_7
+	is_triggered_only = yes
+	option = {
+		name = as_spring.7.a
+	}
+}
+
+country_event = {
+	id = as_spring.507
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.7 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.8
+	title = as_spring.8.t
+	desc = as_spring.8.d
+	picture = GFX_as_spring_8
+	is_triggered_only = yes
+	option = {
+		name = as_spring.8.a
+	}
+}
+
+country_event = {
+	id = as_spring.508
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.8 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.9
+	title = as_spring.9.t
+	desc = as_spring.9.d
+	picture = GFX_as_spring_9
+	is_triggered_only = yes
+	option = {
+		name = as_spring.9.a
+	}
+}
+
+country_event = {
+	id = as_spring.509
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.9 } }
+		}
+	}
+}
+
+news_event = {
+	id = as_spring.10
+	title = as_spring.10.t
+	desc = as_spring.10.d
+	picture = GFX_as_spring_10
+	is_triggered_only = yes
+	option = {
+		name = as_spring.10.a
+	}
+}
+
+country_event = {
+	id = as_spring.510
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { OR = { tag = SPR AND = { tag = ITA NOT = { country_exists = SPR } } AND = { tag = POR NOT = { country_exists = SPR } NOT = { country_exists = ITA } } AND = { tag = GRE NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } } AND = { tag = MLT NOT = { country_exists = SPR } NOT = { country_exists = ITA } NOT = { country_exists = POR } NOT = { country_exists = GRE } } } }
+			every_country = { limit = { is_ai = no } news_event = { id = as_spring.10 } }
+		}
+	}
+}

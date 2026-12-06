@@ -1,0 +1,20 @@
+state={
+	id=395
+	name="STATE_395"
+	manpower=1
+	state_category=enclave
+	history={
+		owner=MLI
+		add_core_of=MLI
+		victory_points={ 2995 3 }
+		buildings={
+			infrastructure=4
+			air_base=3
+			anti_air_building=2
+		}
+	}
+	provinces={
+		2995
+	}
+	local_supplies=0.0
+}

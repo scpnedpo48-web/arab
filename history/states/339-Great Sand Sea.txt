@@ -1,0 +1,21 @@
+state={
+	id=339
+	name="STATE_339"
+	manpower=108013
+	state_category=rural
+	impassable=yes
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=NTC
+		add_core_of=HOR
+		victory_points={ 2822 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		2801 2822 2842 2843 2844 2861 2862 2880 2881 2892
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=134
+	name="STATE_134"
+	manpower=104556
+	state_category=rural
+	impassable=yes
+	history={
+		owner=MAU
+		add_core_of=MAU
+		victory_points={ 1115 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		1113 1114 1115 1116 1117 1118 1119 1120 1121
+	}
+	local_supplies=0.0
+}

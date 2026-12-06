@@ -1,0 +1,18 @@
+state={
+	id=106
+	name="STATE_106"
+	manpower=68377
+	state_category=pastoral
+	history={
+		owner=CHA
+		add_core_of=CHA
+		victory_points={ 847 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		840 841 842 843 844 845 846 847 848 849 850
+	}
+	local_supplies=0.0
+}

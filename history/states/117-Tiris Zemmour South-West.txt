@@ -1,0 +1,21 @@
+state={
+	id=117
+	name="STATE_117"
+	manpower=216484
+	state_category=rural
+	resources={
+		steel=12
+	}
+	history={
+		owner=MAU
+		add_core_of=MAU
+		victory_points={ 961 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		954 955 956 957 958 959 960 961 962 963 964
+	}
+	local_supplies=0.0
+}

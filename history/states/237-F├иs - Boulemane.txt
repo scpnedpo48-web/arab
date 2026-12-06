@@ -1,0 +1,19 @@
+state={
+	id=237
+	name="STATE_237"
+	manpower=2306298
+	state_category=city
+	history={
+		owner=MOR
+		add_core_of=MOR
+		victory_points={ 1927 10 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		1926 1927 1928 1929 1930
+	}
+	local_supplies=0.0
+}

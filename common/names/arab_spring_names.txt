@@ -1,0 +1,850 @@
+﻿MOR = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+MAU = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+ALG = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+TUN = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+LBY = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+EGY = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SUD = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+CHA = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+NGR = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+MLI = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+ETH = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+ERI = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+YEM = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+OMA = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+UAE = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+QAT = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+BAH = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+KUW = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SAU = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+IRQ = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+JOR = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SYR = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+LEB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+ISR = {
+	male = {
+		names = { David Moshe Yosef Avraham Yitzhak Daniel Eitan Uri Ariel Noam Amir Yoav Gideon Ehud Shaul }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Cohen Levi Mizrahi Peretz Biton Dahan Avraham Friedman Katz Azoulay Shapiro Ben-David Gabay Golan Barak }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+PAL = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+HAM = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+CYP = {
+	male = {
+		names = { Andreas Giorgos Nikos Kostas Christos Michalis Panayiotis Yiannis Demetris Stavros }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Georgiou Christodoulou Ioannou Constantinou Charalambous Michael Andreou Nicolaou Savva Antoniou }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+NCY = {
+	male = {
+		names = { Mehmet Mustafa Ahmet Ali Hüseyin Hasan Ibrahim Ismail Osman Yusuf Murat Emre Burak Kemal Cem }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Yilmaz Kaya Demir Sahin Çelik Yildiz Yildirim Öztürk Aydin Özdemir Arslan Dogan Kiliç Aslan Çetin }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+TUR = {
+	male = {
+		names = { Mehmet Mustafa Ahmet Ali Hüseyin Hasan Ibrahim Ismail Osman Yusuf Murat Emre Burak Kemal Cem }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Yilmaz Kaya Demir Sahin Çelik Yildiz Yildirim Öztürk Aydin Özdemir Arslan Dogan Kiliç Aslan Çetin }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+IRN = {
+	male = {
+		names = { Ali Reza Hossein Mohammad Mehdi Hassan Amir Saeed Majid Hamid Javad Ahmad Kazem Morteza Davoud }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Hosseini Mohammadi Rezaei Ahmadi Karimi Moradi Jafari Rahimi Tehrani Shirazi Esfahani Kazemi Sadeghi Bagheri Ghorbani }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+AZE = {
+	male = {
+		names = { Giorgi Levan David Aram Armen Tigran Elchin Rashad Ilgar Vugar }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Beridze Kapanadze Gelashvili Petrosyan Hovhannisyan Sargsyan Mammadov Aliyev Huseynov Hasanov }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SAH = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+KUR = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+FFL = {
+	male = {
+		names = { Jean Pierre Michel Philippe Alain Nicolas Christophe Laurent Stephane Olivier Dmitri Viktor Marek Janos Pablo }
+	}
+	female = {
+		names = { Anna Maria Elena Sarah Claire }
+	}
+	surnames = { Martin Bernard Dubois Moreau Laurent Simon Michel Lefebvre Leroy Roux Kowalski Novak Petrov Horvat Garcia }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+CJT = {
+	male = {
+		names = { James John Robert Michael William David Richard Joseph Thomas Charles Christopher Daniel Matthew Anthony Mark }
+	}
+	female = {
+		names = { Anna Maria Elena Sarah Claire }
+	}
+	surnames = { Smith Johnson Williams Brown Jones Garcia Miller Davis Rodriguez Martinez Wilson Anderson Taylor Thomas Moore }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+GRU = {
+	male = {
+		names = { Aleksandr Sergey Dmitry Andrey Aleksey Maksim Ivan Mikhail Nikolay Vladimir Pavel Yevgeny Igor Oleg Viktor }
+	}
+	female = {
+		names = { Anna Maria Elena Sarah Claire }
+	}
+	surnames = { Ivanov Smirnov Kuznetsov Popov Vasilyev Petrov Sokolov Mikhailov Novikov Fedorov Morozov Volkov Alekseyev Lebedev Semenov }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+RAP = {
+	male = {
+		names = { Aleksandr Sergey Dmitry Andrey Aleksey Maksim Ivan Mikhail Nikolay Vladimir Pavel Yevgeny Igor Oleg Viktor }
+	}
+	female = {
+		names = { Anna Maria Elena Sarah Claire }
+	}
+	surnames = { Ivanov Smirnov Kuznetsov Popov Vasilyev Petrov Sokolov Mikhailov Novikov Fedorov Morozov Volkov Alekseyev Lebedev Semenov }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+NTC = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+HOR = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SCB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+ISL = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+MIS = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+ZIN = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+TUA = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+TEB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SPR = {
+	male = {
+		names = { José Antonio Manuel Francisco Juan David Javier Carlos Miguel Rafael João Rui Nuno }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { García Fernández González Rodríguez López Martínez Sánchez Pérez Silva Santos Ferreira Costa }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+POR = {
+	male = {
+		names = { José Antonio Manuel Francisco Juan David Javier Carlos Miguel Rafael João Rui Nuno }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { García Fernández González Rodríguez López Martínez Sánchez Pérez Silva Santos Ferreira Costa }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+ITA = {
+	male = {
+		names = { Giuseppe Giovanni Antonio Mario Luigi Francesco Salvatore Paolo Marco Andrea }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Rossi Russo Ferrari Esposito Bianchi Romano Colombo Ricci Marino Greco }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+GRE = {
+	male = {
+		names = { Andreas Giorgos Nikos Kostas Christos Michalis Panayiotis Yiannis Demetris Stavros }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Georgiou Christodoulou Ioannou Constantinou Charalambous Michael Andreou Nicolaou Savva Antoniou }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+MLT = {
+	male = {
+		names = { Giuseppe Giovanni Antonio Mario Luigi Francesco Salvatore Paolo Marco Andrea }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Borg Camilleri Vella Farrugia Zammit Galea Micallef Grech Attard Spiteri }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+NGA = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SEN = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+BFA = {
+	male = {
+		names = { Mamadou Moussa Ibrahim Abdoulaye Oumar Issa Hamid Souleymane Idriss Adama Tesfaye Dawit Yonas Abdi Hassan }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Traoré Diallo Keita Touré Coulibaly Mahamat Abakar Djibrilla Tesfaye Bekele Haile Abdi Warsame Farah Osman }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+TKM = {
+	male = {
+		names = { Giorgi Levan David Aram Armen Tigran Elchin Rashad Ilgar Vugar }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Beridze Kapanadze Gelashvili Petrosyan Hovhannisyan Sargsyan Mammadov Aliyev Huseynov Hasanov }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+KRG = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+BFC = {
+	male = {
+		names = { James John David Michael Richard Andrew Nick Tim Charles Stuart Ben Simon }
+	}
+	female = {
+		names = { Anna Maria Elena Sarah Claire }
+	}
+	surnames = { Smith Jones Taylor Brown Williams Wilson Evans Thomas Johnson Roberts Walker Wright }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+FMB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+RSB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+LSH = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+LIF = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+NFS = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+AWS = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+FLA = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+OMB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+LIM = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+AMZ = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+IPL = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+QDF = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+WRF = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+MGH = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+PGD = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+KHB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+FBO = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SDB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+MTB = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+ANS = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+FSA = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SDF = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+HTS = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+AHR = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+JAI = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SIS = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+JAD = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+SNA = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}
+NDF = {
+	male = {
+		names = { Ahmed Mohammed Ali Omar Hassan Hussein Khalid Youssef Ibrahim Mahmoud Mustafa Abdullah Saeed Tariq Karim Nasser Faisal Walid Hamza Samir Adel Rashid Salim Jamal Ziad Bilal Anwar Hisham Majid Nabil }
+	}
+	female = {
+		names = { Fatima Aisha Maryam Layla Noor Huda Amira Salma Rania Yasmin Sara Zainab Hanan Dina Rana }
+	}
+	surnames = { Al-Masri Haddad Khoury Nasser Saleh Hamdan Mansour Qasim Al-Tamimi Al-Harbi Al-Shammari Darwish Haddad Karimi Rahman Al-Hashimi Bakr Farouk Ghanem Jaber Khalil Mahdi Nour Othman Qadir Rizk Sabri Taha Yasin Zaki }
+	callsigns = { Falcon Eagle Hawk Desert Storm Lion Sword Scorpion Viper Thunder }
+}

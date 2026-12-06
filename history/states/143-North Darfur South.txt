@@ -1,0 +1,18 @@
+state={
+	id=143
+	name="STATE_143"
+	manpower=1915215
+	state_category=city
+	history={
+		owner=SUD
+		add_core_of=SUD
+		victory_points={ 1179 4 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		1169 1170 1171 1172 1173 1174 1175 1176 1177 1178 1179
+	}
+	local_supplies=0.0
+}

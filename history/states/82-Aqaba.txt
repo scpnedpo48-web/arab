@@ -1,0 +1,18 @@
+state={
+	id=82
+	name="STATE_82"
+	manpower=1425919
+	state_category=city
+	history={
+		owner=JOR
+		add_core_of=JOR
+		victory_points={ 657 2 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		653 654 655 656 657 658
+	}
+	local_supplies=0.0
+}

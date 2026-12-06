@@ -1,0 +1,50 @@
+﻿capital = 54
+oob = "IRQ_2010"
+set_research_slots = 3
+set_stability = 0.3
+set_war_support = 0.3
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	infantry_weapons2 = 1
+	improved_infantry_weapons = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	interwar_antiair = 1
+	basic_machine_tools = 1
+	improved_machine_tools = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	construction1 = 1
+	construction2 = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	early_fighter = 1
+	basic_train = 1
+}
+recruit_character = IRQ_nouri_al_maliki
+set_politics = {
+	ruling_party = conservatism
+	last_election = "2010.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	conservatism = 35
+	social_liberalism = 25
+	nationalism = 15
+	national_socialism = 10
+	jihadism = 10
+	social_democracy = 5
+}
+set_convoys = 5
+set_autonomy = {
+	target = KRG
+	autonomous_state = autonomy_autonomous_region
+}

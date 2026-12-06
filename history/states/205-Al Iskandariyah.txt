@@ -1,0 +1,20 @@
+state={
+	id=205
+	name="STATE_205"
+	manpower=6922540
+	state_category=metropolis
+	history={
+		owner=EGY
+		add_core_of=EGY
+		victory_points={ 1652 15 }
+		buildings={
+			infrastructure=4
+			industrial_complex=2
+			dockyard=1
+		}
+	}
+	provinces={
+		1652
+	}
+	local_supplies=0.0
+}

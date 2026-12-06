@@ -1,0 +1,21 @@
+state={
+	id=14
+	name="STATE_14"
+	manpower=351940
+	state_category=town
+	resources={
+		oil=3
+	}
+	history={
+		owner=TUN
+		add_core_of=TUN
+		victory_points={ 92 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		90 91 92 93
+	}
+	local_supplies=0.0
+}

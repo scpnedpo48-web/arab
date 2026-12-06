@@ -1,0 +1,18 @@
+state={
+	id=301
+	name="STATE_301"
+	manpower=1000
+	state_category=enclave
+	history={
+		owner=LBY
+		add_core_of=LBY
+		victory_points={ 1221 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1221 1246 1247 1249 1250 1253
+	}
+	local_supplies=0.0
+}

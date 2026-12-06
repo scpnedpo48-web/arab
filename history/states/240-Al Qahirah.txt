@@ -1,0 +1,21 @@
+state={
+	id=240
+	name="STATE_240"
+	manpower=19031335
+	state_category=megalopolis
+	history={
+		owner=EGY
+		add_core_of=EGY
+		victory_points={ 1935 35 }
+		buildings={
+			infrastructure=4
+			industrial_complex=9
+			arms_factory=2
+			air_base=3
+		}
+	}
+	provinces={
+		1935 1936
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,45 @@
+﻿capital = 76
+oob = "JOR_2010"
+set_research_slots = 3
+set_stability = 0.55
+set_war_support = 0.3
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	infantry_weapons2 = 1
+	improved_infantry_weapons = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	interwar_antiair = 1
+	basic_machine_tools = 1
+	improved_machine_tools = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	construction1 = 1
+	construction2 = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	early_fighter = 1
+	basic_train = 1
+}
+recruit_character = JOR_abdullah_ii
+set_politics = {
+	ruling_party = despotism
+	last_election = "2010.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	despotism = 60
+	conservatism = 25
+	social_liberalism = 7
+	nationalism = 5
+	jihadism = 3
+}
+set_convoys = 5

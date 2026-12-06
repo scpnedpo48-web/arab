@@ -1,0 +1,18 @@
+state={
+	id=65
+	name="STATE_65"
+	manpower=1653416
+	state_category=city
+	history={
+		owner=NGR
+		add_core_of=NGR
+		victory_points={ 516 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		506 507 508 509 510 511 512 513 514 515 516 517 518 519 520
+	}
+	local_supplies=0.0
+}

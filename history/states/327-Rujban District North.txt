@@ -1,0 +1,19 @@
+state={
+	id=327
+	name="STATE_327"
+	manpower=8328
+	state_category=wasteland
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=OMB
+		victory_points={ 1215 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1215 1217 1218 1219 1220
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=203
+	name="STATE_203"
+	manpower=1202854
+	state_category=city
+	history={
+		owner=IRN
+		add_core_of=IRN
+		victory_points={ 1623 2 }
+		buildings={
+			infrastructure=3
+			dockyard=1
+		}
+	}
+	provinces={
+		1621 1622 1623 1624 1625 1626 1627
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=236
+	name="STATE_236"
+	manpower=832283
+	state_category=large_town
+	history={
+		owner=SAU
+		add_core_of=SAU
+		victory_points={ 1925 4 }
+		buildings={
+			infrastructure=3
+			arms_factory=1
+		}
+	}
+	provinces={
+		1916 1917 1918 1919 1920 1921 1922 1923 1924 1925
+	}
+	local_supplies=0.0
+}

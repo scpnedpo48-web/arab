@@ -1,0 +1,19 @@
+state={
+	id=149
+	name="STATE_149"
+	manpower=3919634
+	state_category=large_city
+	history={
+		owner=EGY
+		add_core_of=EGY
+		victory_points={ 1226 1 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		1222 1223 1224 1225 1226 1227 1228 1229 1230 1231 1232
+	}
+	local_supplies=0.0
+}

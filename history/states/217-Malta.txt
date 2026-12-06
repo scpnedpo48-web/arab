@@ -1,0 +1,19 @@
+state={
+	id=217
+	name="STATE_217"
+	manpower=370102
+	state_category=town
+	history={
+		owner=MLT
+		add_core_of=MLT
+		victory_points={ 1766 25 }
+		buildings={
+			infrastructure=5
+			air_base=3
+		}
+	}
+	provinces={
+		1766
+	}
+	local_supplies=0.0
+}

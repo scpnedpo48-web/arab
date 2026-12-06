@@ -1,0 +1,1483 @@
+characters = {
+	MOR_mohammed_vi = {
+		name = MOR_mohammed_vi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/MOR_mohammed_vi.tga"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	MAU_mohamed_ould_abdel_aziz = {
+		name = MAU_mohamed_ould_abdel_aziz
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/MAU_mohamed_ould_abdel_aziz.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	ALG_abdelaziz_bouteflika = {
+		name = ALG_abdelaziz_bouteflika
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/ALG_abdelaziz_bouteflika.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	TUN_zine_el_abidine_ben_ali = {
+		name = TUN_zine_el_abidine_ben_ali
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/TUN_zine_el_abidine_ben_ali.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	LBY_muammar_gaddafi = {
+		name = LBY_muammar_gaddafi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/LBY_muammar_gaddafi.tga"
+			}
+		}
+		country_leader = {
+			ideology = totalitarian_regime
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	EGY_hosni_mubarak = {
+		name = EGY_hosni_mubarak
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/EGY_hosni_mubarak.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SUD_omar_al_bashir = {
+		name = SUD_omar_al_bashir
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SUD_omar_al_bashir.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	CHA_idriss_deby = {
+		name = CHA_idriss_deby
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/CHA_idriss_deby.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NGR_salou_djibo = {
+		name = NGR_salou_djibo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NGR_salou_djibo.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	MLI_amadou_toumani_toure = {
+		name = MLI_amadou_toumani_toure
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/MLI_amadou_toumani_toure.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	ETH_meles_zenawi = {
+		name = ETH_meles_zenawi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/ETH_meles_zenawi.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	ERI_isaias_afwerki = {
+		name = ERI_isaias_afwerki
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/ERI_isaias_afwerki.tga"
+			}
+		}
+		country_leader = {
+			ideology = totalitarian_regime
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	YEM_ali_abdullah_saleh = {
+		name = YEM_ali_abdullah_saleh
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/YEM_ali_abdullah_saleh.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	OMA_qaboos_bin_said = {
+		name = OMA_qaboos_bin_said
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/OMA_qaboos_bin_said.tga"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	UAE_khalifa_bin_zayed_al_nahyan = {
+		name = UAE_khalifa_bin_zayed_al_nahyan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/UAE_khalifa_bin_zayed_al_nahyan.tga"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	QAT_hamad_bin_khalifa_al_thani = {
+		name = QAT_hamad_bin_khalifa_al_thani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/QAT_hamad_bin_khalifa_al_thani.tga"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BAH_hamad_bin_isa_al_khalifa = {
+		name = BAH_hamad_bin_isa_al_khalifa
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BAH_hamad_bin_isa_al_khalifa.tga"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	KUW_sabah_al_ahmad_al_jaber_al_sabah = {
+		name = KUW_sabah_al_ahmad_al_jaber_al_sabah
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/KUW_sabah_al_ahmad_al_jaber_al_sabah.tga"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SAU_abdullah_bin_abdulaziz = {
+		name = SAU_abdullah_bin_abdulaziz
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SAU_abdullah_bin_abdulaziz.tga"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	IRQ_nouri_al_maliki = {
+		name = IRQ_nouri_al_maliki
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/IRQ_nouri_al_maliki.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamic_democracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	JOR_abdullah_ii = {
+		name = JOR_abdullah_ii
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/JOR_abdullah_ii.tga"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SYR_bashar_al_assad = {
+		name = SYR_bashar_al_assad
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SYR_bashar_al_assad.tga"
+			}
+		}
+		country_leader = {
+			ideology = baathism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	LEB_michel_suleiman = {
+		name = LEB_michel_suleiman
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/LEB_michel_suleiman.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	ISR_benjamin_netanyahu = {
+		name = ISR_benjamin_netanyahu
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/ISR_benjamin_netanyahu.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	PAL_mahmoud_abbas = {
+		name = PAL_mahmoud_abbas
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/PAL_mahmoud_abbas.tga"
+			}
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	HAM_ismail_haniyeh = {
+		name = HAM_ismail_haniyeh
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/HAM_ismail_haniyeh.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamist_insurgency
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	CYP_demetris_christofias = {
+		name = CYP_demetris_christofias
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/CYP_demetris_christofias.tga"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NCY_dervis_eroglu = {
+		name = NCY_dervis_eroglu
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NCY_dervis_eroglu.tga"
+			}
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	TUR_recep_tayyip_erdogan = {
+		name = TUR_recep_tayyip_erdogan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/TUR_recep_tayyip_erdogan.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamic_democracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	IRN_ali_khamenei = {
+		name = IRN_ali_khamenei
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/IRN_ali_khamenei.tga"
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	AZE_ilham_aliyev = {
+		name = AZE_ilham_aliyev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/AZE_ilham_aliyev.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SAH_mohamed_abdelaziz = {
+		name = SAH_mohamed_abdelaziz
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SAH_mohamed_abdelaziz.tga"
+			}
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	KUR_masoud_barzani = {
+		name = KUR_masoud_barzani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/KUR_masoud_barzani.tga"
+			}
+		}
+		country_leader = {
+			ideology = ethnic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FFL_alain_bouquin = {
+		name = FFL_alain_bouquin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FFL_alain_bouquin.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	CJT_james_mattis = {
+		name = CJT_james_mattis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/CJT_james_mattis.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	GRU_aleksandr_shlyakhturov = {
+		name = GRU_aleksandr_shlyakhturov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/GRU_aleksandr_shlyakhturov.tga"
+			}
+		}
+		country_leader = {
+			ideology = special_forces_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	RAP_vladimir_vysotsky = {
+		name = RAP_vladimir_vysotsky
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/RAP_vladimir_vysotsky.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NTC_mustafa_abdul_jalil = {
+		name = NTC_mustafa_abdul_jalil
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NTC_mustafa_abdul_jalil.tga"
+			}
+		}
+		country_leader = {
+			ideology = social_liberal
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	HOR_khalifa_haftar = {
+		name = HOR_khalifa_haftar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/HOR_khalifa_haftar.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SCB_wissam_bin_hamid = {
+		name = SCB_wissam_bin_hamid
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SCB_wissam_bin_hamid.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamist_insurgency
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	ISL_abu_nabil_al_anbari = {
+		name = ISL_abu_nabil_al_anbari
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/ISL_abu_nabil_al_anbari.tga"
+			}
+		}
+		country_leader = {
+			ideology = salafi_jihadism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	MIS_salah_badi = {
+		name = MIS_salah_badi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/MIS_salah_badi.tga"
+			}
+		}
+		country_leader = {
+			ideology = warlordism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	ZIN_osama_al_juwaili = {
+		name = ZIN_osama_al_juwaili
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/ZIN_osama_al_juwaili.tga"
+			}
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	TUA_ali_kanna = {
+		name = TUA_ali_kanna
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/TUA_ali_kanna.tga"
+			}
+		}
+		country_leader = {
+			ideology = ethnic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	TEB_issa_abdel_majid_mansour = {
+		name = TEB_issa_abdel_majid_mansour
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/TEB_issa_abdel_majid_mansour.tga"
+			}
+		}
+		country_leader = {
+			ideology = ethnic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SPR_jose_luis_rodriguez_zapatero = {
+		name = SPR_jose_luis_rodriguez_zapatero
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SPR_jose_luis_rodriguez_zapatero.tga"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	POR_jose_socrates = {
+		name = POR_jose_socrates
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/POR_jose_socrates.tga"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	ITA_silvio_berlusconi = {
+		name = ITA_silvio_berlusconi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/ITA_silvio_berlusconi.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	GRE_george_papandreou = {
+		name = GRE_george_papandreou
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/GRE_george_papandreou.tga"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	MLT_lawrence_gonzi = {
+		name = MLT_lawrence_gonzi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/MLT_lawrence_gonzi.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NGA_goodluck_jonathan = {
+		name = NGA_goodluck_jonathan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NGA_goodluck_jonathan.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SEN_abdoulaye_wade = {
+		name = SEN_abdoulaye_wade
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SEN_abdoulaye_wade.tga"
+			}
+		}
+		country_leader = {
+			ideology = classical_liberal
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFA_blaise_compaore = {
+		name = BFA_blaise_compaore
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFA_blaise_compaore.tga"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	TKM_gurbanguly_berdimuhamedow = {
+		name = TKM_gurbanguly_berdimuhamedow
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/TKM_gurbanguly_berdimuhamedow.tga"
+			}
+		}
+		country_leader = {
+			ideology = totalitarian_regime
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	KRG_masoud_barzani = {
+		name = KRG_masoud_barzani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/KRG_masoud_barzani.tga"
+			}
+		}
+		country_leader = {
+			ideology = ethnic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFC_stuart_peach = {
+		name = BFC_stuart_peach
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFC_stuart_peach.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FMB_fawzi_bukatif = {
+		name = FMB_fawzi_bukatif
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FMB_fawzi_bukatif.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamic_democracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	RSB_ismail_al_sallabi = {
+		name = RSB_ismail_al_sallabi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/RSB_ismail_al_sallabi.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamist_insurgency
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	LSH_wissam_bin_hamid = {
+		name = LSH_wissam_bin_hamid
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/LSH_wissam_bin_hamid.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamic_democracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	LIF_abdelhakim_al_hasidi = {
+		name = LIF_abdelhakim_al_hasidi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/LIF_abdelhakim_al_hasidi.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamist_insurgency
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NFS_mohammed_magariaf = {
+		name = NFS_mohammed_magariaf
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NFS_mohammed_magariaf.tga"
+			}
+		}
+		country_leader = {
+			ideology = social_liberal
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	AWS_ahmed_al_utaybi = {
+		name = AWS_ahmed_al_utaybi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/AWS_ahmed_al_utaybi.tga"
+			}
+		}
+		country_leader = {
+			ideology = traditionalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FLA_saqr_geroushi = {
+		name = FLA_saqr_geroushi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FLA_saqr_geroushi.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	OMB_abdelmonem_mukhtar = {
+		name = OMB_abdelmonem_mukhtar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/OMB_abdelmonem_mukhtar.tga"
+			}
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	LIM_abdelhakim_belhaj = {
+		name = LIM_abdelhakim_belhaj
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/LIM_abdelhakim_belhaj.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamic_democracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	AMZ_fathi_ben_khalifa = {
+		name = AMZ_fathi_ben_khalifa
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/AMZ_fathi_ben_khalifa.tga"
+			}
+		}
+		country_leader = {
+			ideology = ethnic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	IPL_mohamed_ag_najem = {
+		name = IPL_mohamed_ag_najem
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/IPL_mohamed_ag_najem.tga"
+			}
+		}
+		country_leader = {
+			ideology = pmc_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	QDF_sayyid_gaddaf_al_dam = {
+		name = QDF_sayyid_gaddaf_al_dam
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/QDF_sayyid_gaddaf_al_dam.tga"
+			}
+		}
+		country_leader = {
+			ideology = totalitarian_regime
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	WRF_moussa_ibrahim = {
+		name = WRF_moussa_ibrahim
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/WRF_moussa_ibrahim.tga"
+			}
+		}
+		country_leader = {
+			ideology = traditionalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	MGH_abdullah_senussi = {
+		name = MGH_abdullah_senussi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/MGH_abdullah_senussi.tga"
+			}
+		}
+		country_leader = {
+			ideology = totalitarian_regime
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	PGD_mansour_dhao = {
+		name = PGD_mansour_dhao
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/PGD_mansour_dhao.tga"
+			}
+		}
+		country_leader = {
+			ideology = revolutionary_socialism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	KHB_khamis_gaddafi = {
+		name = KHB_khamis_gaddafi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/KHB_khamis_gaddafi.tga"
+			}
+		}
+		country_leader = {
+			ideology = special_forces_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FBO_mousa_awami = {
+		name = FBO_mousa_awami
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FBO_mousa_awami.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SDB_saadi_gaddafi = {
+		name = SDB_saadi_gaddafi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SDB_saadi_gaddafi.tga"
+			}
+		}
+		country_leader = {
+			ideology = special_forces_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	MTB_mutassim_gaddafi = {
+		name = MTB_mutassim_gaddafi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/MTB_mutassim_gaddafi.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	ANS_muhammad_al_zahawi = {
+		name = ANS_muhammad_al_zahawi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/ANS_muhammad_al_zahawi.tga"
+			}
+		}
+		country_leader = {
+			ideology = salafi_jihadism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FSA_riad_al_asaad = {
+		name = FSA_riad_al_asaad
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FSA_riad_al_asaad.tga"
+			}
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SDF_mazloum_abdi = {
+		name = SDF_mazloum_abdi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SDF_mazloum_abdi.tga"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	HTS_abu_mohammad_al_julani = {
+		name = HTS_abu_mohammad_al_julani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/HTS_abu_mohammad_al_julani.tga"
+			}
+		}
+		country_leader = {
+			ideology = salafi_jihadism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	AHR_hassan_aboud = {
+		name = AHR_hassan_aboud
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/AHR_hassan_aboud.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamist_insurgency
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	JAI_zahran_alloush = {
+		name = JAI_zahran_alloush
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/JAI_zahran_alloush.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamist_insurgency
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SIS_abu_bakr_al_baghdadi = {
+		name = SIS_abu_bakr_al_baghdadi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SIS_abu_bakr_al_baghdadi.tga"
+			}
+		}
+		country_leader = {
+			ideology = salafi_jihadism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	JAD_abu_khalid_al_suri = {
+		name = JAD_abu_khalid_al_suri
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/JAD_abu_khalid_al_suri.tga"
+			}
+		}
+		country_leader = {
+			ideology = salafi_jihadism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	SNA_sna_high_command = {
+		name = SNA_sna_high_command
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/SNA_sna_high_command.tga"
+			}
+		}
+		country_leader = {
+			ideology = pmc_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NDF_ndf_high_command = {
+		name = NDF_ndf_high_command
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NDF_ndf_high_command.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	GRU_igor_sergun = {
+		name = GRU_igor_sergun
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/GRU_igor_sergun.tga"
+			}
+		}
+		country_leader = {
+			ideology = special_forces_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	GRU_igor_korobov = {
+		name = GRU_igor_korobov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/GRU_igor_korobov.tga"
+			}
+		}
+		country_leader = {
+			ideology = special_forces_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	GRU_igor_kostyukov = {
+		name = GRU_igor_kostyukov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/GRU_igor_kostyukov.tga"
+			}
+		}
+		country_leader = {
+			ideology = special_forces_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FFL_jean_maurin = {
+		name = FFL_jean_maurin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FFL_jean_maurin.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FFL_denis_mistral = {
+		name = FFL_denis_mistral
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FFL_denis_mistral.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FFL_alain_lardet = {
+		name = FFL_alain_lardet
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FFL_alain_lardet.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FFL_cyrille_youchtchenko = {
+		name = FFL_cyrille_youchtchenko
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FFL_cyrille_youchtchenko.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FFL_christophe_de_la_chapelle = {
+		name = FFL_christophe_de_la_chapelle
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FFL_christophe_de_la_chapelle.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFC_david_capewell = {
+		name = BFC_david_capewell
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFC_david_capewell.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFC_john_lorimer = {
+		name = BFC_john_lorimer
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFC_john_lorimer.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFC_tim_fraser = {
+		name = BFC_tim_fraser
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFC_tim_fraser.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFC_ben_key = {
+		name = BFC_ben_key
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFC_ben_key.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFC_charles_stickland = {
+		name = BFC_charles_stickland
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFC_charles_stickland.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFC_nick_perry = {
+		name = BFC_nick_perry
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFC_nick_perry.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	BFC_allan_marshall = {
+		name = BFC_allan_marshall
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/BFC_allan_marshall.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	KRG_nechirvan_barzani = {
+		name = KRG_nechirvan_barzani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/KRG_nechirvan_barzani.tga"
+			}
+		}
+		country_leader = {
+			ideology = ethnic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	CJT_lloyd_austin = {
+		name = CJT_lloyd_austin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/CJT_lloyd_austin.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	FFL_christophe_de_saint_chamas = {
+		name = FFL_christophe_de_saint_chamas
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/FFL_christophe_de_saint_chamas.tga"
+			}
+		}
+		country_leader = {
+			ideology = expeditionary_command
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NTC_mohammed_magariaf = {
+		name = NTC_mohammed_magariaf
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NTC_mohammed_magariaf.tga"
+			}
+		}
+		country_leader = {
+			ideology = social_liberal
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NTC_nouri_abusahmain = {
+		name = NTC_nouri_abusahmain
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NTC_nouri_abusahmain.tga"
+			}
+		}
+		country_leader = {
+			ideology = islamic_democracy
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NTC_fayez_al_sarraj = {
+		name = NTC_fayez_al_sarraj
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NTC_fayez_al_sarraj.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NTC_abdul_hamid_dbeibah = {
+		name = NTC_abdul_hamid_dbeibah
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NTC_abdul_hamid_dbeibah.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NTC_abdul_fatah_younis = {
+		name = NTC_abdul_fatah_younis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NTC_abdul_fatah_younis.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	NTC_suleiman_mahmoud = {
+		name = NTC_suleiman_mahmoud
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/NTC_suleiman_mahmoud.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_junta
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	OMB_abduljawad_al_bedin = {
+		name = OMB_abduljawad_al_bedin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AS/OMB_abduljawad_al_bedin.tga"
+			}
+		}
+		country_leader = {
+			ideology = civic_nationalism
+			expire = "2060.1.1"
+			id = -1
+		}
+	}
+	GRU_dmitry_utkin = {
+		name = GRU_dmitry_utkin
+		portraits = {
+			army = {
+				large = "gfx/leaders/AS/GRU_dmitry_utkin.tga"
+				small = "gfx/leaders/AS/GRU_dmitry_utkin.tga"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	GRU_andrei_troshev = {
+		name = GRU_andrei_troshev
+		portraits = {
+			army = {
+				large = "gfx/leaders/AS/GRU_andrei_troshev.tga"
+				small = "gfx/leaders/AS/GRU_andrei_troshev.tga"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	GRU_yunus_bek_yevkurov = {
+		name = GRU_yunus_bek_yevkurov
+		portraits = {
+			army = {
+				large = "gfx/leaders/AS/GRU_yunus_bek_yevkurov.tga"
+				small = "gfx/leaders/AS/GRU_yunus_bek_yevkurov.tga"
+			}
+		}
+		field_marshal = {
+			traits = { }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+}

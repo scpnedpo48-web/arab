@@ -1,0 +1,18 @@
+state={
+	id=30
+	name="STATE_30"
+	manpower=69478
+	state_category=pastoral
+	history={
+		owner=CHA
+		add_core_of=CHA
+		victory_points={ 232 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		230 231 232
+	}
+	local_supplies=0.0
+}

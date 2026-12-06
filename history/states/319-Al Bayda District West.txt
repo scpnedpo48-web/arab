@@ -1,0 +1,20 @@
+state={
+	id=319
+	name="STATE_319"
+	manpower=130204
+	state_category=small_island
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=NTC
+		add_core_of=HOR
+		victory_points={ 818 4 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		817 818 819 2395 2397 2399
+	}
+	local_supplies=0.0
+}

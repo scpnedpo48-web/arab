@@ -1,0 +1,18 @@
+state={
+	id=101
+	name="STATE_101"
+	manpower=122987
+	state_category=rural
+	history={
+		owner=CHA
+		add_core_of=CHA
+		victory_points={ 798 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		792 793 794 795 796 797 798 799 800 801 802 803 804 805
+	}
+	local_supplies=0.0
+}

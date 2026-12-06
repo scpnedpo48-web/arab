@@ -1,0 +1,20 @@
+state={
+	id=53
+	name="STATE_53"
+	manpower=2002032
+	state_category=city
+	history={
+		owner=IRN
+		add_core_of=IRN
+		add_core_of=KUR
+		victory_points={ 417 6 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		416 417 418 419 420 421 422 423
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,21 @@
+state={
+	id=156
+	name="STATE_156"
+	manpower=5446204
+	state_category=metropolis
+	history={
+		owner=EGY
+		add_core_of=EGY
+		victory_points={ 1302 4 }
+		victory_points={ 1301 4 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+			arms_factory=1
+		}
+	}
+	provinces={
+		1301 1302 1303 1304 1305 1306 1307 1308 1309 1310 1311 1312 1313 1314 1315
+	}
+	local_supplies=0.0
+}

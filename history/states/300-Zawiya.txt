@@ -1,0 +1,19 @@
+state={
+	id=300
+	name="STATE_300"
+	manpower=95187
+	state_category=small_island
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=FMB
+		victory_points={ 760 4 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		760 761 762 763 1254 1260
+	}
+	local_supplies=0.0
+}

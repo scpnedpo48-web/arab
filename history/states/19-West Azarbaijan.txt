@@ -1,0 +1,22 @@
+state={
+	id=19
+	name="STATE_19"
+	manpower=2629194
+	state_category=large_city
+	history={
+		owner=IRN
+		add_core_of=IRN
+		add_core_of=KUR
+		victory_points={ 119 6 }
+		victory_points={ 113 4 }
+		victory_points={ 115 2 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		113 114 115 116 117 118 119 120 121
+	}
+	local_supplies=0.0
+}

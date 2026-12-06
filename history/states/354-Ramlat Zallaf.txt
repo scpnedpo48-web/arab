@@ -1,0 +1,19 @@
+state={
+	id=354
+	name="STATE_354"
+	manpower=27867
+	state_category=pastoral
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=MGH
+		victory_points={ 2773 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2745 2770 2771 2772 2773 2789 2790 2791 2813
+	}
+	local_supplies=0.0
+}

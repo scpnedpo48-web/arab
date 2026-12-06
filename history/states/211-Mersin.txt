@@ -1,0 +1,20 @@
+state={
+	id=211
+	name="STATE_211"
+	manpower=2553266
+	state_category=large_city
+	history={
+		owner=TUR
+		add_core_of=TUR
+		victory_points={ 1685 6 }
+		victory_points={ 1691 6 }
+		buildings={
+			infrastructure=5
+			industrial_complex=2
+		}
+	}
+	provinces={
+		1685 1686 1687 1688 1689 1690 1691 1692
+	}
+	local_supplies=0.0
+}

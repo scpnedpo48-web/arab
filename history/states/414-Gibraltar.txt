@@ -1,0 +1,23 @@
+state={
+	id=414
+	name="STATE_414"
+	manpower=600
+	state_category=small_island
+	history={
+		owner=BFC
+		add_core_of=SPR
+		victory_points={ 3014 3 }
+		buildings={
+			infrastructure=4
+			air_base=2
+			3014={
+				naval_base=3
+			}
+			anti_air_building=2
+		}
+	}
+	provinces={
+		3014
+	}
+	local_supplies=0.0
+}

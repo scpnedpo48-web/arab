@@ -1,0 +1,22 @@
+state={
+	id=85
+	name="STATE_85"
+	manpower=4467308
+	state_category=large_city
+	resources={
+		oil=10
+	}
+	history={
+		owner=IRQ
+		add_core_of=IRQ
+		victory_points={ 672 10 }
+		buildings={
+			infrastructure=3
+			industrial_complex=1
+		}
+	}
+	provinces={
+		670 671 672 673 674 675 676 677 678 679 680 681
+	}
+	local_supplies=0.0
+}

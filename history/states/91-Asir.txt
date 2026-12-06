@@ -1,0 +1,19 @@
+state={
+	id=91
+	name="STATE_91"
+	manpower=1275080
+	state_category=city
+	history={
+		owner=SAU
+		add_core_of=SAU
+		victory_points={ 719 4 }
+		buildings={
+			infrastructure=3
+			industrial_complex=1
+		}
+	}
+	provinces={
+		718 719 720 721 722 723 724 725 726
+	}
+	local_supplies=0.0
+}

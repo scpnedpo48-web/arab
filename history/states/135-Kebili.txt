@@ -1,0 +1,18 @@
+state={
+	id=135
+	name="STATE_135"
+	manpower=227168
+	state_category=rural
+	history={
+		owner=TUN
+		add_core_of=TUN
+		victory_points={ 1123 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1122 1123 1124
+	}
+	local_supplies=0.0
+}

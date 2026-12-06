@@ -1,0 +1,21 @@
+state={
+	id=137
+	name="STATE_137"
+	manpower=406501
+	state_category=town
+	resources={
+		steel=4
+	}
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 1132 2 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1131 1132
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=75
+	name="STATE_75"
+	manpower=150000
+	state_category=rural
+	history={
+		owner=TKM
+		add_core_of=TKM
+		victory_points={ 596 1 }
+		buildings={
+			infrastructure=3
+			air_base=3
+		}
+	}
+	provinces={
+		596
+	}
+	local_supplies=0.0
+}

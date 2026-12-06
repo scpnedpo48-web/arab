@@ -1,0 +1,19 @@
+state={
+	id=179
+	name="STATE_179"
+	manpower=17911
+	state_category=pastoral
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=ISL
+		victory_points={ 2611 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		2611 2612 2613 2614 2615 2653 2654 2655 2694 2695
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,26 @@
+state={
+	id=27
+	name="STATE_27"
+	manpower=4428690
+	state_category=large_city
+	resources={
+		oil=80
+	}
+	history={
+		owner=SAU
+		add_core_of=SAU
+		victory_points={ 210 15 }
+		victory_points={ 204 6 }
+		buildings={
+			infrastructure=4
+			industrial_complex=4
+			arms_factory=1
+			dockyard=1
+			fuel_silo=1
+		}
+	}
+	provinces={
+		188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210
+	}
+	local_supplies=0.0
+}

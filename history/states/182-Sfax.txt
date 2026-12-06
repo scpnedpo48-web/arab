@@ -1,0 +1,20 @@
+state={
+	id=182
+	name="STATE_182"
+	manpower=2213684
+	state_category=city
+	history={
+		owner=TUN
+		add_core_of=TUN
+		victory_points={ 1459 4 }
+		victory_points={ 1462 4 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		1458 1459 1460 1461 1462 1463 1464
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,19 @@
+state={
+	id=314
+	name="STATE_314"
+	manpower=99315
+	state_category=rural
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=RSB
+		victory_points={ 2090 4 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		778 2084 2085 2086 2087 2088 2089 2090 2091 2092
+	}
+	local_supplies=0.0
+}

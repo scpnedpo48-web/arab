@@ -1,0 +1,18 @@
+state={
+	id=17
+	name="STATE_17"
+	manpower=308014
+	state_category=town
+	history={
+		owner=ERI
+		add_core_of=ERI
+		victory_points={ 100 2 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		100 101
+	}
+	local_supplies=0.0
+}

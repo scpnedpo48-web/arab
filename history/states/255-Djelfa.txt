@@ -1,0 +1,22 @@
+state={
+	id=255
+	name="STATE_255"
+	manpower=438266
+	state_category=town
+	resources={
+		oil=15
+	}
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 2020 2 }
+		buildings={
+			infrastructure=3
+			fuel_silo=1
+		}
+	}
+	provinces={
+		2017 2018 2019 2020
+	}
+	local_supplies=0.0
+}

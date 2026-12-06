@@ -1,0 +1,19 @@
+state={
+	id=10
+	name="STATE_10"
+	manpower=575800
+	state_category=town
+	history={
+		owner=SYR
+		add_core_of=SYR
+		add_core_of=SIS
+		victory_points={ 3022 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		45 46 48 3019 3020 3021 3022 3023 3024 3026 3027
+	}
+	local_supplies=0.0
+}

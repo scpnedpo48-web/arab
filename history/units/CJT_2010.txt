@@ -1,0 +1,78 @@
+division_template = {
+	name = "Brigade Combat Team"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "Security Forces Battalion"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "1st Cavalry Division (Advise and Assist)"
+		location = 2974
+		division_template = "Brigade Combat Team"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2nd BCT, 1st Armored Division"
+		location = 2975
+		division_template = "Brigade Combat Team"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "1st BCT, 3rd Infantry Division"
+		location = 2976
+		division_template = "Brigade Combat Team"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "Third Army Task Force"
+		location = 2973
+		division_template = "Brigade Combat Team"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "39th Security Forces Squadron"
+		location = 2970
+		division_template = "Security Forces Battalion"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "379th Expeditionary Security Forces"
+		location = 2971
+		division_template = "Security Forces Battalion"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "NAVCENT Security Force"
+		location = 2972
+		division_template = "Security Forces Battalion"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+}
+instant_effect = {
+	add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 producer = CJT }
+	add_equipment_to_stockpile = { type = support_equipment_1 amount = 200 producer = CJT }
+	add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 300 producer = CJT }
+}

@@ -1,0 +1,18 @@
+state={
+	id=260
+	name="STATE_260"
+	manpower=505144
+	state_category=town
+	history={
+		owner=TUR
+		add_core_of=TUR
+		victory_points={ 2052 1 }
+		buildings={
+			infrastructure=4
+		}
+	}
+	provinces={
+		2049 2050 2051 2052 2053 2054
+	}
+	local_supplies=0.0
+}

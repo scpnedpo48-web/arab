@@ -1,0 +1,116 @@
+focus_tree = {
+	id = arab_spring_generic
+	country = {
+		factor = 1
+	}
+	default = yes
+	reset_on_civilwar = no
+	initial_show_position = { x = 0 y = 0 }
+	continuous_focus_position = { x = 50 y = 1200 }
+	focus = {
+		id = AS_economic_reform
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 0
+		cost = 10
+		completion_reward = {
+			add_political_power = 50
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = AS_infrastructure
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = { focus = AS_economic_reform }
+		completion_reward = {
+			capital_scope = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = AS_oil_wealth
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 1
+		y = 1
+		cost = 10
+		prerequisite = { focus = AS_economic_reform }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = AS_army_reform
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 4
+		y = 0
+		cost = 10
+		completion_reward = {
+			army_experience = 25
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2000 }
+		}
+	}
+	focus = {
+		id = AS_security_services
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 4
+		y = 1
+		cost = 10
+		prerequisite = { focus = AS_army_reform }
+		completion_reward = {
+			add_stability = 0.1
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = AS_military_industry
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 5
+		y = 1
+		cost = 10
+		prerequisite = { focus = AS_army_reform }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = AS_national_dialogue
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 8
+		y = 0
+		cost = 10
+		completion_reward = {
+			add_stability = 0.1
+			add_popularity = { ideology = social_liberalism popularity = 0.1 }
+		}
+	}
+	focus = {
+		id = AS_crackdown
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 9
+		y = 1
+		cost = 10
+		prerequisite = { focus = AS_national_dialogue }
+		mutually_exclusive = { focus = AS_free_elections }
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.1
+			add_popularity = { ideology = social_liberalism popularity = -0.1 }
+		}
+	}
+	focus = {
+		id = AS_free_elections
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 7
+		y = 1
+		cost = 10
+		prerequisite = { focus = AS_national_dialogue }
+		mutually_exclusive = { focus = AS_crackdown }
+		completion_reward = {
+			add_popularity = { ideology = social_liberalism popularity = 0.2 }
+		}
+	}
+}

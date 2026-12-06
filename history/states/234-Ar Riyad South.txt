@@ -1,0 +1,18 @@
+state={
+	id=234
+	name="STATE_234"
+	manpower=574190
+	state_category=town
+	history={
+		owner=SAU
+		add_core_of=SAU
+		victory_points={ 1909 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1899 1900 1901 1902 1903 1904 1905 1906 1907 1908 1909 1910
+	}
+	local_supplies=0.0
+}

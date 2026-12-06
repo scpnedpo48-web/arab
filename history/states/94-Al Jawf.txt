@@ -1,0 +1,18 @@
+state={
+	id=94
+	name="STATE_94"
+	manpower=156122
+	state_category=rural
+	history={
+		owner=YEM
+		add_core_of=YEM
+		victory_points={ 743 1 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		740 741 742 743
+	}
+	local_supplies=0.0
+}

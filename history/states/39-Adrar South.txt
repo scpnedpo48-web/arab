@@ -1,0 +1,19 @@
+state={
+	id=39
+	name="STATE_39"
+	manpower=604449
+	state_category=large_town
+	impassable=yes
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 304 1 }
+		buildings={
+			infrastructure=1
+		}
+	}
+	provinces={
+		302 303 304 305 306 307 308 309 310 311 312 313
+	}
+	local_supplies=0.0
+}

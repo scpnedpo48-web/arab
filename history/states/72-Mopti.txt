@@ -1,0 +1,18 @@
+state={
+	id=72
+	name="STATE_72"
+	manpower=764374
+	state_category=large_town
+	history={
+		owner=MLI
+		add_core_of=MLI
+		victory_points={ 571 2 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		567 568 569 570 571 572 573 574 575 576 577
+	}
+	local_supplies=0.0
+}

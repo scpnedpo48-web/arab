@@ -1,0 +1,18 @@
+state={
+	id=175
+	name="STATE_175"
+	manpower=230969
+	state_category=rural
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 1429 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1429 1430 1431
+	}
+	local_supplies=0.0
+}

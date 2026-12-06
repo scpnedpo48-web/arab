@@ -1,0 +1,24 @@
+state={
+	id=262
+	name="STATE_262"
+	manpower=1866639
+	state_category=city
+	resources={
+		chromium=8
+	}
+	history={
+		owner=TUR
+		add_core_of=TUR
+		add_core_of=KUR
+		victory_points={ 2066 6 }
+		victory_points={ 2064 4 }
+		buildings={
+			infrastructure=4
+			industrial_complex=1
+		}
+	}
+	provinces={
+		2062 2063 2064 2065 2066 2067 2068 2069
+	}
+	local_supplies=0.0
+}

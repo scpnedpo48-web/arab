@@ -1,0 +1,337 @@
+bookmarks = {
+	bookmark = {
+		name = "ARAB_SPRING_NAME"
+		desc = "ARAB_SPRING_DESC"
+		date = 2010.12.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "EGY"
+		default = yes
+		"EGY" = {
+			history = "EGY_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"TUN" = {
+			history = "TUN_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"LBY" = {
+			history = "LBY_AS_DESC"
+			ideology = totalitarianism
+			ideas = { }
+			focuses = { }
+		}
+		"SYR" = {
+			history = "SYR_AS_DESC"
+			ideology = national_socialism
+			ideas = { }
+			focuses = { }
+		}
+		"SAU" = {
+			history = "SAU_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"IRN" = {
+			history = "IRN_AS_DESC"
+			ideology = totalitarianism
+			ideas = { }
+			focuses = { }
+		}
+		"TUR" = {
+			history = "TUR_AS_DESC"
+			ideology = conservatism
+			ideas = { }
+			focuses = { }
+		}
+		"ISR" = {
+			history = "ISR_AS_DESC"
+			ideology = conservatism
+			ideas = { }
+			focuses = { }
+		}
+		"---" = {
+			history = "OTHER_AS_DESC"
+		}
+		"MOR" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"MAU" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"ALG" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"SUD" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = stratocracy
+			ideas = { }
+			focuses = { }
+		}
+		"CHA" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"NGR" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = stratocracy
+			ideas = { }
+			focuses = { }
+		}
+		"MLI" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = conservatism
+			ideas = { }
+			focuses = { }
+		}
+		"ETH" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"ERI" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = totalitarianism
+			ideas = { }
+			focuses = { }
+		}
+		"YEM" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"OMA" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"UAE" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"QAT" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"BAH" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"KUW" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"IRQ" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = conservatism
+			ideas = { }
+			focuses = { }
+		}
+		"JOR" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"LEB" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = conservatism
+			ideas = { }
+			focuses = { }
+		}
+		"PAL" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = nationalism
+			ideas = { }
+			focuses = { }
+		}
+		"HAM" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = jihadism
+			ideas = { }
+			focuses = { }
+		}
+		"CYP" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = social_democracy
+			ideas = { }
+			focuses = { }
+		}
+		"NCY" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = nationalism
+			ideas = { }
+			focuses = { }
+		}
+		"AZE" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"SAH" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = nationalism
+			ideas = { }
+			focuses = { }
+		}
+		"FFL" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = stratocracy
+			ideas = { }
+			focuses = { }
+		}
+		"CJT" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = stratocracy
+			ideas = { }
+			focuses = { }
+		}
+		"GRU" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = stratocracy
+			ideas = { }
+			focuses = { }
+		}
+		"RAP" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = stratocracy
+			ideas = { }
+			focuses = { }
+		}
+		"SPR" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = social_democracy
+			ideas = { }
+			focuses = { }
+		}
+		"POR" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = social_democracy
+			ideas = { }
+			focuses = { }
+		}
+		"ITA" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = conservatism
+			ideas = { }
+			focuses = { }
+		}
+		"GRE" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = social_democracy
+			ideas = { }
+			focuses = { }
+		}
+		"MLT" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = conservatism
+			ideas = { }
+			focuses = { }
+		}
+		"NGA" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = conservatism
+			ideas = { }
+			focuses = { }
+		}
+		"SEN" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = market_liberalism
+			ideas = { }
+			focuses = { }
+		}
+		"BFA" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = despotism
+			ideas = { }
+			focuses = { }
+		}
+		"TKM" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = totalitarianism
+			ideas = { }
+			focuses = { }
+		}
+		"KRG" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = nationalism
+			ideas = { }
+			focuses = { }
+		}
+		"BFC" = {
+			minor = yes
+			history = "OTHER_AS_DESC"
+			ideology = stratocracy
+			ideas = { }
+			focuses = { }
+		}
+		effect = {
+			randomize_weather = 12345
+		}
+	}
+}

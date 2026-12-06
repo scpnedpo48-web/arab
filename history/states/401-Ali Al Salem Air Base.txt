@@ -1,0 +1,20 @@
+state={
+	id=401
+	name="STATE_401"
+	manpower=2000
+	state_category=enclave
+	history={
+		owner=CJT
+		add_core_of=KUW
+		victory_points={ 3001 3 }
+		buildings={
+			infrastructure=4
+			air_base=6
+			anti_air_building=2
+		}
+	}
+	provinces={
+		3001
+	}
+	local_supplies=0.0
+}

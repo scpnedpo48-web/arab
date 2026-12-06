@@ -1,0 +1,19 @@
+state={
+	id=309
+	name="STATE_309"
+	manpower=19096
+	state_category=enclave
+	history={
+		owner=LBY
+		add_core_of=LBY
+		add_core_of=PGD
+		victory_points={ 1369 1 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		766 1263 1369 1370 1373
+	}
+	local_supplies=0.0
+}

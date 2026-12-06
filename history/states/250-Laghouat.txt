@@ -1,0 +1,18 @@
+state={
+	id=250
+	name="STATE_250"
+	manpower=272618
+	state_category=town
+	history={
+		owner=ALG
+		add_core_of=ALG
+		victory_points={ 1999 2 }
+		buildings={
+			infrastructure=3
+		}
+	}
+	provinces={
+		1999 2000
+	}
+	local_supplies=0.0
+}

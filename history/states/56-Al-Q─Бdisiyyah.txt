@@ -1,0 +1,22 @@
+state={
+	id=56
+	name="STATE_56"
+	manpower=1586732
+	state_category=city
+	resources={
+		oil=10
+	}
+	history={
+		owner=IRQ
+		add_core_of=IRQ
+		victory_points={ 439 4 }
+		victory_points={ 443 4 }
+		buildings={
+			infrastructure=2
+		}
+	}
+	provinces={
+		437 438 439 440 441 442 443 444 445
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,20 @@
+state={
+	id=193
+	name="STATE_193"
+	manpower=922774
+	state_category=large_town
+	history={
+		owner=MAU
+		add_core_of=MAU
+		victory_points={ 1530 25 }
+		buildings={
+			infrastructure=2
+			industrial_complex=1
+			air_base=3
+		}
+	}
+	provinces={
+		1530
+	}
+	local_supplies=0.0
+}
